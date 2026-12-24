@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1d20">
+  <title>Клише Конана — кожевенная мастерская Сергея</title>
+  <meta name="description" content="Пошив изделий из натуральной кожи, ремонт обуви и сумок. Примерьте клеймо Конана на четырёх видах кожи и скачайте чертёж латунного клише.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Crect%20width='40'%20height='40'%20rx='7'%20fill='%231a1d20'/%3E%3Cpath%20d='M10%206H16V17H19L25%206H32L24%2020L32%2034H25L19%2023H16V34H10Z'%20fill='%23ec6936'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" media="print" onload="this.media='all'">
+  <style>
+    :root {
+      --ink:#1a1d20;
+      --paper:#f2e6d3;
+      --tan:#e8d3b9;
+      --burn:#5c2c16;
+      --orange:#d4532a;
+      --brass:#d1a04b;
+      --hot:#ff7843;
+      --line:rgb(49 32 14 / .29);
+      --mono:"JetBrains Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace;
+      --sans:Montserrat,Arial,"Liberation Sans",sans-serif;
+      --container:min(89%,1320px);
+      --gap:clamp(18px,3vw,48px);
+      --step:22px;
+    }
+    * { box-sizing:border-box }
+    html { scroll-behavior:smooth; scroll-padding-top:63px }
+    body {
+      margin:0;
+      color:var(--ink);
+      font:500 16px/1.55 var(--sans);
+      background:var(--paper);
+    }
+    body::after {
+      content:"";
+      position:fixed;
+      inset:0;
+      z-index:10;
+      pointer-events:none;
+      opacity:.065;
+      mix-blend-mode:multiply;
+      background-image:var(--paper-grain);
+      background-size:240px;
+    }
+    a { color:inherit; text-decoration:none }
+    button,input,textarea,select { color:inherit; font:inherit }
+    button { cursor:pointer; background:transparent; padding:0; border:0 }
+    a,button { -webkit-tap-highlight-color:transparent; touch-action:manipulation }
+    :focus-visible { outline:3px solid #177dcb; outline-offset:4px }
+    ::selection { background:#e77843; color:white }
+    h1,h2,h3,p,figure,dl,dd,fieldset { margin:0 }
+    h1,h2,h3 { line-height:1.05; text-wrap:balance }
+    h2 { font-size:clamp(32px,3.6vw,57px); font-weight:800; letter-spacing:-.05em }
+    h3 { font-size:clamp(21px,2vw,32px); font-weight:800; letter-spacing:-.04em }
+    svg { display:block; max-width:100% }
+    .icon { width:1.38em; height:1.38em; flex:none; fill:none; stroke:currentColor; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round }
+    .wrap { width:var(--container); margin-inline:auto }
+    .defs { width:0; height:0; position:absolute; overflow:hidden }
+    .sr {
+      position:absolute; width:1px; height:1px;
+      padding:0; margin:-1px; overflow:hidden;
+      clip-path:inset(50%); white-space:nowrap;
+    }
+    .mono { font:600 12px/1.5 var(--mono); text-transform:uppercase; letter-spacing:.06em }
+    .graph {
+      background-color:var(--paper);
+      background-image:
+        linear-gradient(90deg,#93683817 1px,transparent 1px),
+        linear-gradient(#93683817 1px,transparent 1px),
+        linear-gradient(90deg,#885c2c0d 1px,transparent 1px),
+        linear-gradient(#885c2c0d 1px,transparent 1px),
+        radial-gradient(ellipse at 28% 30%,#f9efdf 5%,transparent 76%),
+        linear-gradient(135deg,#f2e5d1,#e8d3b9);
+      background-size:var(--step) var(--step),var(--step) var(--step),110px 110px,110px 110px,100% 100%,100% 100%;
+      background-position:center top;
+    }
+    .version-bar {
+      position:sticky; top:0; z-index:999;
+      background:var(--ink); color:#e9e2d8;
+      padding:9px 0; font:500 12px/1.35 var(--mono);
+    }
+    .versions {
+      display:flex; gap:8px; width:max-content; max-width:100%;
+      overflow-x:auto; margin:auto; padding:0 16px;
+      scrollbar-width:none; white-space:nowrap;
+    }
+    .versions::-webkit-scrollbar { display:none }
+    .versions a {
+      display:flex; align-items:center; gap:8px;
+      padding:8px 15px; border-radius:20px;
+      box-shadow:inset 0 0 0 1px #ffffff2e;
+      transition:background .18s;
+    }
+    .versions a:hover { background:#ffffff18 }
+    .versions a:focus-visible { outline-offset:-2px }
+    .versions a[aria-current] { color:white; background:#c74921; box-shadow:none }
+    .versions .icon { width:14px; height:14px }
+    .mast {
+      display:flex; align-items:center; gap:4.3%;
+      position:relative; z-index:5;
+      padding:21px 0; border-bottom:1px solid #1a1d20a1;
+    }
+    .wordmark {
+      display:inline-flex; gap:12px; align-items:center; margin-right:auto;
+      font:900 27px/1 var(--sans); letter-spacing:-.045em;
+    }
+    .brand-icon { width:49px; height:45px; fill:currentColor }
+    .site-links { display:flex; align-items:center; gap:clamp(18px,2.4vw,44px); font-size:14px; font-weight:600 }
+    .site-links a:hover,.footer a:hover { text-decoration:underline; text-underline-offset:5px }
+    .btn {
+      display:inline-flex; justify-content:center; align-items:center; gap:11px;
+      padding:16px 21px; min-height:52px; border-radius:6px;
+      font:700 14px/1.28 var(--sans); letter-spacing:-.015em;
+      border:1.4px solid currentColor;
+      text-align:center;
+      transition:background .2s,color .2s,transform .2s,box-shadow .2s;
+    }
+    .btn:hover { background:var(--ink); color:var(--paper); border-color:var(--ink); transform:translateY(-2px) }
+    .btn:active { transform:translateY(1px) }
+    .btn.primary { color:white; background:#cc4b22; border-color:#c7461f; box-shadow:0 3px 0 #893618 }
+    .btn.primary:hover { background:#b83e17; box-shadow:0 4px 0 #792a10 }
+    .mast .btn { padding:11px 19px; min-height:40px; gap:17px; background:var(--ink); border-color:var(--ink); color:var(--paper) }
+    .mast .btn:hover { background:#393834 }
+    .menu { display:none }
+    .hero { overflow:hidden; position:relative }
+    .hero-body {
+      display:grid; grid-template-columns:49% 51%;
+      align-items:center; position:relative;
+      padding:clamp(48px,3.95vw,66px) 0 clamp(56px,4.45vw,76px);
+    }
+    .intro { z-index:2; position:relative; pointer-events:none }
+    .intro a { pointer-events:auto }
+    .kicker {
+      display:flex; align-items:center; gap:12px;
+      font:700 clamp(11px,.94vw,14px)/1.4 var(--mono);
+      text-transform:uppercase; letter-spacing:.1em;
+    }
+    .slashes {
+      display:inline-block; width:28px; height:15px;
+      transform:skew(-27deg); margin-left:4px;
+      background:repeating-linear-gradient(90deg,var(--orange) 0 5px,transparent 5px 10px);
+    }
+    h1 {
+      margin:25px 0;
+      text-transform:uppercase;
+      font:900 clamp(74px,8.95vw,133px)/.89 Montserrat,"DejaVu Sans",Arial,sans-serif;
+      letter-spacing:-.048em;
+      margin-left:-.057em;
+    }
+    h1::first-letter { letter-spacing:.007em }
+    h1 span { color:#c74b23; display:block }
+    .intro p { font-size:clamp(17px,1.37vw,21px); line-height:1.53; font-weight:500; letter-spacing:-.017em; max-width:27em }
+    .hero-actions { display:flex; gap:13px; flex-wrap:wrap; margin:31px 0 0 }
+    .hero-actions .btn { padding:16px clamp(13px,1.38vw,24px); font-size:clamp(12px,1.01vw,16px) }
+    .hero-actions .icon { width:22px; height:22px }
+    .jump {
+      margin-top:34px; display:inline-flex; align-items:center; gap:12px;
+      font:600 13px var(--mono); letter-spacing:.01em;
+    }
+    .jump .icon { color:var(--orange); transition:transform .2s }
+    .jump span { border-bottom:1px dashed #37322e9c; padding-bottom:2px }
+    .jump:hover .icon { transform:translateY(4px) }
+    .ruler {
+      height:20px; border-bottom:1px solid #171a1c;
+      background:
+        repeating-linear-gradient(90deg,#55463495 0 1px,transparent 1px 55px) bottom left / 100% 100% no-repeat,
+        repeating-linear-gradient(90deg,#55463480 0 1px,transparent 1px 11px) bottom left / 100% 8px no-repeat;
+    }
+    /* Координаты сборочного рисунка заданы в долях поля 660 × 540. */
+    .worktop { position:relative; width:108%; margin-left:-4%; aspect-ratio:660/540; isolation:isolate }
+    .pattern { clip-path:inset(8% 0 0); position:absolute; width:135%; max-width:none; left:-11%; top:-18%; height:136%; color:#76583e; opacity:.49 }
+    .measure { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
+    .measure text { font:600 15px var(--mono); fill:#453423; letter-spacing:.01em }
+    .sample {
+      position:absolute; width:73%; aspect-ratio:1.5; top:16.5%; left:10.5%;
+      transform:rotate(-10deg);
+      border-radius:6% / 9%;
+      box-shadow:0 1px 0 #321402,0 3px 0 #682c0f,0 4px 0 #431902,0 6px 0 #884222,0 8px 0 #441904,
+        -1px 10px 4px #32130080,1px 17px 15px #46200066,6px 26px 33px #33150042;
+    }
+    .hide {
+      --hide-base:#ac5628;
+      --hide-light:#ec9b56;
+      --hide-edge:#4a1b0b;
+      --imprint:#421904;
+      --texture-size:340px;
+      --strength:.78;
+      background-color:var(--hide-base);
+      background-image:
+        radial-gradient(ellipse at 24% 20%,color-mix(in srgb,var(--hide-light) 75%,transparent),transparent 65%),
+        radial-gradient(ellipse at 52% 48%,transparent 40%,color-mix(in srgb,var(--hide-edge) 77%,transparent) 115%),
+        linear-gradient(126deg,#0002,transparent 25%,#42160018 58%,#0002);
+      color:var(--imprint);
+      isolation:isolate;
+    }
+    .hide::before,.hide::after {
+      content:""; position:absolute; inset:0;
+      border-radius:inherit; pointer-events:none;
+    }
+    .hide::before {
+      background:var(--hide-grain) center / var(--texture-size);
+      mix-blend-mode:overlay;
+      opacity:var(--strength);
+    }
+    .hide::after {
+      box-shadow:inset 0 0 0 1px #301200b0,inset 1px 2px 2px #ffdfab8c,
+        inset -1px -3px 3px #1708007d,inset 0 0 12px 1px #351403ad,inset 0 0 36px #38150643;
+      background:var(--paper-grain) center / 200px;
+      mix-blend-mode:hard-light;
+      opacity:.14;
+    }
+    .sample .stamp,.preview .stamp { width:49%; position:absolute; inset:0; margin:auto }
+    .sample .stamp { right:8% }
+    .stamp { display:block; aspect-ratio:1; overflow:visible; filter:url(#deboss) }
+    .seam { position:absolute; width:100%; height:100%; inset:0; overflow:visible }
+    .metal {
+      width:32%; position:absolute; left:62%; top:48%;
+      transform:rotate(12deg) skewX(-3deg);
+      filter:drop-shadow(1px 4px 2px #260d00b0) drop-shadow(5px 13px 10px #2910007a);
+    }
+    .metal svg { overflow:visible; width:100% }
+    .dark { color:#f5eadb; background:var(--ink); --line:#f5eadb45 }
+    .dark .kicker { color:var(--hot) }
+    .dark .btn:not(.primary):hover { background:var(--paper); color:var(--ink) }
+    .block { padding:clamp(62px,6vw,98px) 0 }
+    .section-head { display:flex; gap:24px; justify-content:space-between; align-items:end; margin-bottom:35px }
+    .section-head h2 { margin-top:15px }
+    .serial { display:flex; align-items:center; gap:11px; color:inherit; opacity:.74; flex:none }
+    .serial::before { content:""; width:45px; height:1px; background:currentColor }
+    .bench { background:radial-gradient(ellipse at 30% 23%,#292d2e,transparent 64%),#1a1d20 }
+    .bench .block { padding-top:clamp(46px,4.2vw,72px) }
+    .stand { display:grid; grid-template-columns:1.24fr 1fr; gap:clamp(28px,4vw,72px); align-items:center }
+    .stage { position:relative }
+    .preview {
+      width:100%; aspect-ratio:1.38; position:relative;
+      border-radius:14px; box-shadow:0 6px 0 #110c0a,0 12px 22px #0006;
+      --texture-size:420px;
+    }
+    [data-hide="black"] { --hide-base:#242527; --hide-light:#646465; --hide-edge:#000; --imprint:#070604; --texture-size:235px; --strength:.94 }
+    [data-hide="veg"] { --hide-base:#daae84; --hide-light:#fde4c7; --hide-edge:#934b22; --imprint:#773710; --texture-size:290px; --strength:.45 }
+    [data-hide="wine"] { --hide-base:#621c26; --hide-light:#ad5251; --hide-edge:#22060a; --imprint:#210508; --texture-size:380px; --strength:.49 }
+    .preview .seam { height:96%; margin:auto }
+    .preview .metal { inset:0; width:48%; margin:auto; height:fit-content; transform:rotate(-6deg) }
+    .preview .stamp { width:55% }
+    .preview[data-mode="gold"] .stamp { filter:url(#foil) }
+    .preview[data-mode="gold"] .impression { fill:url(#gold) }
+    .preview[data-mode="press"] .stamp { filter:url(#press); color:var(--hide-edge); opacity:.8 }
+    .preview[data-mode="brass"] .stamp,.preview:not([data-mode="brass"]) .metal { display:none }
+    .preview.replay .stamp { animation:contact .42s ease-out }
+    .preview.replay .metal { animation:place .42s ease-out }
+    @keyframes contact {
+      0% { opacity:0; transform:scale(1.1) }
+      45% { opacity:1; transform:scale(.985) }
+      100% { transform:scale(1) }
+    }
+    @keyframes place { from { opacity:0; transform:translateY(-8%) rotate(-9deg) } }
+    .stage figcaption { display:flex; justify-content:space-between; align-items:center; gap:18px; margin-top:22px; color:#d4c9b9; font:500 12px/1.5 var(--mono) }
+    .replay-btn { display:flex; align-items:center; gap:8px; white-space:nowrap; padding:7px 0; color:var(--hot) }
+    .replay-btn:hover { color:white }
+    fieldset { border:0; padding:0; min-width:0 }
+    legend { padding:0; margin-bottom:15px; color:#d8cebf }
+    fieldset + fieldset { margin-top:26px }
+    .options { display:grid; grid-template-columns:1fr 1fr; gap:9px }
+    .choice {
+      display:flex; align-items:center; position:relative; gap:11px; cursor:pointer;
+      line-height:1.3; font-weight:600; font-size:14px;
+      padding:12px; border-radius:6px; min-height:66px;
+      background:#ffffff05; box-shadow:inset 0 0 0 1px #ffffff35;
+    }
+    .choice small { display:block; color:#c6baaa; font:400 11px/1.45 var(--mono); margin-top:4px }
+    .choice input { position:absolute; opacity:0; margin:0; inset:0; width:100%; height:100%; cursor:pointer }
+    .choice:hover { background:#ffffff12 }
+    .choice:has(:checked) { background:#d4532a1a; box-shadow:inset 0 0 0 2px #ee7345 }
+    .choice:has(:focus-visible) { outline:2px solid white; outline-offset:3px }
+    .choice i { width:36px; height:36px; position:relative; border-radius:50%; flex:none; border:1px solid #fffcdd44 }
+    .choice .icon { color:#ddb776; width:26px; height:26px; margin:0 5px; pointer-events:none }
+    .mode-help { min-height:4.6em; font-size:14px; color:#d6cbbd; margin-top:19px }
+    .download { width:100%; margin:10px 0; font-size:14px }
+    .source-link { font:500 12px/1.5 var(--mono); text-decoration:underline; text-underline-offset:3px; color:#cfbfab }
+    .passport {
+      display:grid; grid-template-columns:1.24fr 1fr; align-items:center; gap:4vw;
+      border-top:1px solid var(--line); margin-top:55px; padding-top:47px;
+    }
+    .drawing {
+      padding:18px; border:1px solid var(--line); color:#edd6ac;
+      background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);
+      background-size:18px 18px;
+    }
+    .drawing figcaption { display:flex; justify-content:space-between; align-items:center; padding-bottom:14px; gap:8px }
+    .drawing svg { width:100% }
+    .drawing text { fill:currentColor; stroke:none; font:500 15px var(--mono) }
+    .spec dl { margin:20px 0 21px; font:500 13px/1.5 var(--mono) }
+    .spec dl div { display:flex; gap:15px; justify-content:space-between; padding:9px 0; border-bottom:1px solid var(--line) }
+    .spec dt { color:#c3b9ad }
+    .spec dd { text-align:right }
+    .spec p { font-size:14px; color:#d7cbbb; margin:0 0 20px }
+    .spec strong { color:#edb477 }
+    .copy-order { width:100% }
+    /* Лекала и образцы работ */
+    .ruled { border-top:1px solid var(--line) }
+    .services { display:grid; grid-template-columns:1fr 1fr; gap:var(--gap) }
+    .job { position:relative; display:flex; flex-direction:column; align-items:start; padding:clamp(24px,3vw,44px); border:1px solid var(--ink); background:#f9efdfb0 }
+    .job::before,.job::after {
+      content:"+"; position:absolute; color:var(--ink);
+      width:18px; height:18px; font:500 20px/18px var(--mono); text-align:center;
+    }
+    .job::before { top:-10px; left:-10px }
+    .job::after { bottom:-9px; right:-9px }
+    .pattern-art { width:100%; height:220px; margin-bottom:26px }
+    .job p { margin:16px 0 23px; flex:1; max-width:42em }
+    .link { display:inline-flex; align-items:center; gap:12px; font-weight:700; color:#943718; border-bottom:1px solid }
+    .link:hover { color:var(--ink) }
+    .process { display:grid; grid-template-columns:repeat(4,1fr); border:1px solid var(--line); background:#efddc6 }
+    .process article { padding:26px; position:relative }
+    .process article+article { border-left:1px solid var(--line) }
+    .process .mono { display:block; color:#933916 }
+    .process svg { width:75%; margin:14px auto 26px; aspect-ratio:1.6; transition:transform .24s }
+    .process article:hover svg { transform:translateY(-5px) rotate(-2deg) }
+    .process h3,.product h3 { font-size:21px; font-weight:700 }
+    .process p,.product p { font-size:14px; margin-top:10px }
+    .subhead { margin:70px 0 30px; font-size:clamp(26px,2.6vw,38px) }
+    .products { display:grid; grid-template-columns:repeat(3,1fr); gap:15px; margin-bottom:20px }
+    .product { padding:23px; border:1px solid var(--line); background:#fbf4e6ad; display:flex; flex-direction:column; gap:12px; transition:background .2s }
+    .product:hover { background:#fff8eb }
+    .product .mini { width:74px; height:56px; color:var(--burn); margin-bottom:12px }
+    .product p { margin:0 0 6px }
+    .product .price { display:flex; justify-content:space-between; align-items:center; color:#873a1d; font:700 18px var(--mono); margin-top:auto; border-top:1px dashed var(--line); padding-top:15px }
+    .product:hover .price .icon { transform:translate(2px,-2px) }
+    .note { font-size:14px; max-width:65ch }
+    /* Прикладная графика */
+    .brand { background:#efe1cb }
+    .logo-grid,.examples { display:grid; grid-template-columns:repeat(3,1fr); gap:16px }
+    .logo-grid figure { border:1px solid var(--line); display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:24px 10px }
+    .logo-grid svg { height:145px; width:84%; padding:11px; margin:18px 0; fill:currentColor }
+    .logo-grid figure:first-child { background:var(--ink); color:#efd9b7 }
+    .logo-grid figure:nth-child(2) { color:var(--burn); background:var(--tan) }
+    .logo-grid figure:last-child { color:#231609; background:var(--brass) }
+    .colors { display:grid; grid-template-columns:repeat(5,1fr); gap:12px }
+    .chip { text-align:left; padding:17px; display:flex; flex-direction:column; justify-content:space-between; gap:45px; background:var(--tone); color:var(--contrast,var(--ink)); border:1px solid #0001; font-weight:700; font-size:14px; transition:transform .2s }
+    .chip:hover { transform:translateY(-4px) }
+    .chip .mono { display:flex; gap:8px; align-items:center; justify-content:space-between; font-size:14px }
+    .fonts { border-block:1px solid var(--ink); display:grid; grid-template-columns:1fr 1fr; gap:var(--gap); padding:32px 0 }
+    .fonts b { display:block; font-size:clamp(29px,3.8vw,62px); line-height:1.2; letter-spacing:-.045em; margin:13px 0; font-weight:800 }
+    .fonts p { max-width:44ch }
+    .numeric { font-family:var(--mono) }
+    .numeric b { font-weight:600 }
+    .examples figure { overflow:hidden }
+    .mock { position:relative; aspect-ratio:1.1; display:grid; place-items:center; isolation:isolate; overflow:hidden; --unit:clamp(2px,.28vw,4.28px) }
+    .examples figcaption { padding:14px 0; text-align:center }
+    .mock.tag-back { background:radial-gradient(ellipse at top left,#54504a,#161718) }
+    .tag {
+      width:56%; height:74%; position:relative; border-radius:14% 14% 7% 7%;
+      transform:rotate(-13deg); box-shadow:0 4px #461909,0 6px #270f06,5px 14px 20px #100800a6;
+    }
+    .tag .stamp { position:absolute; width:68%; top:31%; left:16% }
+    .tag-border { position:absolute; inset:5%; border:1.8px dashed #f8d49e; border-radius:12% 12% 6% 6%; filter:drop-shadow(0 1px 1px #4b1d09) }
+    .tag-border::before {
+      content:""; display:block; width:12%; aspect-ratio:1; margin:12% auto; border-radius:50%;
+      background:#301809; border:calc(1 * var(--unit)) solid #ce994f; box-shadow:0 2px 3px #291104,0 -1px #ffefb6;
+    }
+    .tag-border::after {
+      content:""; position:absolute; top:-70%; left:45%; width:8%; height:86%;
+      border:calc(1.25 * var(--unit)) solid #bd884f; border-radius:50%; transform:rotate(6deg);
+      box-shadow:1px 2px 4px #251509; transform-origin:bottom;
+    }
+    .desk { background:linear-gradient(55deg,#6b2d16,#b96935) }
+    .ticket {
+      width:76%; padding:6%; transform:rotate(6deg);
+      box-shadow:3px 10px 16px #260f0878; color:var(--ink); background:#fff2d9;
+      font:500 calc(3.25 * var(--unit))/1.65 var(--mono);
+    }
+    .ticket strong { font:900 calc(6.5 * var(--unit)) var(--sans); display:flex; align-items:center; gap:5% }
+    .ticket svg { width:15% }
+    .ticket hr { border:none; border-bottom:1px dashed }
+    .ticket em { display:block; font-style:normal; font-weight:700; text-align:right; color:#ae411d; margin-top:9% }
+    .wall { background:repeating-linear-gradient(90deg,#ad977d 0 1px,#d7c4a9 2px 23%,#ead9c1 23% 24%); box-shadow:inset 0 calc(-10 * var(--unit)) calc(20 * var(--unit)) #533f2c52 }
+    .wall::before { position:absolute; content:""; background:linear-gradient(112deg,#403c32,#222328 55%,#45464a); width:70%; height:18%; bottom:-6%; border:calc(3 * var(--unit)) solid #53331b; box-shadow:0 0 0 calc(1 * var(--unit)) #2f1d15 }
+    .shop-sign { width:84%; color:#f6d39b; background:#202223; padding:7% 9%; border:calc(1 * var(--unit)) solid #272014; box-shadow:inset 0 0 0 calc(.4 * var(--unit)) #c59554,1px 4px #141416,4px 16px 12px #20100366 }
+    .shop-sign svg { width:100% }
+    .shop-sign span { display:block; text-align:center; font:600 calc(2.7 * var(--unit)) var(--mono); letter-spacing:.16em; margin-top:6% }
+    .contact-body { display:grid; grid-template-columns:1fr 1fr; gap:var(--gap); align-items:start }
+    .contact-body h2 { margin:16px 0 24px }
+    .contact-body p { max-width:48ch; color:#d8caba }
+    .contact-body address { margin-top:26px; color:var(--paper); font-style:normal }
+    .channels { display:flex; flex-wrap:wrap; gap:10px; margin-top:15px }
+    .channels .btn { font-size:13px; padding:12px }
+    .brief { display:grid; gap:14px }
+    .brief textarea,.brief select,.dialog textarea { display:block; width:100%; border:1px solid #c5b39670; padding:12px; font-size:15px; border-radius:5px; background:#27282a; color:#fff3e4; resize:vertical }
+    .footer { border-top:1px solid var(--line); display:flex; justify-content:space-between; padding:25px 0; gap:18px }
+    .toast {
+      position:fixed; z-index:1100; bottom:26px; left:50%;
+      transform:translate(-50%,18px); visibility:hidden; opacity:0;
+      width:max-content; max-width:90%; text-align:center;
+      padding:14px 24px; color:var(--ink); background:#ffdda3; border-radius:6px;
+      box-shadow:0 6px 30px #0004; transition:opacity .25s,transform .25s;
+    }
+    .toast.show { visibility:visible; opacity:1; transform:translate(-50%,0) }
+    .dialog { background:var(--paper); color:var(--ink); width:min(90vw,570px); padding:25px; border:none; border-radius:8px }
+    .dialog::backdrop { background:#151517bd }
+    .dialog p,.dialog textarea { margin:16px 0 }
+    @media(max-width:1150px) {
+      .hero-actions { gap:10px; width:max-content; flex-direction:column; align-items:stretch }
+      .hero-actions .btn { padding:13px; gap:8px }
+      .hero-actions .icon { width:19px }
+      .stand,.passport { grid-template-columns:1.1fr 1fr; gap:26px }
+      .choice { padding:10px; gap:8px; font-size:13px }
+      .choice i { width:29px; height:29px }
+      .process article { padding:18px }
+    }
+    @media(max-width:980px) {
+      :root { --container:91% }
+      .mast { gap:3%; padding:16px 0 }
+      .mast .btn { padding:10px 13px; gap:9px }
+      .site-links { font-size:13px; gap:16px }
+      .wordmark { font-size:23px; gap:8px }
+      .brand-icon { width:41px; height:39px }
+      h1 { font-size:8.9vw }
+      .intro p { font-size:16px; max-width:94% }
+      .hero-actions { flex-direction:column; align-items:stretch; max-width:280px; margin-top:24px }
+      .hero-actions .btn { min-height:46px; padding:10px }
+      .worktop { width:109%; margin-left:-5% }
+      .jump { margin-top:24px }
+      .stand { grid-template-columns:1fr 1fr }
+      .preview { aspect-ratio:1 }
+      .choice { min-height:64px; gap:6px; font-size:12px }
+      .choice small { font-size:10px }
+      .choice .icon { margin:0; width:21px }
+      .mode-help { font-size:13px }
+      .passport { align-items:start; grid-template-columns:1fr 1fr }
+      .drawing { padding:10px }
+      .process,.products { grid-template-columns:1fr 1fr }
+      .process article:nth-child(3) { border-left:none }
+      .process article:nth-child(n+3) { border-top:1px solid var(--line) }
+      .process svg { max-height:110px }
+      .colors { gap:6px }
+      .chip { padding:12px; font-size:13px }
+      .chip .mono { font-size:12px }
+    }
+    @media(max-width:760px) {
+      :root { --container:90% }
+      .versions { padding:0 10px }
+      .versions a { padding:8px 12px }
+      .mast { padding:13px 0; gap:18px }
+      .mast .btn { font-size:13px; min-height:37px }
+      .menu { display:block; font-size:19px; padding:4px 0 4px 4px }
+      .site-links {
+        position:absolute; width:100%; left:0; top:100%; display:none;
+        background:#f7ead4; border:1px solid; box-shadow:0 12px 14px #3a210c24;
+      }
+      .site-links.open { display:grid; gap:0 }
+      .site-links a { padding:15px 20px; border-bottom:1px solid var(--line) }
+      .hero-body { display:flex; flex-direction:column; align-items:stretch; padding:38px 0 31px }
+      .intro { display:contents }
+      .intro > * { position:relative; z-index:2 }
+      h1 { font-size:min(17.7vw,110px); margin:16px 0 }
+      .intro p { max-width:30em; font-size:16px }
+      .hero-actions { width:auto; order:3; max-width:none; flex-direction:row; margin:8px 0 0 }
+      .hero-actions a { flex:1; min-width:0 }
+      .hero-actions .icon { width:21px }
+      .jump { order:4; align-self:center }
+      .worktop { width:min(103%,550px); margin:14px auto 29px; left:-1.5% }
+      .measure text { font-size:18px }
+      .serial { display:none }
+      .section-head { margin-bottom:26px }
+      .stand,.passport,.services,.fonts,.contact-body { grid-template-columns:1fr }
+      .preview { aspect-ratio:1.43 }
+      .stage figcaption { margin-top:14px; font-size:11px }
+      .stand { gap:20px }
+      .choice { padding:10px; font-size:13px; gap:9px }
+      .choice small { font-size:11px }
+      .choice i { width:32px; height:32px }
+      .choice .icon { width:26px }
+      .mode-help { min-height:0 }
+      fieldset+fieldset { margin-top:19px }
+      .download { margin-top:18px }
+      .passport { margin-top:34px; padding-top:30px }
+      .drawing figcaption { font-size:10px }
+      .spec dl { font-size:12px }
+      .pattern-art { height:175px }
+      .job p { font-size:15px }
+      .subhead { margin:48px 0 22px }
+      .logo-grid,.examples { grid-template-columns:1fr }
+      .logo-grid svg { height:122px; margin:8px 0 }
+      .colors { grid-template-columns:1fr 1fr }
+      .chip { gap:24px }
+      .chip:last-child { grid-column:1/-1 }
+      .fonts p { font-size:14px }
+      .mock { --unit:min(.9vw,4.5px) }
+      .examples { max-width:450px; margin-inline:auto }
+      .footer { font-size:10px }
+    }
+    @media(max-width:530px) {
+      .product { padding:16px }
+      .product h3,.process h3 { font-size:18px }
+      .process article { padding:14px }
+      .process svg { width:100%; margin:10px 0 16px }
+      .product p,.process p { font-size:13px }
+      .products { grid-template-columns:1fr }
+      .product { display:grid; grid-template-columns:60px 1fr; align-items:center; gap:8px 16px }
+      .product .mini { width:100%; margin:0; grid-row:1/3 }
+      .product p { grid-column:2; margin:0 }
+      .product .price { grid-column:1/-1; padding-top:10px; font-size:16px }
+      .hero-actions .btn { font-size:13px; text-align:left; padding:11px 8px; gap:8px }
+      .intro p { font-size:15px }
+      .wordmark { font-size:21px }
+      .mast { gap:12px }
+      .mast .btn { padding:10px 12px; font-size:12px }
+      .mast .brand-icon { width:37px }
+      .process { grid-template-columns:1fr }
+      .process article { display:grid; grid-template-columns:30% 1fr; gap:7px 15px; align-items:center }
+      .process article + article { border-top:1px solid var(--line); border-left:none }
+      .process svg { grid-row:1/4; grid-column:1 }
+      .process p { margin:0 }
+    }
+    @media(max-width:395px) {
+      .mast .btn .icon { display:none }
+      .choice { padding:9px; font-size:12px; gap:6px }
+      .choice .icon,.choice i { width:22px; height:22px }
+      .choice small { font-size:10px }
+      .hero-actions .btn { font-size:12px }
+      .stage figcaption { gap:6px; font-size:10px }
+      .btn { font-size:13px }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto }
+      *,*::before,*::after { transition:none!important; animation:none!important }
+    }
+  </style>
+</head>
+<body id="top">
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <!-- Контуры из cliche-v3-cliche.svg в масштабе 1:1. -->
+      <g id="mark">
+        <g fill-rule="evenodd" transform="scale(0.0234375 0.0234375)">
+          <path d="M1856,1422c-9.22-13.84-15.56-29.61-23.3-44.11c-2.46-4.6-5.38-9.24-7.7-13.89c-.91-1.83-1.07-4.19-2-6c-.71-1.38-2.41-2.6-3-4c-3.19-7.6-5.9-15.43-9.26-22.95c-10.12-22.62-20.33-46.37-27.74-70.05c-4.26-13.61-7.83-27.41-12-41c-.66-2.17-.3-4.85-1-7c-1.83-5.61-3.96-11.69-5.32-17.44c-18.7-78.9-24.93-159.55-26.64-240.02c-.05-2.57-1.05-4.95-1.17-7.54c-.63-14.54,0-29.4,0-43.98c.01-16.1-.54-32.39,.03-48.47c.09-2.76,1.06-5.3,1.15-8.01c2.43-68.69,12.06-139.96,36.59-204.04c2.39-6.26,5.29-13.17,7.36-19.5c.49-1.49,.33-3.6,1-5c5.65-11.74,11.34-23.82,18-35c1.16-1.95,1.46-4.72,2.68-6.84c31.32-54.38,68.87-97.75,119.97-134.4c9.76-7.01,20.72-15.34,31.35-20.76c7.77-3.96,15.28-9.13,23-13c9.57-4.8,19.4-9.02,29-14c-12.65-16.86-23.14-35.05-34.55-52.66c-16.6-25.61-32.48-51.48-46.45-78.34c-2.26-4.35-5.66-8.64-8-13c-4.07-7.59-7.79-15.53-12-23c-.79-1.4-2.28-2.57-3-4c-3.88-7.69-7.31-15.53-11.31-23.15c-5.45-10.36-11.44-20.33-16.69-30.85c-2.55-5.11-4.4-10.97-7-16c-2.29-4.43-5.94-9.75-7.48-14.51c-1.16-3.6-.82-4.26-4.52-5.49c-9.56,7.44-20.5,13.45-30.71,19.6c-8.46,5.11-16.52,10.96-25.29,15.4c-1.91,.96-4.18,1.28-6.15,2.31c-97.42,51.23-186.41,69.78-292.19,29.99c-26.23-9.86-52.2-21.85-74.72-38.8C1382.2,128.83,1350.27,85.36,1317,41c-46.18,9.24-92.23,20.11-138.64,28.05c-87.03,14.88-175.42,16.77-263.04,5.96C877.38,70.33,839.31,63.46,802,55c-23.03-5.22-47.56-11.65-71-14c-25.18,33.57-50.76,70.59-81.99,98.72c-41.26,37.15-86.79,60.03-140.17,73.25c-20.31,5.03-40.31,9.43-61.34,10.16c-46.3,1.61-94.88-9.45-137.68-25.89c-18.31-7.03-36.31-15.71-53.7-24.3c-10.85-5.36-61.2-38.06-66.12-38.94c-1.81,5.43-5.81,10.47-8,16c-6.76,17.05-16.42,32.92-24.84,49.2C136.13,239.88,114.4,279.42,90,318c-7.87,12.44-14.65,25.67-23,38c-4.24,6.26-25,34.83-25,40c7.08,2.09,13.71,6.42,20.21,9.83c21.71,11.38,41.96,23.23,62.26,37.42c104.18,72.79,156.75,184.12,176.69,306.92c3.56,21.91,6.64,44.69,7.87,66.69c.52,9.36-.23,19.95,.97,29.14c.26,2.01,1.03,3.88,1.13,5.96c1.32,29.53,.48,60.19-.01,89.78c-.06,3.51-1.19,6.72-1.22,10.22c-.07,7.51,.41,15.07,.16,22.57c-.1,2.9-1.09,5.57-1.16,8.42c-1.41,58.42-7.11,118.12-18.64,175.75c-1.85,9.26-3.25,18.64-5.08,27.85c-.39,2.01-1.64,3.65-2.06,5.53c-.34,1.53,.28,3.51-.12,4.92c-10.86,38.57-22.24,76.17-37.21,113.82c-4.3,10.84-9.51,21.38-13.79,32.18c-.74,1.87-1.05,4.25-2,6c-6.92,12.65-12.01,26.9-19.33,39.38c-4.64,7.92-8.73,16.92-13.67,24.62c-1.94,3.03-3.76,5.56-5,9c6.08,1.3,34.4,10.94,38,10c3.34-.87,21.03-39.36,24-45c17.83-33.85,33.89-71.2,45.8-108.03c4.21-13.03,8.94-26.74,12.23-39.97c1.41-5.67,2.18-12.57,3.97-18c2.34-7.11,3.62-13.75,5.12-20.94c.46-2.23,1.95-4.12,2.44-6.5c10.5-50.13,18.1-101.5,21.38-152.33c1.02-15.85,1.45-31.56,2.03-47.44c.09-2.57,1.1-5.07,1.13-7.75c.08-7.99-1.22-17.23-.1-25.04c2.79-19.44,1.13-40.71,1.13-60.46c0-76.56-3.92-154.93-26.13-228.54c-3.56-11.79-6.03-23.91-10.36-35.58c-13.38-36.08-28.27-70.78-49.4-102.94c-7.36-11.2-14.8-22.42-23.18-32.92c-2.88-3.61-12.53-13.69-14.06-16.56c-.59-1.11-.6-2.38-1.46-3.38c-1.52-1.76-4.18-2.81-5.54-4.62c-5.76-7.66-12.52-13.53-19.28-20.38c-25.75-26.15-55.27-47.44-86.43-66.22c-4.83-2.92-8.96-6.44-14.29-8.4c0-1.22-.12-2.53,.5-3.64c6.42-11.44,14.54-22.35,21.5-33.36c6.09-9.63,11.36-20.35,17.2-30.19c15.44-26.02,30.4-51.44,43.87-78.71c5.95-12.05,12.98-23.8,18.99-35.98c1.63-3.3,3.61-5.44,4.94-9.12c4.34,0,34.34,18.55,41.02,21.88c72.88,36.45,153.53,58.46,236.07,46.19c73.65-10.94,144.19-43.97,198.23-95.62c20.75-19.83,38.26-42.91,56.05-65.42C739.2,94.71,745.69,84.68,748,84c2-.59,45.45,9.41,50.85,10.7c82.59,19.66,167.55,26.66,252.12,25.42c3.51-.05,6.77-1.17,10.16-1.22c66.09-.84,133.85-12.12,198.41-27.05c6.23-1.44,36.21-9.28,40.46-7.85c2.9,.97,8.62,10.53,10.79,13.39c18.08,23.76,38.04,49.37,60.2,69.33c32.56,29.32,68.21,52.51,108.92,68.49c9.96,3.91,20.08,6.48,30.09,9.79c86.92,28.72,179.31,17.05,262-20c6.57-2.94,12.76-5.76,19.14-8.95c1.77-.88,4.26-1.08,5.86-2.05c3.71-2.25,7.99-5.01,12-7c10.8-5.37,22.36-10.42,32-18c1.39,2.99,3.62,5.23,5,8c8.52,17.1,17.21,34.09,26,51c2.26,4.35,5.66,8.64,8,13c6.83,12.72,13.31,25.09,21,37c3.91,6.05,6.49,13.52,10.5,19.64c8.21,12.5,15.77,25.56,23.69,38.42c4.8,7.81,10.95,15.63,14.81,23.94c-14.75,9.83-32.17,17.84-46,29c-9,7.26-18.7,13.9-27.79,21.2c-2.26,1.82-4.89,5.52-7.21,6.8c-1.1,.6-2.37,.6-3.38,1.46c-1.76,1.52-2.81,4.18-4.62,5.54c-7.66,5.76-13.53,12.52-20.38,19.28c-34.22,33.69-60.48,74.16-82.15,116.35c-.91,1.78-.84,3.83-1.7,5.55c-10.69,21.26-19.14,43.28-26.56,65.86c-1.78,5.43-2.44,11.63-4.21,16.96c-28.49,86.01-29.23,192.34-27.11,282.83c.08,3.45,1.15,6.6,1.21,10.04c.13,7.47-.56,15.06-.12,22.51c.15,2.62,1.06,5.05,1.12,7.66c1.41,61.59,7.65,124.54,20.71,185.08c.48,2.21-.11,4.5,.42,6.77c1.01,4.35,2.73,8.77,3.77,13.11c.36,1.48-.38,3.54,0,5c13.63,51.79,29.69,102.55,51.98,152.07c1.55,3.45,2.3,7.69,4.02,10.93c.73,1.37,2.41,2.6,3,4c4.96,11.76,10.32,23.75,16.31,35.15c2.29,4.35,5.37,8.53,7.69,12.85c2.62,4.89,5.12,12.12,9,16c3.71-1.08,7.47-1.06,11.17-1.97c8.77-2.15,18.18-5.01,26.83-8.03Z"/>
+          <path d="M822,130c.99-2.81,1.48-7.25,0-10c-2.49-4.65-41.14-18.96-46.83-18.24c-5.32,.68-8.95,7.38-6.17,12.24c1.94,3.38,7.37,5.75,10.88,6.97c7.84,2.73,26.76,11.64,33.77,11.86c2.93,.1,5.97-1.19,8.35-2.83Z"/>
+          <path d="M1295,105c0,.34,0,.67,0,1c-1.7,.68-3.35,1.34-5,2c-2.78,13.57,9.99,25.6,15.67,37.32c1.78,3.66,6.31,12.09,11.18,11.62c18.49-1.81,5.21-16.43,1.15-23.94c-3.03-5.6-5.88-11.24-9.22-16.73c-1.75-2.87-5.56-10.04-8.78-11.27c-1.29-.49-3.64-.19-5,0Z"/>
+          <path d="M1271,107c0,.34,0,.67,0,1c-6.93-.08-13.33,.72-20.1,1.01c-6.25,.27-24.54-2.29-26.9,5.6c-1.35,4.5,1.52,10.63,5.96,12.26c2.75,1.01,45.07-2.16,47.5-3.73c8.36-5.41,1.14-15.11-6.46-16.14Z"/>
+          <path d="M720,151c11.59,4.27,27.51-15.61,35.74-22.86c2.14-1.89,7.59-6.36,8.26-9.14c1.43-5.92-5.51-12.96-11.42-11c-3.32,1.1-34.72,30.43-35.71,33.49c-1.02,3.14,1.15,7.12,3.13,9.51Z"/>
+          <path d="M834,118c-.96,2.8-1.44,7.25,0,10c.87,1.67,3.49,3.38,5.16,4.15c3.98,1.84,37.28,12.76,40.02,12.67c9.37-.32,11.18-10.59,4.78-16.16c-2.69-2.34-5.45-1.97-8.38-3.37c-5.32-2.55-12.02-3.27-17.58-5.29c-4.18-1.51-8.78-3.86-13-5c-3.83-1.03-8.36,.05-11,3Z"/>
+          <path d="M1215,135c.97-3.78,1.56-8.93-1.41-12.12c-.93-1.01-2.87-1.95-4.23-2.17c-6.39-1.04-39.99-1.42-45.01,.9c-4.73,2.18-6.47,7.91-4.15,12.45c2.32,4.55,6.01,4.44,10.55,4.42c13.91-.06,31.34,1.9,44.25-3.48Z"/>
+          <path d="M899,128c-1.46,4.26-1.45,9.27,2.1,12.48c2.36,2.13,42.08,12.06,45.65,11.27c2.67-.59,4.61-2.83,6.04-4.99c1.3-1.95,1.49-4.71,.21-6.76c-2.48-3.97-7.59-5.99-12-6.5c-9.84-1.13-34.96-13.35-42-5.5Z"/>
+          <path d="M1095,142c1.26,1.26,2.5,2.98,4.22,3.61c2.09,.76,36.08,2.95,39.61,2.83c4.56-.16,8.15-.13,11.14-4.04c1.63-2.13,1.62-4.69,.94-7.23c-2.71-10.27-20.05-6.15-27.91-7.17c-5.95-.78-24.11-3.99-28,2c-1.58,2.43-.77,7.42,0,10Z"/>
+          <path d="M1019,151c.4-2.81,.64-6.88-1.19-9.31c-.99-1.32-3.46-2.49-4.98-3.05c-6.29-2.34-14.06-3.09-20.68-4.41c-7.45-1.49-34.97-9.99-28.46,7.99c2.05,5.66,8.23,6.36,13.17,7.35c6.92,1.39,13.85,2.57,20.77,3.93c3.52,.69,7.9,2.34,11.37,2.5c3.84,.18,7.53-2.32,10-5Z"/>
+          <path d="M1083,139c-2.39-.8-4.72-2.26-7.12-2.8c-5.36-1.19-38.95-4.93-41.88-3.2c-3.08,1.81-7.15,4.16-5.78,8.79c.74,2.52,2.1,5.65,4.51,6.93c3.53,1.89,40.84,6.08,45.83,5.03c1.34-.28,2.87-1.1,3.92-1.96c4.28-3.51,2.8-8.47,.52-12.79Z"/>
+          <path d="M234,281c15.95,6.2,31.51,13.51,47.5,19.64c10.87,4.16,22.55,6.61,33.5,10.36c5.23,1.79,11.1,4.06,16.44,5.32c39.91,9.45,81.39,14.78,122.41,12.76c85.67-4.21,177.96-38.72,244.65-92.08c15.65-12.52,68.3-61.93,75.5-78c11.8,0,37.24,7,49.96,9.71c27.33,5.81,56.35,10.24,84.12,13.23c107.9,11.63,214.79,6.29,321.55-15.06c7.83-1.57,37.27-5.86,42.37-8.88c11.48,10.91,21.18,25.04,32.02,36.77c18.19,19.66,38.74,37.35,60.05,53.68c15.84,12.13,33.53,21.38,50.93,30.55c17.21,9.06,34.56,17.6,53.2,23.89c8.85,2.98,17.81,6.02,26.7,8.84c2.3,.72,4.92,.55,7.1,1.27c68.29,22.62,145.66,19.98,215.2,3.02c4.94-1.2,9.94-3.48,14.8-5.02c11.1-3.52,22.62-6.29,33.58-10.36c16.06-5.96,31.48-13.44,47.42-19.64c6.44,7.9,9.39,18.69,15,27c5.02,7.44,9.13,15.46,14,23c.92,1.42,1.08,3.58,2,5c4.45,6.85,10.18,15.2,13,23c-1.66,1.66-29.27,24.6-30,25c-1.1,.6-2.37,.6-3.38,1.46c-1.76,1.52-2.81,4.18-4.62,5.54c-1.52,1.14-3.24,1.6-4.71,3.01c-35.96,34.4-66.34,71.16-93.29,112.99c-2.25,3.5-4.1,8.3-6,12c-5.22,10.14-11.67,20.15-17.08,30.31c-15.03,28.25-24.02,59.74-33.92,89.69c-14.19,42.95-23.06,89.7-27.94,135.08c-1.67,15.49-3.05,31.31-4,46.87c-.29,4.58,.54,9.55-.06,14.05c-.29,2.14-1.04,4.09-1.13,6.31c-.61,16.17-.01,32.62,0,48.82c.01,20.84-.43,41.76,.02,62.58c.07,3.49,1.15,6.69,1.21,10.16c1.29,73.8,8.23,145.7,21.9,218.56c2.83,15.07,5.29,30.86,8.95,45.7c11.42,46.19,27.83,91.48,45.05,136.22c.69,1.78,2.36,3.06,3,4.65c1.84,4.57,3.24,9.51,5.29,13.99c.66,1.44,2.17,2.67,2.71,4.01c8.68,21.52,19.17,42.71,31,63c3.2-.44,16.68-3.62,19-5c0-4.18-15.02-30.02-18-36c-19.16-38.41-37-80.44-50-122c-3.02-9.64-6.14-19.39-9-29c-1.69-5.7-2.2-12.38-4-18c-2.51-7.84-3.98-15.56-6.05-23.49c-.4-1.56-1.64-3.09-1.95-4.51c-.33-1.51,.14-3.29-.24-4.92c-.34-1.45-1.48-2.76-1.76-4.08c-7.02-32.9-13.07-67.35-17-101c-2.55-21.86-4.01-44.11-5.98-66.1c-.77-8.7,.16-18.33-1.02-26.9c-1.01-7.35,.11-14.95-1-22c-.37-2.35-1.05-4.43-1.1-6.87c-.16-7.73,1.19-16.55,.1-24.13c-2.25-15.68-1.14-32.34-1.13-48.26c.02-35.25,.19-69.97,4.07-104.83c3.64-32.82,6.01-65.27,13.75-97.57c.5-2.08-.2-4.43,.31-6.34c3.17-11.89,5.85-23.9,9.06-35.82c1.32-4.88,3.76-9.94,5.05-14.81c5.78-21.81,13.55-43.89,22.85-64.47c1.54-3.41,2.31-7.75,4.04-10.9c3.42-6.22,5.91-12.49,9.06-18.88c1.88-3.81,4.84-7.59,6.94-11.12c1.16-1.95,1.46-4.72,2.68-6.84c8.94-15.52,18.49-31.19,28.83-45.85c8.72-12.37,19.63-23.94,27.67-36.31c1.34-2.07,4.61-3.02,5.82-5c9.61-15.71,75.6-74.27,93-82c0-.62,.2-2.5,0-3c-.26-.64-1.6-1.36-2-2c-3.08-4.87-5.86-10.13-9-15c-.92-1.42-1.08-3.58-2-5c-7.21-11.11-13.87-23.21-20-35c-3.86-7.43-9.07-14.56-13-22c-1.91-3.62-3.72-8.63-6-12c-3.21-4.76-6.99-11.42-9-17c-6.49,0-15.63,6.06-21.31,9.08C1782,274.56,1758.09,282.4,1737,289c-5.09,1.59-11.02,2.27-16,4c-5.74,1.99-12.48,4.32-18.44,5.56c-13.3,2.78-27.11,5.88-40.56,7.44c-5.8,.67-12.25,.16-18,1c-6.56,.96-14.09,1.98-20.69,2.13c-80.62,1.78-177.71-27.23-242.6-74.07c-38.57-27.84-70.24-61.95-99.71-99.06c-17.16,4.45-35.14,7.43-52.51,10.9c-30.93,6.19-62.19,11.44-93.49,15.1c-5.54,.65-11.48,.3-17,1c-9.64,1.22-19.42,2.11-29.1,2.98c-3.24,.28-6.71-.43-9.9,.02c-2.08,.29-3.97,1.07-6.13,1.1c-5.38,.08-10.76-.32-16.14-.13c-2.35,.08-4.7,1.07-7.16,1.16c-15.34,.54-31.3,.45-46.66-.03c-3.11-.1-5.99-1.14-9.04-1.2c-29.63-.56-58.87-3.11-88.4-6.51c-30.7-3.53-61.05-9.11-91.36-15.17c-9.1-1.82-19.91-5.32-29.11-6.22c-1.51-.15-3.57,.38-5,0c-2.56-.69-4.27-2.23-7.17-2.49c-.95-.08-5.17-.81-5.83-.51c-2.26,1.02-12.95,15.96-15.44,18.94c-24.53,29.4-52.53,58.29-84.03,80.31C643.9,251.76,605.38,272.85,578,282c-7.56,2.53-15.52,4.37-23,7c-13.58,4.76-27.56,8.43-41.62,11.16c-1.84,.36-3.31,1.52-5.12,1.92c-7.4,1.65-15.75,3.05-23.26,3.92c-5.48,.64-11.6,.2-17,1c-6.22,.93-13.42,1.99-19.69,2.13c-14,.31-27.25-1.53-41.02-2.11c-16.84-.72-33.2-3.11-49.62-6.87c-1.79-.41-3.97,.3-5.67-.15c-18.25-4.86-36.17-10.06-54.32-16.11c-21.4-7.13-41.6-15.3-61.31-25.42c-3.66-1.88-5.91-1.53-9.37-4.47c-5.23,5.23-7.61,12.64-11,19c-7.72,14.5-16.27,29.41-25,43c-2.71,4.21-4.59,9.79-7.2,14.19c-5.9,9.95-12.92,19.73-18.33,29.91c-.98,1.85-1.47,3.81-1.47,5.9c11.9,6.89,23.29,16.34,34.12,24.88c2.65,2.09,5.22,5.35,7.88,7.12c1.75,1.17,3.41,1.69,4.98,3.26c1.28,1.28,2.56,3.81,4.02,4.74c1.19,.76,2.43,.66,3.57,1.78c5.51,5.37,10.62,11.36,16.16,16.72c26.22,25.37,50.72,54.59,70.27,85.5c5.22,8.26,9.73,17.4,14.8,25.83c.94,1.56,1.23,3.73,2.2,5.17c3.81,5.65,5.88,11.95,9,18c.71,1.38,2.41,2.6,3,4c.64,1.51,.57,3.38,1.27,4.98c.8,1.8,2.24,3.11,3.08,4.86c5.67,11.86,11.5,25.74,15.65,38.16c5.21,15.59,10.28,31.37,15,47c.66,2.17,.3,4.85,1,7c7.66,23.52,12.63,48.96,16.39,73.64c3.89,25.55,6.3,50.89,8.59,76.46c.86,9.69-.23,20.35,1.02,29.9c.26,2.02,1.03,3.9,1.13,6c1.32,30.18,.47,61.43-.01,91.68c-.06,3.53-1.18,6.76-1.22,10.28c-.86,92.93-11.42,186.79-32.89,277.24c-3.66,15.43-8.85,30.76-13.8,45.84c-5.79,17.63-11.26,35.32-17.94,52.83c-3.45,9.02-8.36,18.08-11.27,27.13c-.48,1.49-.33,3.61-1,5c-3.84,7.99-8.2,15.86-11.84,24.02c-4.3,9.65-8.24,19.64-13.16,28.98c-3.84,7.28-15,23.44-15,31c5.52-.31,12.49,2.57,18,4c8.18-8.18,11.73-21,17-31c17.82-33.82,33.03-69.89,45.49-106.5c10.37-30.51,20.09-61.05,26.63-92.44c.46-2.23,1.95-4.12,2.44-6.5c10.02-47.84,16.89-95.62,22.37-143.92c1.51-13.33,2.27-27.44,3.02-40.85c.21-3.84-.45-8.03,.05-11.79c.94-7.02-.03-14.25,1-21c.36-2.38,1.07-4.49,1.1-6.96c.08-8.02-1.19-17.18-.1-25.04c3.06-22.16,1.11-46.5,1.13-69.01c.05-67.52-4.39-133.78-19.13-199.99c-2.74-12.29-4.62-24.95-8.16-36.87c-5.3-17.86-10.8-36.75-17.59-54.28c-2.67-6.89-5.26-14.03-8.27-20.78c-1.85-4.13-4.66-8.82-5.98-13.07c-.52-1.67-.51-3.33-1.26-4.99c-4.61-10.2-10.09-20.53-15.74-30.01c-1.16-1.95-1.46-4.72-2.68-6.84c-10.89-18.92-22.81-38.66-35.82-56.22c-6-8.1-12.25-16.01-18.6-23.84c-1.29-1.58-4.01-3.44-4.9-5.1c-.59-1.11-.6-2.38-1.46-3.38c-1.52-1.76-4.18-2.81-5.54-4.62c-11.92-15.85-63.83-65.99-81-74c1.41-7.9,9.01-16.47,13.03-23.31c5.32-9.04,9.67-18.53,14.97-27.69c5.03-8.7,12.15-18.37,15-28Z"/>
+          <path d="M1330.5,162.94c.32,1.98,.64,3.77,1.67,5.53c3.17,5.44,22.06,31.18,27.28,34.17c2.77,1.58,5.45,1.71,8.32,.28c12.21-6.08-3.01-20.23-7.33-25.98c-4.18-5.56-12.61-19.22-18.86-21.73c-4.73-1.89-10.31,3.2-11.08,7.73Z"/>
+          <path d="M720,173c2.92-7.92-1.64-17.06-11.03-13.74c-1.69,.6-34.42,24.07-35.81,25.76c-1.98,2.41-2.45,4.14-1.67,7.17c1.27,4.94,4.88,7.61,10.01,6.51c5.08-1.08,32.18-21.31,38.5-25.7Z"/>
+          <path d="M1384,199c0,2.04-3.56,4.59-5,6c1.93,11.61,13.25,17.27,21.06,25.06c5.89,5.87,14.37,16.85,23.06,10.53c2.59-1.88,3.32-4.9,2.69-8.03c-.99-4.88-28.48-30.37-33.8-33.33c-1.71-.95-6.02-.31-8.01-.23Z"/>
+          <path d="M622,236c8.12,2.42,14.04-2.72,21.02-5.84c2.84-1.26,6.3-1.74,8.98-3.16c1.37-.73,2.6-2.41,4-3c3.07-1.3,5.07-.93,8.01-3.22c2.37-1.86,4.98-1.56,6.89-4.35c3.59-5.24-1.98-13.97-8.09-13.87c-1.05,.02-17.96,7.46-19.81,8.44c-1.37,.72-2.6,2.41-4,3c-8.26,3.49-30.39,9.07-17,22Z"/>
+          <path d="M1841,258c20.9-1.57,3.96-20.22-1.93-27.33c-3.18-3.84-8.77-12.53-13.27-14.34c-4.12-1.65-8.94,.69-11.01,4.53c-1.39,2.6-.45,5.96,.91,8.42c2.9,5.21,20.55,27.18,25.3,28.72Z"/>
+          <path d="M192,241c.32,4.24,1.98,10.33,7,11c4.22,.56,33.71-13.42,36.81-16.9c2-2.24,2.61-4.27,1.5-7.09c-2.07-5.23-6.86-9.22-12.41-5.61c-9.09,5.93-27.52,8.97-32.9,18.6Z"/>
+          <path d="M293,263c.96-2.6,1.47-7.47,0-10c-1.11-1.91-34.81-23.82-38-25c-2.15-.79-6.13-.33-8.09,.79c-1.29,.74-2.44,2.92-3.05,4.29c-3.53,8.03,6.31,12.06,11.31,15.81c4.24,3.17,25.78,17.46,29.77,17.49c2.91,.02,5.89-1.58,8.06-3.38Z"/>
+          <path d="M1442,232c-3.42,3.42-8.22,3.82-6.81,10.63c.47,2.26,2.76,4.69,4.5,6.09c3.38,2.71,33.98,22.04,36.31,22.28c5.97,.62,10.12-4.1,9.91-9.63c-.12-3.26-3.41-6.56-5.96-8.28c-7.63-5.14-30.04-20.39-37.95-21.09Z"/>
+          <path d="M1754,259c11.84,3.44,31.21-6.23,43.33-8.37c3.6-.64,8.43-1.81,9.39-5.77c.87-3.54-1.09-10.17-4.72-11.86c-4.07-1.89-31.38,7.32-37,9c-2.17,.65-4.82,.32-7,1c-2.14,.67-5.3,2.94-6.37,4.94c-1.73,3.21,1.18,8.21,2.37,11.06Z"/>
+          <path d="M1094,379c0-6.95-3.99-13.56-6-20c-2.16-6.9-15.95-48.86-15.64-52.29c.64-6.93,6.69-17.34,9.39-24.09c4.8-11.99,2.68-14.87,16.25-17.62c-.07-8.22-.81-16.95,1-25c-6.24-1.34-9.95-4.63-16.81-2.62c-2.1,.62-5.91,2.53-7.38,4.17c-6.64,7.43-19.77,40.25-21.81,50.45c-4,0-8,0-12,0c0-6.62-.96-14.52,0-21c1.11-7.51,2.69-27.25,1-34c-7.18,.07-15.01,.78-22-1c-.93,2.8-1.82,5.6-2.05,8.55c-.49,6.33,.96,13.21,.05,19.45c-1.2,8.24-5.32,106.01-4.56,108.53c.05,.19,.45,1.34,.56,1.47c3.1,3.64,17.46,2.08,22,2c2.41-9.63,1.71-17.58,1.94-27.36c.07-2.99,1.1-5.73,1.16-8.68c.13-6.64-.95-13.48,.9-19.96c4,0,8,0,12,0c.93,6.82,4,12.61,6,19c4.05,12.94,7.59,26.08,12,39c7.7-.07,16.54-.96,24,1Z"/>
+          <path d="M605,237c0,.34,0,.67,0,1c-7.11,.82-35.09,7.96-41.14,11.09c-6.68,3.46-5.31,14.6,1.79,15.76C570.97,265.71,613,254.04,615,250c.91-1.84,.23-5.88-.54-7.71c-1.75-4.17-5.31-5.01-9.46-5.29Z"/>
+          <path d="M912,297c-9.37,2.19-28.62,5.26-38,5c-1.86-8.22-3.14-17.62-3-26c9.46-2.01,43.44-4.58,49-8c-2.11-7.73-1.06-19.35-5-26c-9.28-.26-19.97,2.86-29.31,4.13c-14,1.91-28.94,2.77-42.69,5.87c3.43,20.07,15.33,128.36,20,137c10.33-1.06,20.53-3.09,30.83-4.33c13.45-1.6,28.01-2.7,41.17-5.67c-1.52-8.92-2.01-18.21-4-27c-15.45,2.21-33.08,2.82-48,7c-3.63-6.05-5.2-21.82-5-29c12.61-3.53,26.26-3.12,39-6c-2.28-8.79-3.26-18.06-5-27Z"/>
+          <path d="M1149,244c-6.38,1.56-10.96,6.41-13.88,12.19c-1.64,3.22-3.92,8.71-4.68,12.25c-3.14,14.59-4.13,29.81-6.44,44.56c-1.78,11.35-4.64,23.84-5.09,35.23c-.29,7.18-.2,19.15,3.47,25.46c1.46,2.52,3.88,6.12,6.56,7.44c10.53,5.19,43.61,10.45,55.04,8.02c6.93-1.48,11.73-6.07,14.9-12.34c1.64-3.22,3.92-8.71,4.68-12.25c3.14-14.59,4.13-29.81,6.44-44.56c2.29-14.62,6.08-30.75,5.03-45.52c-.52-7.22-2.17-14.91-7.17-20.39c-6.19-6.78-19.43-6.77-27.86-8.09c-7.99-1.25-23.72-5.64-31-2Zm8,28c6.05-.09,28.44,.34,31.75,5.34c1.6,2.42,2.4,5.76,2.25,8.66c-.56,10.62-3.34,22.4-5,33c-1.7,10.85-1.59,24.87-5.03,35.1c-.62,1.84-3.2,6.06-4.97,6.9c-4.09,1.94-19.88-1.43-24.73-2.23c-10.28-1.68-7.93-10.93-7.09-18.27c1.54-13.52,3.72-27.06,5.82-40.5c1.04-6.61,.87-15.56,3.18-21.72c.88-2.33,2.7-4.05,3.82-6.28Z"/>
+          <path d="M355,271c-7.38-2.46-38.85-19.81-43.82-19.12c-2.12,.29-6.17,3.68-6.74,5.67c-1.15,4.06,.16,7.49,3.08,10.32c1.86,1.8,37.18,17.7,39.84,17.94c9.12,.84,12.52-7.87,7.64-14.81Z"/>
+          <path d="M1497,260c-1.09,2.52-1.35,6.49,0,9c2.64,4.9,38.66,20.2,44.59,20.15c2.83-.03,4.49-1.12,6.33-3.22c7.23-8.27-4.41-13.76-10.29-16.6c-6.25-3.02-27.52-13.57-33.32-13.52c-2.83,.03-5.22,2.43-7.31,4.19Z"/>
+          <path d="M805,257c0,.34,0,.67,0,1c-4.03-.22-15.12,2.12-18,5c7.08,35.38,14.92,70.61,22,106c-4,4-15.3,4.86-21,6c-4.78-8.61-16.58-72.95-19.5-87.44c-1.18-5.85-1.61-15.69-4.5-20.56c-6.82,0-15.26,2.65-22,4c0,8.53,3.51,18.48,5.19,26.92c5.38,27.07,11.4,54.01,16.81,81.08c-3.08,1.83-16.84,4.58-21,5c-4.72-7.09-5.75-20.91-7.46-29.34c-3.53-17.39-7.53-34.7-11.04-52.1c-1.48-7.31-2.11-16.78-4.37-23.65c-.39-1.16-1.28-2.06-2.13-2.91c-6.92,1.79-13.9,3.17-21,4c0,8.95,3.28,19.17,5.19,27.95c3.21,14.79,6.31,29.66,9.31,44.49c2.63,12.98,7.23,27.51,8.5,40.56c.7,7.18,2.39,16.05,5,23c23.66-4.6,47.33-9.75,70.9-14.79c13.56-2.89,27.34-6.6,41.1-8.21c0-9.45-3.61-20.12-5.5-29.44c-4.06-20.07-8.04-40.24-12.46-60.24c-3.28-14.85-7.28-30.23-9.04-45.32c-1.7-.34-3.35-.67-5-1Z"/>
+          <path d="M1741,258c-7.98-1.16-18.4,1.56-26.56,2.63c-7.41,.97-30.38,.59-24.85,13.51c1.23,2.87,2.84,4.72,5.98,5.45c2.97,.7,41.35-3.62,44.93-5.01c8.13-3.16,5.75-12.1,.5-16.58Z"/>
+          <path d="M1864,260c-4.47-.88-10.19-.65-12.25,4.31c-.93,2.26-.43,5.75,.17,8.03c1.11,4.23,13.97,38.29,15.77,40.04c2.73,2.65,8.54,2.45,11.41,.37c3.66-2.65,3.16-7.21,2.22-11.15c-1.36-5.7-13.96-38.6-17.32-41.6Z"/>
+          <path d="M1291,352c-1.53,5.91-11.77,51.27-11,54c.33,1.16,2,2.47,3.07,2.91c2.45,1.02,16.83,4.18,18.93,3.09c1.42-.74,2.26-2.86,2.56-4.31c3.46-16.53,27.8-124.35,25.44-131.69c-3.31-.66-18.79-5-21-4c-2.82,1.27-11.19,45.99-12,52c-5.29,0-28.64-3.64-32-7c1.25-6.25,10.86-46.95,10-50c-1.29-4.58-18.75-6.1-23-6c-4.74,9.49-7.37,34.4-10,46c-6.3,27.76-12.75,56.27-17.57,84.3c-.34,1.98-.04,3.8,.57,5.7c3.31,.66,18.79,5,21,4c3.1-1.4,11.36-47.59,12-54c4.81-2.41,26.19,4.21,33,5Z"/>
+          <path d="M202,272c-.34-6.71-7.17-14.62-13.9-9.04c-3.15,2.62-27.01,32.4-27.91,36.04c-1.06,4.28,1.15,8.37,4.7,10.55c8.87,5.44,17.44-11.41,21.89-17.03c4.51-5.7,12.78-13.96,15.22-20.52Z"/>
+          <path d="M499.94,267.25c-2.69,2.43-3.18,4.42-2.76,8.03c.38,3.27,2.06,6.53,5.34,7.63c1.64,.55,43.85-3.79,46.46-4.83c2.17-.87,3.99-3.09,4.76-5.27c.6-1.71-.14-4.14-.88-5.76c-3.23-7-9.29-5.87-15.86-5.09c-5.23,.61-10.39,1.58-15.68,2.13c-6.8,.7-15.05,.57-21.38,3.16Z"/>
+          <path d="M423,290c.68-3.42-.2-7.2-2.83-9.63c-2.28-2.11-41.73-12.92-45.3-12.67c-3.8,.26-4.75,1.62-6.71,4.56c-1.79,2.69-.98,6.51,.64,9.08c2.07,3.27,9.1,5.41,12.88,6.03c6.19,1.03,29.58,9.14,33.26,8.57c3.32-.52,6.12-3.43,8.06-5.94Z"/>
+          <path d="M1614,294c.79-3.65,1.94-9.83-1.08-12.79c-2.04-2-43.17-11.57-45.89-11.01c-8.29,1.68-10.79,12.02-3.13,16.47c2.25,1.31,4.82,.65,7.1,1.33c4.36,1.31,8.85,1.75,13,3c9.74,2.94,20.04,7.31,30,3Z"/>
+          <path d="M1624,280c.38,4,2.75,7.74,6.52,9.34c5.39,2.28,14.77,.38,20.73,.64c8.25,.36,39.98,6.14,28.45-13.05c-2.28-3.8-11.2-4.07-15.4-4.01c-5.56,.07-11.32,.43-16.87,.09c-9.21-.57-19.06-4.44-23.43,6.99Z"/>
+          <path d="M434,288c2.56,.85,5.07,2.44,7.67,2.95c5.62,1.13,31.5,2.57,37.38,2.18c3.11-.2,7.28-.74,8.84-3.66c2.53-4.74,.03-10.81-4.68-13.12c-3.81-1.87-14.56-.72-19.21-1.35c-6.65-.9-19.32-3.55-25.65-1.96c-6.87,1.71-7.26,9.87-4.35,14.96Z"/>
+          <path d="M659,291c0,.34,0,.67,0,1c-7.83,1.38-15.47,4.49-23,7c.18,10.92-1.22,22.19-1.92,33.09c-.27,4.21,.48,8.78-.08,12.91c-.27,2.01-1.06,3.86-1.1,5.95c-.08,4.78-.18,32.39-1.08,34.96c-.16,.45-.5,.77-.82,1.09c-5.42-9.76-22.54-74.89-25-77c-2.39-2.05-18.1,4.35-22,5c0,7.62,3.81,14.01,6,21c5.95,19.03,12.06,38,18,57c1.51,4.84,2.32,10.2,4,15c4.2,11.97,10.55,26.41,12,39c7.98,0,17.44-4.48,25-7c-.18-10.92,1.22-22.19,1.92-33.09c.27-4.21-.48-8.78,.08-12.91c.27-2.01,1.06-3.86,1.1-5.95c.08-4.78,.18-32.39,1.08-34.96c.16-.45,.5-.77,.82-1.09c5.42,9.76,22.54,74.89,25,77c2.39,2.05,18.1-4.35,22-5c0-6.67-39.75-130.75-42-133Z"/>
+          <path d="M1419,444c-.1-5.29,.97-10.04,1.1-15.13c.14-5.4-.88-11.57-.1-16.87c.31-2.08,1.04-3.98,1.1-6.13c.33-12.42,.42-24.67,.87-37.08c.08-2.28,1.06-4.48,1.13-6.83c.14-5.12-.86-10.94-.1-15.96c1.1-7.2,.71-13.56,.95-20.78c.24-7.78,1.13-15.26,1.05-23.22c-7.3-3.9-17.06-5.23-25-8c-3.47,3.47-71.49,117.89-73,123c29.81,9.94,21.12,10.98,37-15c4.88,2.81,25.08,8.32,31,9c0,3.65-1.71,23.52-1,25c1.85,3.88,8.68,3.93,12,5c4.73,1.53,7.81,3,13,3Zm-20-105c1.95,6.57,.34,40.99-3,46c-5.26-.88-14.46-3.38-19-6c4.44-9.57,20.51-31.67,22-40Z"/>
+          <path d="M1884,321c-1.09,8.53,10.42,34.12,14.67,42.36c.79,1.53,1.16,4.38,2.33,5.64c5,5.35,14.79,.18,14.81-6.6c.01-4.48-16.46-43.36-19.74-45.06c-4.63-2.4-8.81,.71-12.07,3.66Z"/>
+          <path d="M168,333c1.62-5.26,1.09-9.36-3.57-12.8c-1.46-1.08-3.67-2.05-5.43-1.3c-4.43,1.89-31.29,32.26-32.76,36.92c-1.78,5.63,4.18,11.61,9.64,10.95c5.85-.7,13.49-11.95,17.36-16.61c4.84-5.83,9.81-11.46,14.76-17.16Z"/>
+          <path d="M335,389c-6.17-6.17-93.28-67.09-99-69c-.34,.34-.67,.67-1,1c3.92,11.75,10.35,24.93,12,37c13.21,5.44,78.25,31,88,31Z"/>
+          <path d="M1810,320c0,.34,0,.67,0,1c-7.2,4.11-13.58,9.71-20.49,14.28c-19.54,12.89-38.33,26.86-57.72,39.96c-5.47,3.69-11.71,9.73-17.79,11.76c0,1.02,0,2.01,0,3c6.13-1.31,12.65-4.6,18.61-6.81c15.14-5.61,30.2-12.1,45.39-17.19c5.84-1.96,16.1-3.75,21-7c2.81-1.86,13.19-33.14,14-38c-1.02-.34-2.01-.67-3-1Z"/>
+          <path d="M1488,412c9.11,4.91,21.1,8.78,31,12c-4.24,13.01-19,42.73-19,54c7.01,2.8,13.43,6.13,21,7c3.37-6.5,5.22-13.31,8-20c6.99-16.84,13.01-34.17,20-51c7.57-18.23,16.02-37.21,22-56c-4.09-4.74-15.77-9-22-9c-8.27,15.35-11.92,33.42-20,49c-9.31-3.72-20.23-9.37-30-11c3.36-15.11,18-37.99,18-52c-7.01-2.8-13.43-6.13-21-7c-3.37,6.5-5.22,13.31-8,20c-6.99,16.84-13.01,34.17-20,51c-6.83,16.44-14.34,33.45-19.86,50.36c-.81,2.48-1.14,5.04-1.14,7.64c6.2,2.41,13.18,4.86,19,8c4.67-4.04,20.77-45.63,22-53Z"/>
+          <path d="M597,458c-7.85-15.15-47.77-126.03-50-128c-.26-.23-2.12-.69-2.59-.75c-1.58-.21-58.51,23.18-66.41,25.75c2.95,17.69,37.35,96.27,33.44,105.81c-1.18,2.87-4.81,3.56-7.44,4.19c0,2.47,6.86,22.97,8,24c3.48,3.16,19.49-3.02,22.06-6.15c1.8-2.19,3.83-10,4-12.91c.87-14.86-18.5-62.21-23.86-78.34c-1.9-5.7-5.2-12.5-5.2-18.6c7.6-4.09,16.41-5.91,24-10c4.41,4.41,5.71,12.17,8.04,17.87C545.98,392.98,570.6,461.58,576,466c6.96-2.79,13.86-5.68,21-8Z"/>
+          <path d="M170,413c3.19-.13,7.39-.84,9.42-3.52c7.02-9.31-10.98-20.24-16.3-25.56c-4.17-4.18-11.2-13.73-16.6-15.64c-4.13-1.47-6.53-.44-9.44,2.38c-1.56,1.52-2.79,3.9-2.38,6.11c.76,4.18,2.94,7.08,6.18,9.73c4.78,3.92,9.99,8.42,14.32,12.81c4.76,4.82,8.74,10.28,14.8,13.69Z"/>
+          <path d="M387,382c-7.28,1.89-14.72,3.11-22,5c0,9.12,3.88,21.41,5.7,30.51c6.1,30.49,14.55,61.67,18.33,92.39c.49,3.96,2.47,7.78,2.97,12.1c5.4,0,18.41-2.13,23-5c-3.59-17.96-8.12-35.93-11-54c3.43-2.14,3.43-2.14,12-3c7.13,11.88,14.63,23.38,22,35c3.38,5.33,5.31,11.31,10,16c7.71-1.54,15.16-3.21,23-4c0-1.22,.12-2.53-.5-3.64c-5.45-9.71-12.58-19-18.5-28.36c-4.4-6.95-8.01-14.72-12.6-21.71c-1.73-2.65-5.26-6.67-6.4-9.29c-.85-1.95,4.53-39.93,5.75-42.81c1.45-3.42,5.67-3.61,8.25-6.19c-1.46-7.53-4.21-15.31-4-23c-3.33-.67-6.67-1.33-10-2c-2.54,2.54-7.38,1.46-10.43,4.76c-8.49,9.21-11.12,44.68-12.57,58.24c-3.99,.47-7.98,1-12,1c-4.4-16.97-7.65-34.77-11-52Z"/>
+          <path d="M1865,407c11.05,3.97,31.34-11.28,41.94-15.59c4.21-1.72,7.76-3.97,7.95-8.95c.16-4.2-3.99-9.9-8.58-9.9c-1.54,0-35.76,17.24-39.31,19.44c-1.6,.99-3.59,2.97-4.5,4.63c-1.99,3.65,.13,7.42,2.5,10.37Z"/>
+          <path d="M1561,501c2.37,.79,4.73,2.29,7.11,2.78c1.54,.32,3.5-.16,4.89,.22c18.39,5.01,12.57,2.23,21.8-12.85c1.65-2.69,1.84-4.79,4.2-7.15c3.53,2.09,26.01,6.6,31,7c-.09,5.66-1.95,21.93,2,26c2.69,2.78,6.01,1.19,9,2c5.56,1.5,8.95,3,15,3c.09-5.2-.99-9.83-1.1-14.87c-.37-18.21-.31-36.27-.83-54.48c-.09-3.29-1.11-6.31-1.17-9.61c-.12-7.49,.4-15.03,.17-22.52c-.1-3.2-1.11-6.13-1.17-9.34c-.18-10.35,1.03-20.95-.9-31.18c-4.04-1.69-21.19-7.27-25-6c-.57,.19-1.09,1.27-1.25,1.76c-1.9,5.68-6.3,11.59-8.89,17.08c-6.37,13.5-13.01,26.7-20.2,39.89c-1.34,2.45-2.15,6.15-3.66,8.27c-.74,1.04-1.72,1.61-2.32,2.82c-9.36,18.95-17.44,39.29-28.68,57.18Zm68-83c3.45,12.09,1.05,33.91,1,47c-5.82-.95-16.91-1.91-21-6c5.78-6.83,15.28-31.55,20-41Z"/>
+          <path d="M194,407c-2.6,2.6-6.41,3.63-6.44,8c-.03,5.12,25.66,38.59,30.44,41c4.06,2.05,11.42-2.74,12-7c.54-3.98-3.39-8.69-5.58-11.48c-4.64-5.89-17.76-25.16-23.03-28.83c-2.22-1.54-4.78-1.59-7.39-1.69Z"/>
+          <path d="M335,430c-5.28-6.12-39.63-19.25-49-23c-.34,.68-.67,1.34-1,2c4.57,4.57,18.56,28.54,22,30c3.22,1.37,9.1-2.01,12-3c4.72-1.6,12.44-2.44,16-6Z"/>
+          <path d="M1761,407c-3.74,3.74-34.35,16.54-41,19c-1.29,.48-5.06,1.12-6,2c-.27,.25-.84,2.52-1,3c2.22,1.23,25.86,9.33,27,9c3.58-1.05,19.33-26.28,23-31c-.68-.68-1.34-1.34-2-2Z"/>
+          <path d="M1858,413c-1.9-.59-3.93-1.36-5.93-.78c-5.3,1.53-26.14,18.14-32.81,22.45c-3.24,2.1-7.98,5.82-6.98,10.21c1.06,4.69,4.47,7.49,9.28,6.85c5.02-.67,39.33-23.48,41.08-27.57c1.79-4.17-1.39-8.81-4.64-11.16Z"/>
+          <path d="M247,454c-3.65-.5-7.7-.52-10.11,2.74c-6.44,8.76,6.45,21.53,10.11,29.26c2.04,4.32,7.53,16.58,11.42,18.78c4,2.26,8.78,.82,11.97-2.18c2.44-2.28,1.54-7.48-.02-10c-4.63-7.47-18.4-34.72-23.37-38.6Z"/>
+          <path d="M1770,491c-.89,5.47,.76,9.65,6.24,11.73c7.75,2.95,14.89-10.68,19.76-13.73c4.36-2.73,20.4-15.85,21-21c.2-1.7-1.07-4.19-2.01-5.54c-1.46-2.1-2.69-3.63-5.28-4.13c-2.33-.44-4.35,.07-6.26,1.45c-5.79,4.15-13.26,10.45-17.72,15.94c-2.19,2.69-4.16,2.99-6.32,5.06c-3.19,3.04-6.49,6.88-9.41,10.22Z"/>
+          <path d="M591,737c-5.7,6-12.9,10.43-19,16c-21.56,19.71-40.97,37.37-54.06,63.88c-2.11,4.28-4.82,7.82-6.52,12.49c-.79,2.17-.72,4.52-1.42,6.63c-1.99,6-3.79,9.44-2,16c8.64-6.82,26.06-25,37-25c-33.65,45.88-52.27,91.1-39,149c3.21,13.98,6.25,28.66,14,41c1.02,0,2.01,0,3,0c1.54-4.27,13.34-25.19,17-27c.37-.18,2.48,0,3,0c4.87,34.07,15.04,64.68,37.1,91.53c3.14,3.82,7.68,10.47,12.9,10.47c0-6.14-.37-20.63,4-25c4.58,7.63,9.47,16.92,16,23c17.45-5.55,34.19-12.17,52.03-16.18c10.03-2.26,32.4-3.26,39.97-6.82c-1.11-6.2-7.92-15.52-10-23.24c-4.76-17.72-.57-22.11-1-37.76c1.02,0,2.01,0,3,0c3.08,5.55,3.64,12.27,6.25,17.95c5.39,11.76,21.22,37.8,33.04,43.45c3.78,1.8,6.89,1.03,10.71,1.6c3.13,.47,4.82,1.02,8,0c-.28-12.67,1.67-28.95,6.33-40.68c2.76-6.95,7.44-14.63,9.67-21.32c1.02,0,2.01,0,3,0c-.25,29.28,.16,43.56,15,69c.62-.41,2.65-1.47,3-2c3.26-4.98,1.18-19,10-19c-.22,4.82,1.24,6.68,2.16,11c6.05,28.54,23.21,58.7,39.89,82.44c3.43,4.88,11.95,12.77,11.95,18.56c-7.49-3.61-13.76-8.56-20.47-13.25c-24.69-17.25-35.94-30.67-54.53-53.75c-8.53,5.69-5.82,17.55-8,26c-1.36-.68-2.68-1.34-4-2c-4.51,3.73-5.14,11.66-5.13,17.23c.06,22.82,16.23,43.63,36.13,53.77c4.16,2.12,8.88,3.85,13,6c3.55,1.85,5.99,3.81,10,5c.68-.68,1.34-1.34,2-2c-2.49-4.48-5.28-12.87-5-18c4.8,0,9.77,6.33,13.51,9.43c18.45,15.31,41.67,33.14,64.49,40.57c.68-.68,1.34-1.34,2-2c-4.56-7.61-8.13-30.42-9-40c1.02-.34,2.01-.67,3-1c8.06,10.19,57.9,54,69,54c-1.5-5.98-6.61-19.39-2-24c11.72,9.18,22.77,19.76,33.39,30.1c1.86,1.81,4.22,2.82,6.1,4.57c3.7,3.42,7.41,8.03,10.77,11.85c7.5,8.52,13.62,19.92,21.74,27.48c5.58-5.58,8.8-13.05,14-19c5.01-5.74,10.04-12.07,15.57-17.27c8.77-8.25,18.55-15.61,27.43-23.73c5.48-5.01,11.47-11.46,18-15c2.69,8.08-3.45,16.97-3,25c9.44,0,51.35-36.71,60.3-44.55c1.71-1.5,5.13-6.76,6.7-7.45c.45-.2,2.42,0,3,0c0,12.43-5.39,22.18-7,34c5.58,0,7.56-3.58,12-6c8.75-4.77,19.43-10.05,29-13c5.57-1.72,8.73-2.05,13.91-5.36c8.68-5.54,17.02-15.58,26.09-19.64c2.56,7.18-5.56,13.83-3,21c19.69-4.54,57.51-25.04,73.29-37.75c6.09-4.9,11.7-11.67,17.64-16.99c14.2-12.71,31.23-24.52,48.79-31.96c14.59-6.18,29.89-11.25,45.66-13.13c3.23-.39,7.02-.71,9.7-2.75c8.07-6.14,14.03-25.53,20.92-32.42c4.13,4.13,4.11,16.19,4,22c1.02,.34,2.01,.67,3,1c20.91-25.09,34.88-50.78,43.34-82.49c1.43-5.39,2.7-22.55,5.66-25.51c2.34,2.34,6.36,6.25,8,9c3.27,5.49,4.93,14.85,10,19c7.93-7.93,9.65-18.89,13.15-29.15c9.85-28.94,10.76-62.6,2.14-92.1c-2.43-8.3-6.15-15.79-9.29-23.75c-1.68-4.24-4.23-11.53-7-15c-3.42-4.29-16-23.21-16-28c11.23,7.49,21.58,15.22,31,25c.68-.68,1.34-1.34,2-2c-1.3-4.63-1.44-9.5-2.94-14.06c-9.76-29.82-27.75-53.79-50.39-75.04c-7.97-7.49-16.94-14.17-24.67-21.9c6.81-2.27,28.85,9.85,34,15c1.36-.34,2.68-.67,4-1c-3.42-6.15-5.1-13.53-8.64-19.79c-4.74-8.38-10.87-17.18-16.8-24.77c-2.03-2.61-6.08-5.83-7.56-8.44c-.72-1.27-.67-2.44-1.78-3.57c-6.49-6.66-13.77-12.73-20.22-19.43c5.29-6.76,12.47-10.97,17.77-17.98c12.83-16.97,23.82-52.2,22.48-73.54c-.59-9.49-3.81-17.69-5.68-26.64c-2.3-11.03-12.15-31.66-20.34-39.39c-1.56-1.47-4.71-4.56-6.54-5.39c-3.65-1.64-4.78-.41-7.51-4.05C1449.61,498.94,1442.9,489,1432,482c-1.42-.91-3.51-1.15-5-2c-23.05-13.09-48.07-19.35-74.72-18.08c-6.05,.29-11.64,1.27-17.28,3.08c-2.13,.68-4.91,.25-7,1c-.77,.28-3.26,2.06-4,2c-1.4-.12-2.73-1.67-4-2c-3.68-.95-13.54,2.7-16.99,4.26c-10.8,4.89-55.43,37.7-60,37.59c-5.27-.12-32.73-15.02-39.63-18.03c-7.98-3.47-16.58-6.38-24.75-9.39c-5.55-2.05-11.75-2.97-17.46-4.49c-12.66-3.38-24.57-5.85-37.75-7.02c-17.53-1.54-44.46,1.38-61.39,6.26c-4.71,1.36-22.25,8.53-25.24,8.69c-1.86,.11-25.14-8.55-29.9-9.63c-33.06-7.53-63.98-5.95-97.41,.57c-2.1,.41-3.58,1.61-5.48,2.19c-2.15,.66-4.67,.51-6.91,1.17c-9.82,2.87-19.35,7.77-29.09,10.83c-1.67,.52-3.34,.5-4.99,1.28c-4.22,1.98-8.74,4.99-13.01,6.72c-1.54,.62-3.37,.56-4.98,1.27c-6.05,2.67-12.21,7.66-19.02,8.73c-7.75,1.22-37.41-24.48-46-30c-4.63-2.98-12.25-6.66-17.5-8.64c-3.66-1.39-9.78-3.67-13.61-3.44c-2.63,.17-2.49,2.37-6.59,1.72c-6.33-.99-12.21-3.81-18.89-4.55c-29.43-3.25-64.85,4.74-89.3,21.6c-8.19,5.65-13.22,10.99-19.27,19.16c-1.93,2.61-3.15,5.58-5.42,7.97c-3.64,3.84-8.31,2.37-12.16,6.9c-6.33,7.45-8.87,13.94-13.26,22.28c-16.12,30.64-16.03,65.35-2.61,97.47c2.9,6.94,6.27,13.75,10.94,19.69c4.1,5.22,13.72,11.99,15.67,17.84c-4.18,4.18-9.09,7.46-13.33,11.55C582.58,698.18,570.08,711.87,561,726c-2.87,4.46-4.51,10.37-7,15c-2.66,4.95-4,7.11-4,13c9.62-6.41,29.43-17,41-17Zm58-234c11.63-12.49,37.24-21.47,54-21c0-.33,0-.66,0-1c37.97-.4,62.65,15.47,88.76,41.65c6.12,6.14,13.05,13.04,17.69,20.46c4.47,7.14-2.44,12.41-7.54,16.75c-1.21,1.03-4.15,2.96-5.91,2.14c-.43-.2-22.31-22.75-25.85-25.82c-4.35-3.76-10.5-7.6-15.49-10.63c-1.78-1.08-3.71-1.85-5.66-2.55c-.66,.66-1.32,1.32-2,2c2.17,4.04,4,8.34,4,13c-6.68,0-16.48-9.76-22.94-12.7c-10.35-4.72-24.57-8.57-36.06-8.3c0,.59-.2,2.55,0,3c.17,.4,13.07,12.64,15,15c-1.46,1.46-2.22,2.18-4.37,2.19c-5.58,.03-11.78-1.94-17.42-2.26C673.57,534.28,654,539.16,646,548c7.24,4.53,18.29,3.55,26,8c0,5.03-4.52,7.29-7.65,10.81c-14.61,16.47-20.13,39.19-14.57,60.75c1.72,6.67,4.72,13.01,7.22,19.44c-12.01,0-19.23-21.93-25.47-29.39c-.47-.55-1.78-.99-2.53-.61c-1.27,.64-4.55,5.62-6,7c-4.88-10.73-4.55-24.03-2.42-35.31c.38-2.03,2.3-5.04,2.42-6.69c.04-.55-.8-2.39-1-3c-5.26,1.52-7.64,4.09-12,7c-1.82-6.55,1.97-13.47,5-19c.96-1.75,1-4.31,2-6c2.47-4.16,7-7.76,7-13c-3.38,0-5.83,.87-9,2c0-15.69,35.74-38.21,49-43c-2.78-2.78-10.78-2.95-15-4Zm762,145c0-7.1,3.59-13.78,5.61-20.42c.59-1.94,.21-3.64,.39-5.58c1.05-11.19,3.04-17.95,.56-29.5c-2.13-9.97-9.21-21.08-16.4-28.16c-1.26-1.24-5.56-4.02-6.16-5.34c-.19-.43,0-2.43,0-3c8.66-2.89,17.48-4.16,26-7c-3.38-10.14-32.89-14.4-42.41-14.35c-5.94,.04-11.72,1.56-17.59,2.35c0-7.2,10.82-13.37,15-19c-14.94-3.51-35.49,5.09-48,13c-4.1,2.6-7.89,6.26-12,9c-2.05-5.74,3-10.79,3-17c-12.25,2.19-33.39,23.37-42.22,32.43c-1.12,1.14-1.03,2.36-1.78,3.57c-.76,1.23-3.76,3.08-5,4c-4.54-2.34-13.76-10.41-13-16c.65-4.74,6.07-10.38,9-14c16.92-20.93,54.62-51.95,83-51c0-.33,0-.66,0-1c23-.28,53.39,4.56,70,22c-5,1-10,2-15,3c3.45,3.45,9.68,5.8,14,8c9.96,5.08,34,23.08,34,35c-3.38,0-5.83-.87-9-2c0,6.7,9.21,18.38,12.06,25.44c1.59,3.93,1.84,8.46,2.94,12.56c-4.27,0-7.92-3.53-12-5c-3.06,9.53,7.37,28.38-2,44c-2.33-2.33-4.67-4.67-7-7c-.99,.33-1.98,.66-3,1c-1.78,12.81-14.67,21.67-23,30Zm-257-13c8.58,0,15.76-4.06,23.81-6.02c20.71-5.05,42.06-6.48,62.19,1.02c3.12,1.16,5.9,1.28,9,3c-2.68,2.68-11.12,4.71-15,6c1.05,1.25,2.07,2.42,3.63,3.02c2.32,.88,5.1,.46,7.56,1.06c7.48,1.81,16.02,4.67,23.11,7.84c15.73,7.03,32.43,20.03,42.7,34.08c-5.52,2.17-4.55-1.37-8.75-2.14c-6.94-1.26-13.25-4.23-20.05-5.88c-10.72-2.62-21.22-3.1-32.2-2.98c0,1.88,.26,5.42-1,7c-4.57,5.72-30.61,14-38,14c0-2.87,12.91-18.23,15-24c-1.42-.51-2.81-1.01-4.34-.7c-6,1.2-12.2,6.01-17.68,8.43c-1.6,.7-3.47,.63-4.98,1.27c-1.4,.59-2.62,2.29-4,3c-1.81,.93-4.18,1.09-6,2c-1.44,.72-2.6,2.26-4,3c-4.18,2.21-8.79,3.87-13,6c-1.43,.72-2.6,2.21-4,3c-7.18,4.05-14.63,7.33-22,11c-4.66,2.32-9.31,5.58-14.05,7.75c-5.92,2.72-13.83,5.13-20.35,6.04c-10.67,1.5-16.76,1.35-24.6-6.79c-20.27-21.04,13-50.68,13-60c-22.95,8.29-44.68,39.62-44,64c-1.32,.33-2.64,.66-4,1c-2.3-2.3-5.54-4.17-7.54-6.59c-3.92-4.75-5.53-11.96-8.46-17.41c-.99,.33-1.98,.66-3,1c-1.23,7.4-8.66,22-17,22c-1.4-5.01-1.41-10.34-2.91-15.27c-7.73-25.35-20.4-33.41-40.09-48.73c-.99,.33-1.98,.66-3,1c8.63,14.79,30.82,43.36,13.76,59.88C965.28,733.77,932.57,714.26,915,705c-6.27-3.3-13.1-6.97-19.5-10.01c-1.66-.79-4.02-1.11-5.5-1.99c-12.6-7.51-34.78-19.84-49-23c0,9.66,9.8,17.72,15,25c-7.55,2.43-38.68-10.05-41-17c.66-.66,1.32-1.32,2-2c-9.47-9.47-52.59,6.3-64,11c0-12.74,42.24-36.11,53.84-40c5.25-1.77,12.07-4.23,17.53-4.46c1.08-.05,3.73,.04,4.63-.54c.52-.34,1.6-2.39,2-3c-4.98-1.74-10.38-2.43-15-5c2.43-2.43,4.05-2.02,7-3c21.98-7.29,44.89-8.14,67-1c6.67,2.15,14.79,2.41,21,6c0-7.7-10.42-13.27-16-17c-25.87-17.31-58.48-20.11-87.87-9.88c-8.51,2.96-16.05,7.96-24.13,10.88c0,.99,0,1.98,0,3c2.31,0,4.62,0,7,0c0,.99,0,1.98,0,3c-11.14,4.02-54,28.89-54,41c2.31-.33,4.62-.66,7-1c0,1.55-.35,3.02-1.13,4.36c-3.34,5.77-9.68,12.28-13.87,17.64c-6.06,7.75-21,34.69-21,44c1.42,.51,2.81,1.03,4.34,.68c4.15-.93,8.53-3.31,12.67-4.48c12.04-3.41,25.42-5.71,37.99-7.2c0,.54,.19,2.61,0,3c-.48,1-11.59,9.76-14,13c14.26,3.67,31.11-8.32,46-4c-6.56,6.81-14.96,12.96-20.89,20.24c-5.85,7.19-9.85,15.55-14.11,23.76c6.33,2.26,23.16-6.62,31-8c.66,.66,1.32,1.32,2,2c-12.58,12.58-19.4,33.58-19,51c8.6,0,18.8-5.34,27.06-8.06c12.92-4.26,35.32-9.26,48.94-8.94c0,4.66-2.6,4.78-5.65,7.81c-11.03,10.94-22.67,28.79-29.37,42.68C810.4,862.9,807.47,877.53,802,883c-4.17-16.69,4.38-32.32,8-48c-7.6,0-13.89,5.26-20,9c-25.78,15.79-48.63,41.81-55.99,71.63c-2.11,8.56-2.13,18.57-2.01,27.37c-.99,0-1.98,0-3,0c-13.2-33.94-15.84-57.6-7.03-93c2.03-8.14,9.03-20.35,9.03-28c-13.27,4.55-26.29,21.03-34.5,31.94c-3.3,4.38-5.55,9.11-9.5,13.06c-4.7-16.19,13.16-53.27,22-67c6.59-10.24,16.27-18.9,23-29c-8.23,0-14.89,3.45-22.01,6.71c-1.62,.74-3.45,.66-4.99,1.29c-1.4,.58-2.66,2.24-4,3c-4.37,2.47-9.75,4.31-14,7c-7.75,4.9-15.92,11.56-22.67,17.9c-6.39,5.99-12,13.07-18.33,19.1c-.34-.34-1.89-1.65-2-2c-1.08-3.34,8.29-26.8,11-30c-.33-.99-.66-1.98-1-3c-22.35,6.6-40.88,30.46-57,46c-1.61-4.52,1.97-14.34,4-19c2.7-6.21,4.47-12.85,7.61-18.94c12.98-25.15,30.81-46.12,50.34-66.68C670.14,720.6,681.26,710.15,691,697c-.95-.37-3-1.18-4-1c-1.09,.2-2.92,2.42-4,3c-1.76,.94-4.32,1-6,2c-4.83,2.87-10.67,6.67-15.29,10.04c-7.68,5.61-14.77,12.7-22.51,18.04c-1.36,.94-2.6,.92-4.2,.92c10.38-31.87,35.34-61.78,61.37-82.71c7.93-6.38,16.5-11.49,24.63-17.29c6.56-4.68,15.35-11.45,23-14c-7.27-7.27-37.82,2-48,2c8.61-9.51,44.14-22.95,57.34-25.37c7.3-1.34,24.99-3.34,30.98-6.05c4.45-2.02,9-6.09,13.17-8.81c9.09-5.93,18.27-11.69,27.67-17.09c2.2-1.26,4.66-1.59,6.84-2.68c4.66-2.33,9.31-5.58,14.05-7.75c1.64-.76,3.29-.74,4.95-1.25c10-3.1,19.83-7.93,30.05-10.81c2.72-.77,5.56-.45,8.24-1.16c3.04-.8,5.54-2.35,8.71-3.03c-7.72-7.72-27.72-5.57-38-9c4.26-4.26,12.58-4.31,18-6c21.23-6.61,48.51-7.44,70.68-4.85c9.3,1.08,18.96,3.85,28.32,3.85c-3.42-10.27-17.94-15.42-25-23c2.04-2.04,8.46-1.13,11.31-1.12c18.44,0,37.75,3.8,54.64,11.26c3.56,1.58,21.44,12.57,22.94,12.64c3.79,.19,12.55-8.01,16.32-10.14c10.21-5.78,56.5-21.07,64.79-10.64c-5.96,2.77-13.6,8.45-18.12,13.23c-1.67,1.77-1.97,3.86-3.88,5.77c4.23,4.23,15.87-.05,21.58-.65c23.18-2.4,46.28-2.19,69.02,3.33c2.01,.49,3.61,1.73,5.57,2.26c3.94,1.05,7.18,.87,10.83,3.06c-5.67,5.67-29.45,1.45-38,10c6.85,3.11,15.24,4.12,22.46,6.08c9.21,2.51,20.02,6.44,28.7,10.57c4.97,2.37,9.94,5.77,14.84,8.35c4.66,2.46,10.53,4.13,15,7c7.1,4.56,24.24,17.89,30.8,20.4c5.16,1.97,11.42,1.84,16.86,3.03c19.63,4.31,57.19,13.42,71.34,27.57c-7.78,1.94-18.14-1.91-26.29-2.61c-6.89-.59-13.81-.47-20.71-.39c0,.99,0,1.98,0,3c4.82,1.61,9.76,5.16,14,8c34.02,22.77,62.07,46.47,82.76,82.5c3.82,6.65,9.24,15.55,9.24,23.5c-13.64-7.58-33.67-31-50-31c0,1.62-.21,1.79,.97,2.97c2.64,2.64,3.19,4.17,5.03,7.03c1.15,1.78,3.94,2.83,5.36,4.53c.9,1.09,.95,2.39,1.64,3.47c.93,1.47,3.46,2.73,4.73,4.04c1.51,1.54,2.04,3.35,3.27,4.96c1.46,1.92,4.41,3.48,6.17,5.3c4.76,4.9,9.1,10.37,13.74,15.4c2.03,2.2,4.89,3.89,6.71,6.17c.78,.97,.81,2.11,1.38,3.13c1.01,1.79,3.83,4,5.24,5.77c3.69,4.63,6.99,9.6,10.21,14.57c8.64,13.34,14.36,27.09,20.55,41.66c1.82,4.27,5.44,12.67,4,17c-7.95-6.29-14.26-14.51-21.67-21.34c-9.48-8.75-21.77-16.88-33.33-22.66c-.66,.66-1.32,1.32-2,2c3.32,10.42,9.43,20.89,9,32c-.54,0-2.62,.19-3,0c-2.9-1.4-8.3-10.16-11.39-12.94c-20.31-18.32-43.42-35.78-70.61-42.06c0,4.82,6.87,10.9,9.97,15.03c14.45,19.26,24.01,40.4,28.19,64.13c.79,4.55,3.34,9.34-.16,12.84c-6-12.92-26.01-36.23-39-42c-2.22,6.21,8.07,25.46,9.79,33.09c5.28,23.4,4.74,50.58-3.79,72.91c-2.19,5.75-2.5,13.33-8,17c-2.25-9.62-1.64-19.42-3.73-29.07c-4.62-21.38-17.47-41.27-33.37-56.16c-3.47-3.25-4.72-5.41-8.9-7.77c-1.25-.71-2.41-2.55-3.61-3.48C1276.55,843.77,1266,836,1260,836c0,8.05,5.13,17,7.03,24.75c1.9,7.75,2.08,16.3,1.97,24.25c-.99,0-1.98,0-3,0c-1.21-8.89-5.59-17.06-9.69-24.85c-4.12-7.85-7.54-16.62-12.31-24.15c-6.76-10.68-16.51-19.79-24-30c12.25-3.56,41.47,5.95,53.8,10.11c6.23,2.1,12.45,5.89,19.2,5.89c.29-24.48-5.7-31.4-16-52c10.27,0,19.41,4.95,29,8c.66-.66,1.32-1.32,2-2c-3.98-11.01-13.43-23.39-21.88-31.6c-4.21-4.09-8.77-6.37-12.12-11.4c13.05-2.98,29.03,2.48,42,5c.66-.66,1.32-1.32,2-2c-5.36-4.36-10.12-9.12-15-14c15.17-3.9,46.27,13.12,55,10c-1.99-6.72-5.89-12.97-9-19c-2.49-4.83-4.36-10.15-7-15c-6.05-11.12-15.16-21.12-23-31c3.38-.84,5.67-1.11,9,0c0-10.24-34.64-31.48-43.64-36.69c-2.75-1.59-5.89-1.89-8.58-3.84c-1.77-1.28-1.78-1.37-1.78-3.47c2.64,0,5.28,0,8,0c0-.99,0-1.98,0-3c-3.9-1.41-6.52-3.73-10.14-5.33c-5.95-2.61-12.61-4.71-18.8-6.73c-29.74-9.74-62.39-5.22-87.01,14.13c-5.17,4.06-7.73,8.61-12.05,12.93ZM928,746c-19.66,25.28-65.37,22.34-68.87-14.06c-.17-1.8-1-10.36,.87-10.94c2.93-.92,13.22,4.11,16.51,5.14c6.84,2.15,6.62,7.4,11.13,11.96c2.74,2.77,6.74,4.36,10.17,6.03c7.76,3.76,13-2.41,20.24-1.89c3.2,.22,6.9,2.57,9.95,3.76Zm281-23c2.03,8.9-.14,21.68-7,28c-14.3,13.18-36.39,16.17-52.36,3.51c-1.27-1-6.19-4.26-6.64-5.51c-1.22-3.38,2.58-5.41,5.09-6.13c5.14-1.48,7.59,.28,12.2,1.72c7.37,2.3,17.62-2.04,22.06-8.14c1.73-2.37,2.56-5.94,4.4-7.95c.44-.48,16.03-5.81,17.64-6.1c1.67-.3,3.03,.17,4.61,.6Zm-132,47c3.61,.6,6.14,2.12,9.51,2.96c20.78,5.17,34.46,13.27,51.49,26.04c.3-.3,1.92-1.72,2-2c1.1-4.1-11-20.36-11-28c4.04,.56,5.64,2.21,9,4c5.04,2.69,9.65,4.35,14.53,7.75c24.78,17.32,50.63,53.59,57.47,83.25c-4.01,0-30.32-19.86-39-23c0,5.01,3.44,4.94,5.34,8.66c4.02,7.88,12.66,15.85,18.16,23.28c8.28,11.17,14.4,22.82,20.5,35.06c.9,1.8,2.47,3.2,3.34,5.17c11.6,26.25,16.94,55.19,16.66,83.83c-.99,0-1.98,0-3,0c-4.55-7.59-17.95-30-27-30c1.09,6.54,4.44,12.52,6.05,18.84c5.54,21.79,7.82,47.42,1.1,69.22c-2.49,8.07-7.6,15.3-10.15,22.94c-.99,0-1.98,0-3,0c-.83-7.21-3.36-16.11-9-21c-8.84,14.06-14.43,27.29-29,37c-7.72-9.35-17.33-20.79-29-25c-1.6,4.48,.36,4.79,1.14,8.71c.61,3.06,2.02,5.53,2.65,8.4c.43,2.02,.03,3.91,.21,5.89c.87,9.54,2.43,18.1,2.13,27.91c-.18,5.8-2.71,10.54-4.36,15.84c-1.09,3.49-2.54,9.25-6.77,9.25c-3.24-16.19-9.51-26.47-20-39c-.99,.33-1.98,.66-3,1c-.09,5.44,1.21,10.7,1.02,16.01c-.61,16.45-7.12,38.09-19.02,49.99c-2.2-5.63-1.25-11.07-2.88-16.62c-2.06-7.07-5.93-12.82-8.12-19.38c-.99,0-1.98,0-3,0c-1.86,6.64-2.01,13.71-3.87,20.35c-5.98,21.33-16.83,47.17-33.13,62.65c-3.74-3.74-2.09-14.67-4.35-20.5c-5.26-13.59-14.84-24.18-22.02-36.72c-6-10.47-9.34-23.99-11.63-35.78c-.99,0-1.98,0-3,0c-7.66,12.18-9.2,23.88-9,38c-4.52,0-5.84-3-8.52-6.39c-11.54-14.63-18.74-40.12-13.48-58.61c-9.17,0-21.16,21.04-24.01,28.67c-2.08,5.56-3.09,12.11-5.99,17.33c-4.66-1.55-4.61-5.62-6.06-10.06c-4.86-14.8-4.65-29.34,.06-43.94c.79-2.43,.56-5.21,1.45-7.73c1.94-5.45,5.55-10.3,5.55-16.27c-6.58,2.42-16.4,9.98-21.5,14.82c-.97,.92-.87,2.15-1.5,3.18c-.42,.69-7.38,6.8-8,7c-4.63,1.49-16.67-17.14-18.79-20.93C882,1068.1,880.2,1058,875,1058c-1.38,3.82-7.52,17.52-10,20c-14.06-22.37-17.58-57.42-11.1-82.78c1.97-7.7,8.1-21,8.1-28.22c-9.74,0-21.4,26.93-29,32c-2.01-8.15-1.25-16.85,0-25c1.26-8.21,1.73-16.35,3.68-24.56c4.34-18.33,12.44-35.03,21.32-51.44c1.99-3.68,3.73-8.48,6-12c10.02-15.55,23.77-28.66,34-44c-10.36,0-29.72,16.37-38,23c-4.11-4.11,.57-11.25,2.62-15.98c11.53-26.59,33.68-54.82,58.47-70.67c3.49-2.24,8.2-5.43,11.89-7.08c3.03-1.35,5.96-1.57,9.02-3.27c0,5.12-10.18,21.81-12,30c6.82,0,17.6-11.31,24.34-14.5c8.23-3.9,17.01-7.82,25.69-10.32c3.38-.97,7.12-.59,10.39-1.77c1.39-.5,2.54-1.37,3.58-2.41c-6.5-2.27-14.24-4.41-21.13-4.8c-2.42-.14-8.15,1.32-9.87,.8c-.32-.1-1.68-1.68-2-2c1.97-2.51,3.2-5.49,5.13-7.85c6.7-8.17,18.53-13.96,28.87-15.15c0-.33,0-.66,0-1c10.59-.12,18.88,.15,28.87,4.23c3.57,1.46,6.82,5.27,10.71,5.48c4.31,.24,7.41-3.79,11.21-5.32c21.96-8.83,42.03-5.14,58.43,12.02c1.81,1.89,2.95,5.29,4.78,7.59c-.35,.35-1.63,1.88-2,2c-1.24,.42-5.85-.85-7.42-.98c-6.67-.52-17.75,1.15-22.58,5.98Zm368,180c3.73-3.73,2.52-7.25,3.06-11.92c2.3-19.68-1.89-38.54-8.06-57.08c-2.36-7.08-8-12.27-8-20c6.62,1.96,12.34,6.19,18,10c29.91,20.12,59.57,53.58,66,90c-4.17,0-6.15-2.22-9-5c-.91-1.07-1.81-2.15-2.69-3.25C1502,950,1502,950,1499,949c-1.36-1.31-2.69-2.65-4-4c-4.35-3.68-8.87-6.53-14-9c-1.96,6.55,.04,15.14,.11,22.02c.21,19.06-1.64,36.1-8.11,53.98c-1.66,4.58-.7,9-7,9c-.84-8.39-3.69-17.62-7.27-25.24c-1.5-3.19-3.59-5.33-4.73-8.76c-.55,.18-2.66,.68-3,1c-1.46,1.39-7,15.89-9,19c-12.65,19.68-29.88,37.26-50,49c-.66-.66-1.32-1.32-2-2c7.46-14.39,12.73-30.75,16.89-46.37c1.44-5.41,3.8-10.99,5.14-16.47c6.28-25.58,8.14-50.95,7.97-77.16c.99,0,1.98,0,3,0c4.61,7.96,10.7,15.14,15.32,23.16c1.22,2.12,1.52,4.89,2.68,6.84c1.26,2.12,2.84,3.51,4,6Zm-850,75c-14.97-14.97-23.13-68.09-17-88c-11.97,0-32.07,23.55-42,31c-2.23-8.03,4.29-20.33,8.33-27.21c1.24-2.11,1.51-4.84,2.67-6.79c12.19-20.46,31.46-39.95,51.19-53.38c5.65-3.85,11.44-7.68,17.31-11.18c3.91-2.33,7.87-3.48,11.5-6.44c.66,.66,1.32,1.32,2,2c-2.46,6.8-7.5,13-10.02,19.69c-4.72,12.53-17.09,60.2-6.98,70.31c3.56-3.56,5.44-9.38,7.97-13.69c4.44-7.56,12.71-19.43,20.03-24.31c2.33,9.6-.47,27.92-.13,39.22c.58,19.07,7.02,40.26,14.13,57.78c3.25,8,7.81,15.6,12,23c.85,1.5,1.09,3.58,2,5c1.88,2.93,5.5,6.57,6.74,9.87c.36,.95,.26,2.15,.26,3.13c-4.02-1.19-6.48-2.99-10-5c-1.49-.85-3.58-1.09-5-2c-23.15-14.88-37.69-35.26-50-59c-.99,0-1.98,0-3,0c-3.43,6.61-7.16,14.88-8.79,22.09c-1.15,5.1-1.06,8.75-3.21,13.91Zm709,104c-2.74-10.03,2.43-21.28-4-32c-4.56,1.52-9.45,10.81-12.77,14.91c-16.22,20.06-35.32,35.68-57.23,49.09c-4.27,2.61-11.06,8-16,8c0-.77-.04-1.61,.11-2.37c.39-2,4.67-6.33,5.97-8.45c10.54-17.06,21.33-33.05,29.67-51.23c3.55-7.73,5.93-17.03,8.14-25.32c.56-2.11,1.85-3.84,2.29-6.08c1.39-7.1,1.51-14.63,3.82-21.55c.99,.33,1.98,.66,3,1c.88,5.26,5.16,19.83,9,23c1.56-2.7,3.04-4.64,5-7c.99-1.2,1.29-3.68,2.2-5.15c9.6-15.67,11.99-34.35,11.77-52.54c-.03-2.46-.8-6.48,1.03-8.31c12.28,12.28,17.83,39.64,18.2,56.44c.12,5.66-1.36,10.93-1.2,16.56c5.51,2.16,12.43-4.47,16.37-8.37c2.03-2,4.57-2.77,6.57-4.75c7.95-7.89,15.12-17.38,21.01-26.89c3.69-5.97,6.33-15.27,11.05-19.99c3.44,3.44,2.19,8.17,2.19,12.72c-.03,29.83-29.9,73.17-54.19,89.28c-4.36,2.89-6.8,6.59-12,9Z"/>
+          <path d="M305,558c3.23-9.92-8.71-33.09-13-43c-1.47-3.41-2.22-7.69-6.59-8.24c-5.44-.7-10.9,1.51-11.3,7.72c-.13,2.09,13.91,37.93,15.89,41.52c.77,1.39,2.69,3.29,4.03,4.16c3.85,2.49,7.76,.43,10.97-2.16Z"/>
+          <path d="M1774.38,512.69c-2.45-1.74-6.73-3.03-9.55-1.41c-3.29,1.9-28.9,33-29.52,36.03c-1.59,7.77,4.62,14.72,12.3,10.34c3.37-1.93,5.62-5.68,7.99-8.65c3.19-3.98,20.68-23.59,21.28-26.5c.66-3.28-.64-7.16-2.5-9.81Z"/>
+          <path d="M1064,544c0,.34,0,.67,0,1c-11.98,4.45-18.28,12.26-26.95,20.92c-1.81,1.81-2.59,5.23-4.74,5.77c-1.03,.26-2.36,.29-3.35-.15c-5.21-2.27-10.57-7.03-15.64-9.89c-11.49-6.49-36.39-14.61-49.32-11.65c7.07,7.44,26,18.96,26,30c-6.55-1.4-12.97-4.79-19.44-6.32c-23.61-5.58-53.42-7.15-76.56,1.32c1.14,1.31,2.36,2.51,3.99,3.2c3.07,1.3,6.7,.99,9.91,1.96c13.32,3.98,27.12,8.78,39.68,14.86c18.83,9.11,41.02,25.4,54.85,41.23c3.7,4.23,11.07,14.75,16.57,14.75c3.47-6.02,3.12-16.12,8-21c5.48,5.48,10.72,15.54,13,23c1.18,3.87,.75,7.26,3,11c1.02,0,2.01,0,3,0c1.43-4.3,4.52-6.22,7.34-9.55c21.26-25.08,47.18-44.36,75.97-59.53c6.68-3.52,15.57-7.55,22.69-9.92c4.58-1.52,10.3-2.25,14.64-4.22c1.36-.62,2.44-1.61,3.36-2.78c-13.75-3.44-28.09-2.41-42.02-.13c-7.47,1.23-14.32,3.13-21.98,3.13c3.25-7.97,19-19.67,19-25c-20.03,3.19-37.56,8.49-55,19.2c-4.31,2.64-8.84,7.8-14,7.8c0-7.46,10.12-36.55,10-37c-.08-.28-1.7-1.7-2-2Z"/>
+          <path d="M319,619c5.1,1.1,13.21,1.82,15-5c.8-3.06-10.48-44.19-12.75-47c-3.41-4.24-12.2-3.14-13.7,2.47c-2.04,7.61,2.65,19.94,4.39,27.61c1.71,7.52,4.25,14.7,7.06,21.92Z"/>
+          <path d="M1746,578c-.08-2.93-.92-4.82-2.66-7.13c-1.9-2.5-6.6-4.45-9.53-2.59c-4.21,2.67-25.91,35.82-26.68,40.66c-.54,3.34,1.26,7.34,4.29,8.83c6.89,3.36,11.73-1.65,14.86-7.38c5.64-10.35,15.72-21.73,19.72-32.39Z"/>
+          <path d="M415,682c4.04,4.04,9.63,6.8,14.03,10.42C434.97,697.3,442.1,707.46,446,714c1.02,1.71,1.32,4.27,2.31,6.15c6.42,12.15,11.37,25.48,14.67,38.77c1.49,5.99,2.01,13.5,3.96,19.22c.38,1.13,1.23,2.03,2.06,2.86c3.87-3.87,2.91-7.68,3.69-12.81c.36-2.42,1.63-4.15,2.25-6.39c4.47-16.24,8.76-32.64,17.5-47.3c3.02-5.07,11.91-19.57,16.56-22.5c4.41-2.78,10.25-6.25,14-10c-1.64-1.64-9.18-7.91-11-9c-1.59-.95-2.81-.83-4.22-2.34c-17.83-19.1-27.02-42.97-32.78-67.89c-1.55-6.69-4.2-11.47-4-18.77c-1.02-.34-2.01-.67-3-1c-3.74,7.47-3.37,18.26-6.22,26.32c-7.28,20.61-13.36,39.21-27.76,56.45c-1.29,1.55-3.43,5.24-5.02,6.23c-4.42,2.75-10.26,6.26-14,10Z"/>
+          <path d="M1525,682c4.04,4.04,9.62,6.8,14.02,10.41c3.57,2.93,8.27,8.79,10.98,12.59c8.38,11.75,15.73,28.16,20,42c2.17,7.03,2.63,14.91,5.29,21.82c1.66,4.33,.24,8.71,3.71,12.18c.94-.94,1.95-1.87,2.43-3.15c1.29-3.42,.65-7.5,1.53-11.07c1.75-7.1,3.88-14.96,6.18-21.92c1.52-4.63,4.41-9.25,5.86-13.86c.61-1.94,.57-3.76,1.58-5.64c4.23-7.84,15.39-28.73,22.42-33.36c3.91-2.58,12.59-6.76,14-11c-4.57-2.12-7.12-5.73-11-8c-19.84-11.63-32.08-48.95-37-70.23c-1.55-6.68-4.2-11.49-4-18.77c-1.02-.34-2.01-.67-3-1c-3.74,7.47-3.37,18.26-6.22,26.32c-7.28,20.61-13.36,39.21-27.76,56.45c-1.29,1.55-3.43,5.24-5.02,6.23c-4.42,2.75-10.26,6.26-14,10Z"/>
+          <path d="M343,626c-3.07-.44-6.93-.71-9.37,1.69c-1.47,1.43-2.42,4.51-2.49,6.52c-.2,5.95,4.89,43.36,7.86,46.79c2.74,3.17,7.85,1.69,11.04,.12c5.28-2.59,3.73-7.42,2.96-12.12c-1.65-10.08-2.08-37.44-10-43Z"/>
+          <path d="M1717,629c-2.93-.52-6.84-1.11-9.31,.99c-3.19,2.71-21.33,41.5-20.69,45.01c.48,2.66,3.65,6.04,6.25,6.57c3.26,.66,6.11,.26,8.56-2.1c3.2-3.1,3.54-7.69,6.25-11.26c.99-1.31,13.76-29.11,13.94-30.21c.52-3.12-2.93-7.09-5-9Z"/>
+          <path d="M348,697c2.56,10.16-1.17,41.23,4.55,47.38c2.1,2.25,4.34,2.92,7.35,2.22c2.93-.68,6.21-2.43,7.22-5.45c.3-.89-.7-40.9-1.12-43.15c-.32-1.72-1.31-4-2.31-5.44c-2.07-2.99-5.09-3.31-8.51-2.83c-4.24,.58-5.82,3.54-7.18,7.27Z"/>
+          <path d="M1699,692c-2.98-.31-6.38-.35-8.84,1.63c-4.14,3.35-11.02,25.55-13.05,31.57c-2.15,6.37-7.23,19.47,3.32,21.53c2.86,.55,5.31-.32,7.34-2.32c4.06-4.02,17.15-40.69,16.04-46.03c-.56-2.7-2.66-4.85-4.81-6.38Z"/>
+          <path d="M365,812c3.04-.23,6.92-1.22,8.73-3.87c3.83-5.62,1.9-17.87,2.23-24.46c.35-6.84,5-27.54-5.67-28.8c-3.52-.41-4.81-.13-7.33,2.01c-3.48,2.95-4.12,10.24-4.05,14.75c.08,4.4,.44,9.05,.08,13.42c-.68,8.18-4.99,23.71,6.01,26.95Z"/>
+          <path d="M1669,811c4.99,1.79,8.99,1.08,12.42-3.14c1.99-2.43,11.72-39.55,11.4-43.17c-.36-4.16-6.63-12.26-11.31-8.18c-3.94,3.42-6.22,6.79-7.01,11.99c-1.65,10.92-13.15,33.53-5.5,42.5Z"/>
+          <path d="M900,1053c15.89-10.59,29.15-25.77,46-35c52.13-28.54,114.19-32.69,168.16-4.3c10.5,5.53,19.9,13.19,29.34,20.17c6.99,5.18,16.49,18.13,25.5,18.13c-9.55-58.64-63.4-66.62-111-82c-2.09-.68-9.97-3.21-11-5c-.25-.43-.08-3.13-.07-3.76c.12-6.93,3.19-10.24,8.86-13.9c5.11-3.3,12.41-6.55,18.21-8.34c2.17-.67,4.85-.31,7-1c29.84-9.53,50.97-10.13,63-44c5.28-14.87,5.49-28.31-1-43c-8.23-18.63-27.63-28.09-46.77-32.17c-29.86-6.37-62.75-3.92-93.23-3.83c0,.34,0,.67,0,1c-18.04-.47-43.02,3.79-58,14c-15.16,10.33-23.81,21.21-24.74,40.08c-.57,11.47,2.73,25.35,8.74,34.92c2.15,3.42,4.02,7.47,6.73,10.49c17.98,20.08,46.84,17.3,69.27,28.51c3.72,1.86,7.21,2.94,10.52,5.61c1.36,1.1,3.41,1.96,4.48,3.39c1.61,2.15,2.61,10.75,1,13c-1.96,2.73-10.02,3.95-13,5c-20.15,7.07-41.08,12.34-61.2,20.4c-3.29,1.31-6.13,3.58-9.42,5.1c-16.76,7.75-42.78,36.71-37.38,56.5Zm107-124c-.99,0-1.98,0-3,0c-4.91-13.33-16.82-21.05-28.94-27.06c-3.24-1.61-6.81-1.19-9.92-3.27c-4.36-2.9-7.97-9.38-2.58-13.54c4.03-3.12,10.57-.91,14.44,.87c2.33,1.07,4.74,1.39,7.01,2.78c13.4,8.21,23.54,24.37,22.99,40.22Zm56,2c-5.93-5.93,1.34-21.05,5-27c1.14-1.85,3.86-3.15,5-5c.48-.78,.47-2.3,1-3c.87-1.15,3.77-2.07,5-3c5.54-4.19,19.31-13.62,25.95-7.5c2.6,2.4,4.2,6.51,1.86,9.63c-4.62,6.16-15.42,6.12-21.99,10.19c-10.11,6.26-15.88,15.77-21.82,25.68Z"/>
+          <path d="M366,877c4.44,.73,8.54,.5,11.42-3.5c2.43-3.39,6.23-41.39,5.09-46.31c-.83-3.56-2.4-6.16-6.13-6.79c-2.93-.49-4.86,.3-7.18,2.06c-3.81,2.9-3.91,7-4.21,11.37c-.56,8.06-4.82,28.49-3.8,34.83c.56,3.46,2.27,6,4.81,8.34Z"/>
+          <path d="M1683,822c-5.25-1.71-8.94-.42-12.14,4.14c-1.97,2.8-9.33,40.19-8.73,43.8c.86,5.28,6.37,10.16,11.7,7.69c5.28-2.46,6.25-6.72,7.19-12.05c1.92-10.81,10.21-35.35,1.98-43.58Z"/>
+          <path d="M369,889c-3.28,7.41-3.99,17.72-5.11,25.78c-1.09,7.89-8.3,29.9,7.03,28.02c2.87-.35,5.14-1.92,6.62-4.41c2.22-3.75,7.32-37.42,7.23-42.72c-.16-10.57-8.63-11.21-15.77-6.67Z"/>
+          <path d="M1680,887c-4.33-.6-7.51,.47-10.14,4.12c-2.21,3.07-8.37,40.9-7.73,44.82c1.06,6.52,6.88,9.8,12.78,7.17c5.5-2.46,5.3-8.45,5.93-13.48c1.03-8.22,6.16-27.59,5.04-34.57c-.55-3.42-3.29-6.06-5.88-8.06Z"/>
+          <path d="M378,952c-2.64-.43-5.96-.5-8.25,1.19c-4.31,3.19-12.01,43.78-10.75,48.81c2.3,9.17,12.27,8.46,16.54,1.31c1.56-2.62,1.57-5.86,2.16-8.81c1.35-6.81,7.06-29.05,6.18-34.44c-.57-3.45-3.24-6.06-5.88-8.06Z"/>
+          <path d="M1669,1009c4.29,1.46,8.09,1.34,11.08-2.51c2.88-3.71,7.52-41.09,6.34-46.39c-.89-4-2.77-6.88-7.01-7.36c-1.26-.14-3.42-.14-4.58,.54c-5.72,3.35-5.58,6.41-6.27,12.47c-.91,8.11-5.03,30.97-3.57,37.46c.57,2.55,2.04,4.18,4.01,5.79Z"/>
+          <path d="M375,1018c-3.18-.52-6.93-.48-9.18,2.21c-1.89,2.28-12.19,42.94-11.76,45.73c1.19,7.65,10.08,11.17,15.57,5.23c1.6-1.72,3.37-8.87,3.37-11.3c0-5.22,3.74-12.68,4.88-17.96c.35-1.57-.09-3.27,.24-4.85c1.84-8.84,5.96-12-3.12-19.06Z"/>
+          <path d="M973,1043c6.4,1.78,16.6-2.82,23.62-3.86c22.22-3.31,44.95-4.35,67.27-.86c6.84,1.08,14.69,2.06,21.35,3.69c3.4,.83,6.16,2.43,9.76,3.03c0-6.91-3.65-8.67-8.86-12.66c-28.8-22.05-91.04-20.75-113.14,10.66Z"/>
+          <path d="M1672,1074c4.73,1.02,10.31,1.9,13.75-2.62c1.58-2.09,4.71-44.44,3.5-47.32c-1.16-2.74-3.6-4.74-6.37-5.62c-3.68-1.15-5.5,.2-8.01,2.69c-2.51,2.49-3,5.46-2.93,8.87c.18,9.28-1.49,19.11-1.94,28.48c-.12,2.42-1.33,5.06-1.02,7.41c.36,2.7,1.96,5.63,3.02,8.11Z"/>
+          <path d="M362,1136c2.47-7.4,4.63-17.86,7.76-24.53c1.47-3.12,1.44-6.07,2.3-9.3c1.52-5.69,6.29-13.86-1.68-17.81c-2.98-1.48-8.13-1.02-10.55,1.43c-3.64,3.68-9.62,32.5-11.83,39.21c-.42,1.29-1.76,2.69-2,4c-.75,4.08,4.26,10.46,8.5,10.5c2.36,.02,5.68-2.14,7.5-3.5Z"/>
+          <path d="M1683,1084c0,.34,0,.67,0,1c-2.28,1.54-4.23,2.8-5.11,5.55c-.5,1.57-.43,3.35-.41,4.98c.09,6.89,.76,13.92,.5,20.8c-.14,3.9-1.39,7.4-1.22,11.39c.21,4.76,.64,9.04,4.7,12.08c4.33,3.25,11.18,.39,12.95-4.46c2.71-7.44,.41-25.08,.51-33.73c.04-2.69,.91-5.11,1.08-7.61c.11-1.62-.5-3.68-1.28-5.09c-2.95-5.36-6.23-5.45-11.72-4.91Z"/>
+          <path d="M708,1087c-23.72-.3-52.49,7.41-74.72,15.23c-5.16,1.81-10.16,5.19-15.28,6.77c-9.27,2.87-17.87,7.86-26,13c-4.03,2.55-8.81,4.52-12.95,7.16c-15.74,10.03-30.53,22.03-43.05,35.84c-13.62,15.01-25.8,30.5-34.35,48.87c-3.77,8.09-5,15.91-7.65,24.13c-14.83,45.96,4.8,95.97,36.51,130.26c12.15,13.14,28.58,25.16,43.49,34.74c1.42,.91,3.51,1.15,5,2c3.56,2.03,7.51,5.28,11,7c1.35,.66,3.45,.58,4.99,1.27c2.01,.9,3.5,2.49,5.54,3.39c11.51,5.14,23.63,9.23,35.51,13.13c5.42,1.78,11.65,2.43,16.96,4.21c7.36,2.47,52.53,13.6,57.44,9.88c.49-.38,1.28-1.55,1.46-2.19c.42-1.46-.32-3.52,.1-4.69c2.48-6.9,3.18-13.86,5.18-20.92c8.36-29.52,19.82-58.27,38.26-83.08c4.77-6.42,10.52-11.81,15.56-18c7.48,1.73,13.77,5,20,9c2.98,1.91,4.27,4.94,8.06,6.25c7.64,2.63,15.47,.73,23.01,3.47c26.53,9.69,52.97,21.53,79.08,32.39c3.23,1.34,9.76,5.67,12.85,5.89c3.47,.25,57.25-22.86,65-26c9.39-3.8,52.43-19.43,57-24c-3.97-4.86-25.82-12.53-32.71-15.29c-31.12-12.44-62.01-26.06-92.59-39.77c-13.59-6.1-27.85-11.48-41.21-17.92c-2.77-1.34-11.99-5.78-13.49-8.02c-2.85-4.26-5.42-8.07-10.48-10.51c-2.16-1.05-4.38-.79-6.52-1.49c-8.32-2.71-16.82-4.3-25.23-7.03c-28.82-9.36-61.67-30.97-69.09-62.41c-4.72-19.97,1.35-38.42,8.3-56.87c2-5.3,5.02-7.33,5.02-13.69c-6.91-4.61-40.23-3.05-50-3c0,.34,0,.67,0,1Zm39,222c-1.3,3.9-4.05,4.95-6,8c-5.1,7.98-10.17,16.29-15.5,24.33c-3.91,5.9-7.1,13.38-10.5,19.67c-5.77,10.7-14.12,38.81-16.79,51.11c-.97,4.51-.65,8.22-2.21,12.89c-9.87,2.61-32.09-5.6-42-9c-4.95-1.7-10.54-2.46-15.5-4.36c-16.04-6.14-30.75-13.25-45.5-21.64c-1.49-.85-3.58-1.09-5-2c-8.14-5.23-15.83-12.21-24-17c-1.71-1-3.7-3.6-5.35-4.95c-15.11-12.42-26.31-26.89-35.65-44.05c-2.48-4.56-5.71-9.32-7.74-14.08c-2.12-4.95-3.13-11.3-4.42-16.59c-11.91-48.64,8.16-92.78,44.49-125.36c8.75-7.84,18.92-14.47,28.67-20.97c.66,.66,1.32,1.32,2,2c-32.9,26.02-52.48,70.33-40.22,111.41c1.1,3.68,4.35,15.97,8.22,17.59c3.44,1.44,10.62-5.03,13-7c5.36,5.36-4.13,19.62-1,27c1.62,3.83,11.35,11.51,14.64,14.75c29.15,28.73,64.6,44.46,103.46,56.09c3.54,1.06,7.29,1.15,10.9,2.16c6.23-6.23,11.62-16.54,16.42-24.03c6.68-10.41,17.86-22.68,27.58-29.97c3.6-2.7,2.59-6,8-6Zm80-69c-3.62,4.44-7.96,8.33-11.47,12.8c-10.27,13.06-16.32,26.56-21.53,42.2c-5.14,0-7.11-2.56-11.33-4.66c-5.61-2.81-11-6.47-16.72-9.09c-1.64-.76-3.3-.73-4.95-1.25c-13.28-4.18-26.74-9.58-40-14c2.32-17.77,28.58-41.58,41-54c5.81,2.58,11.32,7.5,16.67,11.02c5.22,3.44,12.95,6.36,18.83,8.72c6.27,2.52,13.97,4.45,20.5,6.26c3.42,.95,5.4-.13,9,2Zm33,21c-1.41,4.24-10.09,8.42-14,11c-2.29,1.51-5.31,6.27-7.12,8.56c-5.11,6.46-9.49,14.17-12.38,21.86c-1.17,3.11-1.38,8.04-3.31,10.57c-2.11,2.75-10.54,2.66-11.95-.45c-2.61-5.74,.01-9.32,1.76-14.54c1.62-4.83,2.42-9.63,4.51-14.47c5.14-11.91,14.27-24.31,23.49-33.53c6.64,1.33,12.68,8.07,19,11Z"/>
+          <path d="M1133,1356c7.58-3.12,56.03-20.47,61.04-19.9c7.02,.8,14.43,20.92,34.72,18.62c10.02-1.13,33.17-5.45,40.83-11.55c3.84-3.06,6.31-9.89,9.97-12.2c3.11-1.96,8.25-2.63,11.75-3.95c4.84-1.82,9.56-5.3,14.69-7.02c9.74-3.26,19.65-5.41,29.86-6.85c27-3.82,58.14,3.89,85.14,5.88c18.36,1.35,39.35,.31,57.23-4.02c6.44-1.56,12.56-5.09,18.77-7.01c1.99-.61,3.81-.6,5.73-1.63c6.05-3.26,12.47-7.23,18.04-11.41c1.88-1.42,3.35-3.71,5.23-4.96c7.41-4.92,15.9-13.9,20-22c3.99-7.88,6.2-14.7,9-23c10.19-30.18,.64-63.11-18.97-87.22c-16.88-20.74-46.13-33.27-72.14-35.79c-7.37-.71-15.46-.05-22.89,.01c0,.34,0,.67,0,1c-1.01-.03-2.01-.04-3.02-.01c-23.44,.73-50.06,14.45-68.71,27.65c-4.27,3.02-8.12,7.61-12.27,10.36c-1.42,.94-2.9,1.35-4.23,2.54c-3.72,3.31-8.21,7.77-11.59,11.43c-1.33,1.45-2.66,3.88-4.18,5.03c-1.51,1.15-3.24,1.61-4.71,3.01c-11.08,10.6-23.42,23.08-37.29,29.99c-9.39,4.68-19.76,9.92-30.05,12.18c-5.02,1.1-10.17,.89-14.95,1.82c-2.61,.51-4.68,1.59-7.47,1.65c-3.99,.08-6.1-1.57-9.68-2.45c-7.13-1.76-16.33,.12-22.84,3.06c-1.79,.81-3.1,2.26-4.87,3.09c-10.08,4.72-23.57,9.17-30.55,18.39c-7.63,10.07-1.96,18.41-4.59,26.26c-.53,1.59-3.17,3.04-4.58,3.7c-20.49,9.54-41.91,17.87-62.79,26.65c-9.25,3.88-19.18,9.73-28.63,12.65c-1.66,.51-3.31,.49-4.95,1.25c-56.32,25.83-114.45,48.51-172.16,71.59c-36.15,14.46-72.04,30.23-108.24,44.16c-1.78,.69-3.06,2.36-4.65,3c-10.75,4.33-21.84,8.78-32.47,13.96c-4.9,2.39-9.67,5.62-14.53,8.04c-5.22,2.61-10.97,4.59-16.15,7.31c-18.98,9.98-36.34,22.89-54.85,33.69c0,.68,0,1.34,0,2c19,0,45.32-10.45,64-16c15.82-4.7,32.08-8.47,47.87-13.16c7.74-2.3,15.44-5.6,23.13-7.84c2.18-.64,4.65-.51,6.91-1.17c14.11-4.13,28.06-9.44,42.09-13.83c25.56-7.99,51.11-15.7,76.75-24.25c9.01-3,51.61-18.83,57.5-18.57c6.47,.29,42.22,18.73,50.06,22.9c7.6,4.04,16.33,6.36,23.87,10.15c14.31,7.19,28.74,14.35,43.19,21.31c3.02,1.46,6.79,1.89,9.63,3.46c9.76,5.37,20.44,10.82,31,15c1.87,.74,4.25,1.05,6,2c36.91,20.18,74.01,31.1,116.73,27.71c12.86-1.02,28.84-4.53,40.26-10.87c3.79-2.11,7.39-5.88,11.01-7.84c1.36-.73,2.61-.67,3.8-1.82c6.06-5.85,10-12.63,13.2-20.18c4.7-11.1,5.03-20.24,1.39-31.79c-3.34-10.62-13.51-19.43-22.98-24.74c-23.66-13.25-50.08-18.1-75.41-26.47c-24.91-8.23-50.48-15.7-75.72-22.99c-7-2.02-22.71-4.48-27.28-10.01Zm282-184c-11.98-4.28-41.42,20-48,20c1.3-3.9,4.05-4.95,6-8c.52-.81,.51-2.17,1-3c2.83-4.82,9.88-10.4,14.2-13.99c7.64-6.35,16.72-13.7,25.78-17.74c32.05-14.29,71.77-12.08,95.02,16.73c9.86,12.22,15.26,27.29,15,43c-.99,0-1.98,0-3,0c-1.9-5.71-7.57-12.54-13-15c-2.9-1.31-4.76-3.42-8.12-4.45c-30.05-9.23-61.92,5.28-87.77,19.15c-8.14,4.37-16.36,8.07-24.11,13.3c-4.01,2.7-9.86,4.38-14,7c-6.41,4.05-13.56,8.67-20.49,12.03c-11.81,5.72-24.45,10.51-36.94,14.78c-6.03,2.07-12.99,3.27-18.57,6.19c1.42,12.59,2.38,15.56-4,26c-.99,0-1.98,0-3,0c-5.08-9.44-7.49-20.75-13-30c-3.02-5.06-10-9.87-10-16c6.95,.06,14.89,.83,21.74-.08c47.14-6.29,91.92-36.58,125.26-69.92Zm-148,147c-2.46-2.46-3-4.71-4-8c-.99,0-1.98,0-3,0c-4.18,10.64-20.58,15.29-31,15c-1.7-2.77-5.14-22.35-7-28c-3.98-12.12-13.37-25.16-21.72-34.7c-1.38-1.57-2.64-1.34-4.28-2.3c-1.17-.68-3.12-3.82-4-5c7.18-4.19,25.54-14.96,33-16c0-.33,0-.66,0-1c25.56-1.47,45.1,46.08,45.22,67.47c.03,4.83-1.75,8.11-3.22,12.53ZM740,1474c0-.99,0-1.98,0-3c4.53-1.34,7.09-3.54,11.17-5.33c5.7-2.51,11.51-4.71,17.21-7.33c16.78-7.72,33.99-14.77,50.99-21.99c54.62-23.2,110.59-44.07,165.63-66.35c48.97-19.83,97.54-40.62,146.62-60.25c7.55-3.02,46.01-20.08,50.16-19.91c4.39,.18,11.75,16.03,12.22,20.16c-40.71,16.28-82.66,29.12-123.61,44.89c-48.52,18.69-97.05,37.66-145.81,55.75C863.79,1433.19,801.63,1453.46,740,1474Zm361-78c3.9-3.9,7.56-1.48,12.18-1.06c11.65,1.04,23.31,2.29,34.79,4.88c16.17,3.64,31.86,10.13,47.9,14.24c7.36,1.89,15.57,3.04,23.13,3.94c0-.99,0-1.98,0-3c-3.81-1.4-41.3-21.65-42-23c-.1-.18,0-1.72,0-2c10.71,1.89,21.76,5.61,32,9c5.26,1.74,11.56,2.62,17,3.97c5.07,1.26,10.15,3.61,15.18,4.97c16.82,4.53,48.33,11.97,61.56,22.79c3.33,2.73,4.6,5.25,3.26,9.27c-9.16,2.36-14.6-3.15-22.67-5.8c-8.09-2.66-18.81-4.44-27.33-4.2c0,.99,0,1.98,0,3c6.07,3.54,27.41,14.7,30,20c.65,1.33,.84,3.52,1,5c-3.88,3.31-10.94,5.28-16,4c-1.41-.36-2.67-1.46-4-2c-9.79-3.97-20.65-7.84-30.75-11.25c-19.15-6.49-38.79-10.93-57.5-18.6c-2.59-1.06-4.45-2.89-6.87-4.09c-6.76-3.34-13.24-6.5-19.88-10.06c-1.77-.95-4.12-1.26-6-2c-9.66-3.83-19.4-7.98-29-12c-5.3-2.22-10.87-3.24-16-6Z"/>
+          <path d="M360,1149c-2.6-.36-6.47-1.29-8.71,.58c-2.95,2.47-17.24,42.54-16.29,47.42c1.45,7.47,10.9,8.73,15.36,3.39c2.28-2.72,3.13-8.1,4.5-11.53c1.71-4.3,11.75-29.93,11.08-32.8c-.61-2.63-3.91-5.47-5.94-7.06Z"/>
+          <path d="M1693.75,1205.38c3.91,1.08,9.89,.29,12.03-3.53c1.41-2.52-.1-45.55-1.78-48.85c-2.53-4.96-9.28-5.96-13.51-2.68c-2.83,2.19-2.96,7.75-2.89,11.03c.14,6.3,1.31,12.5,1.5,18.6c.23,7.59-2.22,20.03,4.65,25.43Z"/>
+          <path d="M337,1215c-2.67,8.02-19.83,38.35-19.12,44.13c.33,2.68,2.5,5.34,4.73,6.78c1.87,1.2,6.42,1.25,8.39,.09c3.81-2.24,19.79-36.69,20.75-41.92c.46-2.51-.14-4.99-1.59-7.09c-3.01-4.34-8.99-5.08-13.16-1.99Z"/>
+          <path d="M1704.13,1214.25c-1.03,1.6-2.44,3.26-2.83,5.15c-1.55,7.5,4.65,30.38,4.63,39.98c-.02,7.67,5.23,12.96,12.77,9.12c1.88-.95,3.94-2.36,4.42-4.57c1.03-4.67-4.23-45.82-6.68-48.74c-3.01-3.58-8.65-3.38-12.31-.94Z"/>
+          <path d="M1722.06,1277.13c-5.24,9.25,4.14,33.56,5.08,44.73c.35,4.19,3.59,11.79,9.17,10.46c3.28-.78,7.11-2.62,8.25-6.02c.87-2.6-7.84-45.5-9.69-47.82c-3.02-3.77-8.85-3.65-12.81-1.35Z"/>
+          <path d="M302,1329c11.6,1.74,14.24-10.42,18.36-18.24c2.45-4.64,5.92-8.97,7.89-13.89c1.1-2.76,3.22-4.72,4.24-7.53c1.71-4.7-.79-11.83-6.2-12.47c-1.62-.19-4.51-.45-5.85,.71c-4.12,3.56-22.81,36.75-23.26,41.79c-.38,4.38,1.42,7.08,4.82,9.63Z"/>
+          <path d="M1771,1387c.38-5.29-8.66-37.08-11.02-43.43c-1.89-5.08-5.35-8.01-10.95-6.65c-3.31,.8-5.43,4.44-5.79,7.73c-.53,4.94,2.38,10.79,3.76,15.35c2.47,8.19,8.42,49.66,24,27Z"/>
+          <path d="M272,1375c-2.19,7.38,.49,16.43,9.87,13.77c1.91-.55,3.42-1.23,4.73-2.78c3.52-4.15,22.69-33.95,23.19-37.84c.56-4.27-2-7.72-5.8-9.42c-2.47-1.11-4.69-.43-6.87,1.06c-9.7,6.61-16.25,26.34-25.12,35.21Z"/>
+          <path d="M1798,1438c.48-1.45,.97-2.76,.64-4.3c-.6-2.84-10.27-30.24-11.64-32.7c-1.66-2.99-6.55-6.83-10.07-4.81c-1.26,.72-5.24,3.56-5.93,4.81c-2.31,4.18,9.84,32.06,11,39c4.54,1.62,10.9-1.49,16-2Z"/>
+          <path d="M242,1435c5.52,3.11,11.47,1.88,17,5c5.25-5.25,20.07-23.47,22.28-29.98c1.14-3.37,.69-5.66-1.5-8.44c-9.5-12.04-19.33,8.16-24.54,15.1c-4.25,5.67-10.28,11.98-13.24,18.32Z"/>
+          <path d="M1866,1444c-6.15,3.84-16.11,3.79-23,6c-11.62,3.72-23.27,6.17-35.12,8.97c-5.57,1.31-11.4,3.74-16.88,5.03c-1.49,.35-3.53-.38-5,0c-27.46,7.1-54.87,13.73-83.07,19.82c-70.07,15.15-140.32,27.07-211.09,38.11c-31.34,4.89-63.3,9.68-94.84,13.07c-29.05,3.12-58.01,5.67-87,9c-10.1,1.16-20.97,.51-31,2c-10.29,1.53-21.24,2.32-31.65,3c-8.2,.54-17.27-.07-25.35,1c-7.86,1.04-16.3,1.75-24.22,2.02c-3.82,.13-8.03-.51-11.78-.02c-7.04,.92-14.2,.02-21,1c-2.18,.32-4.15,1.04-6.41,1.1c-6.27,.15-13.46-1.03-19.59-.1c-2.96,.45-5.41,1.11-8.48,1.08c-7.64-.07-17.06-1.21-24.52-.08c-2.34,.36-4.43,1.05-6.85,1.13c-20.53,.63-41.28,.01-61.83,0c-27.8-.02-55.65,.4-83.44-.01c-3.76-.06-7.21-1.16-10.93-1.22c-48.22-.79-95.73-3.67-143.72-6.84c-27.47-1.8-54.98-3.64-82.27-7c-19.52-2.4-39.42-3.7-59.02-5.88c-28.49-3.16-56.83-7.53-85.19-11.34c-27.83-3.74-56.19-7.47-83.75-12.84c-37.04-7.21-74.22-13.64-111.25-21.05c-10.51-2.1-22.23-5.92-32.75-6.95c-1.5-.15-3.58,.39-5,0c-13.29-3.63-26.64-6.97-40.32-10.04c-5.2-1.16-11.83-1.35-16.68-2.96c-9.21-3.06-19.61-5.82-29.09-7.88c-1.52-.33-3.51,.27-4.91-.12c-13.19-3.72-26.56-7.58-39.92-10.97c-5.79-1.47-14.16-2.21-19.45-4.7c-1.61-.75-6.94-2.97-8.63-2.33c-1.76,.67-1.12,20.62-1.11,23.56c.05,72.48,.06,144.96,.11,217.44c6.67,1.55,13.28,4.29,19.92,5.97c11.3,2.87,22.87,6.21,34.19,8.79c5.23,1.19,11.76,1.59,16.89,3.24c5.62,1.81,11.69,3.96,17.44,5.32c8.13,1.93,16.49,3.13,24.5,4.8c1.74,.36,3.18,1.6,4.92,2.06c8.68,2.27,17.7,3.89,26.46,5.86c35.53,7.96,71.36,15.32,107.14,21.97c362.36,67.24,717.17,72.45,1081.11,16.93c51.28-7.83,102.15-17.08,153.03-27.26c18.16-3.63,36.66-7.42,54.4-11.68c1.48-.36,3.53,.38,5,0c5.54-1.41,11.44-3.67,17-5c1.48-.36,3.53,.38,5,0c6.34-1.62,13.07-4.22,19.5-5.56c6.59-1.37,12.96-3.04,19.42-4.5c2.26-.51,4.9-.23,7.08-.94c8.03-2.6,15.99-4.04,24.2-5.99c5.57-1.32,11.29-3.9,16.86-5.14c11.28-2.51,22.91-5.06,33.94-8.87c.12-78.83,.17-157.66,.25-236.49c0-2.28-.68-2.94-2.25-4.51ZM245,1545c0-6.33,0-12.67,0-19c6.39-2.56,12.61-5.51,19-8c0-.33,0-.66,0-1c6.32,.63,10.16,2.75,16,4c-.46,4.61-1.6,7.7-3,12c-.62,1.89-.44,4.37-.87,6.37c-1.25,5.83-3.32,11.93-5.13,17.63c-.66,2.06-.4,4.69-.81,6.85c-.75,4.02-2.2,8.51-3.1,12.69c-.44,2.01-1.48,3.58-2.09,5.46c-.63,1.95-.43,4.33-.87,6.37c-1.25,5.83-3.32,11.93-5.13,17.63c-.73,2.29-.36,5.1-.94,7.48c-1.66,6.89-3.8,13.75-6.06,20.52c-5.73-.66-10.42-3.07-16-4c1.05-7.74,4.26-15.27,6.03-22.8c2.87-12.2,5.16-24.23,8.97-36.2c.73-2.29,.36-5.1,.94-7.48c.44-1.85,1.64-3.41,2.09-5.32c.63-2.68,.42-5.42,1.24-8.09c.36-1.18,1.6-3.06,1.73-4.11c.12-1.01-.65-3.02-1-4c-3.69,1.29-7.16,2.23-11,3Zm1515,98c1.93-6-.82-40.88-1.08-49.42c-.36-11.53,.5-23.12,.19-34.65c-.05-2.07-.82-3.93-1.11-5.93c-1.29-8.91-.06-19.9,0-29c5.02-.92,8.8-3.29,14-3c0-.33,0-.66,0-1c1.65,0,3.3,0,5,0c4.26,13.39,11.96,25.93,18.02,38.49c6.09,12.62,11.38,25.57,17.44,38.14c2.49,5.17,5.96,10.23,8.28,15.42c.71,1.59,.63,3.45,1.26,4.95c1.51,3.58,3.76,5.79,5,10c-3.43,2.14-7.02,2.38-10.91,2.87c-1.58,.2-3.98,1.32-5.42,.89c-2.66-.8-7.82-15.3-11.67-18.76c-4.37,2.46-7.79,1.77-12.3,2.97c-2.98,.8-5.6,2.26-8.7,3.03c0,7,0,14,0,21c-3.29,.66-6.01,2.09-9.09,2.79c-3.01,.68-5.78,.28-8.91,1.21ZM331,1624c.13,5.17-.93,4.96-3,9c-2.88,5.63-3.23,11.89-10.53,14.63c-7.23,2.71-14.14,.63-21.31-1.1c-6.33-1.52-14.41-2.89-17.85-9.16c-7.89-14.38,1.63-39.93,5.69-54.37c.39-1.38-.11-3.33,.24-4.88c.35-1.52,1.37-2.72,1.76-4.12c.4-1.41-.22-3.39,.12-4.92c.36-1.64,1.48-3.12,1.89-4.83c2.39-10,5.25-33.44,17.53-36.78c7.01-1.9,14.88,.65,21.74,2.35c4.79,1.19,10.6,2.32,14.27,5.94c11.73,11.59,.22,43.83-3.55,57.24c-.39,1.38,.11,3.33-.24,4.88c-.35,1.52-1.37,2.72-1.76,4.12c-.4,1.41,.22,3.39-.12,4.92c-.36,1.64-1.48,3.12-1.89,4.83c-1.08,4.49-.76,7.92-2.99,12.25Zm1297-49c-.75-7.49-2.11-14.71-4-22c3.98-1.66,10.79-4.42,15-2c9.38,5.4,19.15,36.49,24.94,39.38c1.72,.85,3.39,.18,5.06-.38c0-15.01-7-29.42-7-44c3.89-2.31,11.47-3,16-3c.87,7.43,5.76,38.76,10,43c1.65-.33,3.3-.66,5-1c2.03-8.39,2.37-19.29,2.96-27.95c.91-13.61,1.68-23.39,18.04-23.05c2.04,5.44,5.47,17.69,4,23c-.64,.16-3.66,.67-4,1c-2.08,2.01-1.97,10.09-1.97,12.85c-.01,6.97-3.51,16.63-2.14,23.29c.45,2.18,2.1,3.13,3.11,4.86c5.62,9.68,10.67,20.06,16,30c3.2,5.97,7.68,11.56,10,18c-2.66,2.66-13.14,4-17,4c-7.58-12.06-15.52-33.52-25-43c-1.65,.66-3.3,1.32-5,2c1.8,15.43,5.95,30.75,9,46c-5.42,.73-10.64,1.96-16,3c-2.29-8.81-6.3-41.29-12-46c-1.65,.66-3.3,1.32-5,2c.23,13.51-1.76,36.02-5,49c-5.42,.73-10.64,1.96-16,3c0-10.91,6.27-58.98,4-64c-.65-1.43-2.27-2.61-3-4c-.93-1.77-1-4.32-2-6c-2.1-3.53-4.67-7.15-6.79-10.83c-3.1-5.37-3.77-9.48-11.21-7.17ZM375,1662c-7.52-.19-18.16-1.37-23-8c-2.23-3.05-3.8-10.08-3.8-13.84c-.03-14.06,12.29-78.31,19.07-88.93c4.23-6.62,9.55-10.07,17.51-9.5c2.5,.18,4.03,1.68,6.22,2.27c1.43,.39,3.49-.15,5,0c5.92,.58,14.36,3,18,8c2.23,3.05,3.8,10.08,3.8,13.84c.02,13.7-12.44,78.93-19.15,88.97c-5.56,8.32-14.42,12.11-23.65,7.19Zm84-51c-1.77,1.96-3.83,4.79-6.23,6.02c-4.38,2.25-15.91-.4-19.38-3.88c-7.34-7.37-.32-47.4,6.9-54.2c4.74-4.46,7.67-4.78,13.96-3.14c4.37,1.13,7.26,.8,10.31,4.76c7.66,9.96-1.95,39.6-5.56,50.44Zm1129-55c7.43,.25,12.05,2.65,16,9.31c5.6,9.45,17.23,73.26,18.08,86.47c.27,4.3-.07,9.65-1.77,13.66c-1.49,3.53-6.11,7.38-9.62,8.81c-3.1,1.26-28.66,5.67-32.04,5.56c-2.46-.09-5.72-1.26-7.65-2.81c-10.25-8.25-11.17-26.97-13.56-38.86c-2.81-13.97-5.09-28.08-7.44-42.14c-.75-4.51-2.02-8.67-2.15-13.29c-.85-31.74,31.79-18.35,40.15-26.71ZM430,1672c2.84-9.34,9.63-17.39,13.94-26.12c3.16-6.41,6.42-12.43,9.75-18.73c.99-1.88,1.29-4.44,2.31-6.15c3.58-6.01,31-54.41,31-57c5.47-.12,9.18,.42,14,3c-2.19,5.95-56.21,106.43-56.3,106.5c-2.61,1.99-11.49-.88-14.7-1.5Zm1058-96c2.91,14.53,3.37,31.11,8,45c2.31-.33,4.62-.66,7-1c7.16-15.67-1.81-54.55,25-50c1.48,6.98,3,14.87,3,22c-7.84,2.06-6.32,6.43-7,13c-.7,6.81-5.03,18.47-3.8,24.83c.36,1.88,1.99,2.68,2.8,4.17c.96,1.77,1.09,4.19,2,6c2.91,5.83,22,42.08,22,45c-6.28,.56-11.88,1.47-18,3c-1.78-5.6-19.05-43.89-23-45c-1.06-.3-4.81,.74-6,1c0,14.73,2.93,31.52,6,46c-5.09,2.91-11.28,3-17,3c-3.48-38.16-12.56-75.94-17-114c5.4-.74,10.72-1.63,16-3Zm-898,4c-1.32,13.94-2.36,30.57-6,44c5.41,3.2,16.57,3.42,23,4c3.05-14.39,2.43-31.28,7-45c5.32,.79,10.65,1.43,16,2c0,13.77-2.8,28.36-5,42c-3.96,24.52-5.61,49.55-10,74c-5.96,.11-11.17-1.07-17-2c.9-9.52,7.27-41.2,5-48c-7.49,.14-15.98-3.34-23-1c.23,13.58-2.32,32.85-6,46c-5.32-.79-10.65-1.43-16-2c0-13.77,2.8-28.36,5-42c3.96-24.52,5.61-49.55,10-74c5.96-.11,11.17,1.07,17,2Zm777,129c1.59-13.64,7-28.52,7-42c-2.82-.91-5.05-1.92-6.87-4.39c-7.18-9.75-11.36-45.24-9.26-57.3c.56-3.2,2.97-8.11,5.35-10.3c2.01-1.86,5.11-3.39,7.78-4.01c6.22-1.44,36.36-5.15,42-5c1.53,16.15,14.68,108.55,12,116c-3.55,.81-13,2.5-16,1c.18-11.02-1.56-25.19-4-36c-4.98-1.24-8.19-.18-13,1c-1.32,13.13-4.41,26.06-7,39c-5.99-.17-12,1.4-18,2ZM671,1590c3.24,.49,17.32,1.09,19,3c.14,.16,12,109.57,12,118c-5.87,.1-11.27-1.16-17-1c-.65-3.27-1.74-6.81-1.94-10.12c-.7-11.64-1.19-12.32-12.95-12.9c-4.12-.21-7.84-.98-12.11-.98c-.77,5.65-3.23,14.01-6,19c-6.15,0-12.3,.85-18-2c7.51-22.52,14.56-45.42,22.11-67.8c3.01-8.92,5.9-18.22,9.02-27.07c2.08-5.89,4.84-11.94,5.87-18.13Zm94,33c.19,6.8-1.14,14.23-2,21c-1.46,11.53-1.53,23.36-3,35c-.97,7.68-1.38,16.13-1.95,23.89c-.23,3.28,.22,6.4-.61,9.64c-.02,.07-.39,1.42-.44,1.47c-1.56,1.58-14.44,1.58-16,0c-.81-.83-.81-4.65-.72-5.81c1.21-16.99,2.47-34.36,4.72-51.19c1.23-9.23,.33-27,3-35c-4.3-2.29-17.06-.95-19-3c-.71-.75-.74-4.14-.65-5.18c.5-5.78,1.65-12.07,1.65-17.82c11.82-.23,24.27,1.52,36,3c5.84,.74,12.5-.03,18.28,1.09c.78,.15,2.41,1.2,2.72,1.91c1.26,2.87-1.89,18.66-3,22c-6.39-.71-12.57-1-19-1Zm548-27c.32,.16,1.83,.78,2,1c1.38,1.76,5.85,21.33,7,25c4.4,14.05,9.48,28.01,13.84,42.08c4.03,13.04,7.47,26.1,12.16,38.92c.85,2.32,1,5.54,1,8c-5.82-.1-11.27,1.16-17,1c-2.07-5.95-4.7-12.94-6-19c-5.62-1.29-8.73-.44-14.18-.08c-2.22,.15-5.36-.59-7.35,.53c-4.23,2.38-4,16.78-4.47,21.55c-6.16,.77-13.14,.2-19,2c4.08-28.59,6.96-57.36,10.71-85.99c1.43-10.89,1.87-22.3,4.29-33.01c5.8,.13,11.17-1.11,17-1c0-.33,0-.66,0-1Zm-442,9c-1.63,11.97-7.87,25.6-12,37c-6.91,19.07-12.01,38.97-18.88,58.05c-1.01,2.78-5.34,11.15-7.26,13.31c-6.12,6.89-15.59,9.36-23.86,4.64c-.09-8.28-.02-14.91,2-23c2.46,.42,7.83,1.75,10,0c1.96-1.58,2.57-9.7,2-12c-.34-1.37-1.56-2.66-2-4c-.94-2.86-.75-6.33-1.56-9.33c-4.1-15.08-7.97-30.11-11.39-45.19c-1.79-7.85-5.11-15.34-6.05-23.48c6.46-.11,12.55,1.12,19,1c.5,5.01,1.94,8.19,3.02,12.84c2.52,10.85,4.48,21.82,6.78,32.72c.86,4.08,2.45,5.94,2.2,10.44c.99,0,1.98,0,3,0c.54-3.93,1.8-6.39,3-10c2.62-7.89,4.7-16.27,7.01-24.28c1.87-6.49,4.88-13.04,5.99-19.72c6.46-.11,12.55,1.12,19,1Zm334,117c.19-8.47-1.25-17.49-1.97-25.93c-.86-10.04-.66-20.06-2.03-30.07c-.45-3.29,.21-6.94,0-10.29c-.75-12.18-1.93-24.47-2.97-36.64c-.42-4.88,.43-9.23-1.03-14.07c5.82,.1,11.27-1.16,17-1c1.04,5.86,.63,11.46,1,17.32c.56,8.82,2.17,17.8,2,26.68c8.51,1.95,15.68,1.08,24-1c.19-9.93-4.3-38.11-2-45c4,0,8,0,12,0c0-.33,0-.66,0-1c1.32,.33,2.64,.66,4,1c-.22,8.05,1.29,16.88,1.97,24.93c.86,10.04,.66,20.06,2.03,30.07c.45,3.29-.21,6.94,0,10.29c.75,12.18,1.93,24.47,2.97,36.64c.42,4.88-.43,9.23,1.03,14.07c-5.82-.1-11.27,1.16-17,1c-1.04-5.86-.63-11.46-1-17.32c-.63-9.92-2.17-19.66-2-29.68c-4.04-1.3-7.67,.06-11.79-.03c-3.11-.06-8.88-.62-11.21,2.03c-3.94,4.48,3.81,38.56,1,47c-5.3-.07-10.88-.58-16,1Zm-306,3c-5.64-1.33-11.25-1.08-17-1c-.08-7.38,.85-14.34,1.06-21.54c.26-9.07-.32-17.43,.94-26.46c.94-6.71-.17-14.56-.1-21.41c.03-2.9,.99-5.53,1.14-8.41c.34-6.8-.27-13.69-.14-20.49c.13-6.25,1.19-12.25,1.1-18.69c7.25-.09,14.26,1.02,21.32,1.05c6.47,.04,14.4-1.16,20.68-.05c2.3,.4,5,1.73,7.06,2.81c11.38,5.98,9.43,35.48,7.94,46.19c-.95,6.87,.55,13.32-1.6,20.3c-1.31,4.25-4.99,9.82-8.77,12c-9.78,5.64-21.22,1.46-31.63,1.7c-1.84,7.33-2.16,25.94-2,34Zm207-117c.66,.33,1.32,.66,2,1c-.05,8.96-.44,18.1-.07,27.04c.14,3.36,1.15,6.47,1.17,9.91c.12,16.48-.49,33-.21,49.47c.04,2.33,.77,4.34,1.11,6.58c1.06,6.99,.05,15.84,0,23c-5.67,0-11.33,0-17,0c.05-8.06,.45-16.32,.06-24.36c-.15-3.25-1.13-6.25-1.16-9.59c-.12-16.29,2.97-44.43-1.9-59.05c-6,0-12,0-18,0c-3.98,19.91,.76,41.72-2,62c-1.08,7.96,.79,14.9-1.75,22.94c-2.92,9.22-14.34,13.33-22.25,8.06c0-7.33,0-14.67,0-22c1,0,4.24,.34,5,0c4.68-2.13,3.21-12.9,3.13-17c-.28-12.87,.93-25.59,.86-38.57c-.07-11.12-1.48-23.98-.13-34.91c.15-1.23,.99-2.93,2.14-3.52c2.74-1.42,42.93-.04,49,0c0-.33,0-.66,0-1Zm36,39c7.16,0,25.88-2.45,31.48,.99c5.04,3.1,7.98,8.33,9.93,13.73c1.5,4.14,1.3,10.82,1.59,15.28c.87,13.43,5.17,34.88-8,44c-7.57,5.24-21.31,2.64-30.04,2.9c-6.34,.19-12.41,1.19-18.96,1.1c.3-39.09-4.36-77.97-4-117c5.67,0,11.33,0,17,0c-.12,13.16,1.14,25.87,1,39Zm-114,80c-6,0-12,0-18,0c-1.03-7.21-1.72-14.43-5-21c-7.33,0-14.67,0-22,0c-2.36,7.08-2.63,14.27-6,21c-6,0-12,0-18,0c1.86-9.31,4.49-18.08,7-27c1.18-4.18,1.26-9.57,2.24-13.88c3.07-13.38,6.04-26.9,9.76-40.12c.4-1.41-.22-3.39,.12-4.92c2.2-9.94,6.88-21,6.88-31.08c6.67,0,13.33,0,20,0c0,14.17,5.21,30.02,8.21,44.1c5.18,24.23,9.93,48.6,14.79,72.9ZM473,1627c4.69-5.2,7.88-7.4,15.06-6.17c4.04,.69,9.21,1.39,11.63,5.23c5.48,8.73-.58,44.83-7.29,52.42c-3.64,4.11-7.49,4.78-12.7,4.11c-4.66-.6-10.13-1.06-12.61-5.77c-6.54-12.47,1.72-37.24,5.91-49.82Z"/>
+          <path d="M174,1767c-2.47,1.15-4.05,2.05-6,4c18.98,18.98,107.42,170.74,108,171c3.49,1.58,60.44-19.29,69.65-21.23c7.28-1.53,14.22-3.89,21.35-5.77c1.46-.38,3.52,.36,5,0c3.56-.86,5.12-1.66,9-2c5.47-.48,11.63-2.64,17.15-3.64c15.39-2.8,31.29-5.78,46.85-7.36c38.01-3.86,77.08-6.49,115.57-5.13c2.48,.09,4.84,1.08,7.22,1.16c45.51,1.64,90.12,6.25,135.21,13.97c34.69,5.94,70.82,11.86,103.5,24.36c23.22,8.89,43.77,20.4,64,34.38c7.95,5.49,14.61,14.6,23,19.29c3.41,1.92,6.29,1.43,9.84,2.28c29.83,7.15,62.06,9.01,92.53,9.59c2.9,.06,5.62,1.06,8.56,1.19c14.15,.6,29.14,.59,43.29,.04c2.22-.09,4.15-.81,6.28-1.13c5.3-.8,11.45,.24,16.87,.1c4.92-.13,10.23-.79,15.26-1.07c17.4-.95,35.23-3.95,52.53-6.92c4.36-.75,10.62-1.01,14.62-2.6c.54-.21,30.86-25.04,35.72-28.51c4.56-3.25,10.84-7.09,15.81-9.68c1.89-.98,4.48-1.3,6.19-2.32c22.31-13.33,49.89-21.13,75-28c1.42-.39,3.5,.15,5,0c3.64-.35,7.84-1.77,11.5-2.5c18.59-3.72,37.12-7.26,55.86-10.11c98.55-15.01,188.88-18.7,287.64-2.39c18.41,3.04,37.53,7.14,55,13c8.96,3.01,18.89,4.23,27.96,7.21c10.56,3.47,20.92,7.4,31.53,10.92c4.03,1.33,7.2,3.15,11.51,3.87c2.13-5.77,5.96-10.66,9-16c5.53-9.7,11.02-19.08,16.8-28.81c4.23-7.13,7.79-15.23,12.2-22.19c10.69-16.87,21.42-34.13,32.45-50.95c11.41-17.41,24.22-34.14,35.35-51.66c.98-1.54,1.2-2.6,1.2-4.39c-1.67-.33-3.33-.67-5-1c0-.33,0-.67,0-1c13.09,0,34.7,5.68,48.4,8.01c33.05,5.64,66.84,10.04,99.6,16.99c0-1.65-.16-2.62-.94-4.09c-3.75-7.07-9.21-13.8-13.06-20.91c-8.68-16.04-18.26-31.63-28-47c-4.54-7.16-8.21-15.41-12.6-22.71c-5.28-8.76-11.48-17.29-16.4-26.29c-1.77-3.24-2.56-6.01-5-9c4.22-9.49,14-18.83,20.58-26.97c18.73-23.15,38.88-46.03,56.42-70.03c-5.77-3.42-14.59-2.94-21-5c-10.98-3.54-22.01-5.27-33.23-7.99c-8.51-2.06-17.29-5.03-25.86-6.89c-1.53-.34-3.5,.27-4.91-.12c-12.41-3.42-25-7.31-37.7-9.88c-3.71-.76-7.51-1.12-11.3-1.12c.02,16.97,1.37,164.67-1,168c-1.81,2.54-94.99,24.38-106.17,26.99c-5.49,1.28-11.38,3.81-16.83,5.01c-20.46,4.5-42.59,7.87-63.23,13.9c-5,1.46-9.85,4.55-14.77,6.1c-3.87,1.22-6.41,1.85-10,4c0,11.67,0,23.33,0,35c9.02,0,20.41-7.12,29-10c32.96-11.05,65.97-23.27,98.58-35.36c16.17-6,48.08-20.08,63.42-22.64c0,13.33,0,26.67,0,40c-9.15,4.57-37.73,12.66-43.18,17.33c-6.04,5.17-11.59,16.74-15.87,23.66c-8.99,14.51-18.88,28.7-27.95,43.01c-6.39,10.08-11.98,20.93-18.08,31.23c-1.4,2.38-7.08,13.92-8.92,14.77c-.45,.21-1,0-1.5,0c-5.26,0-20.21-6.25-26.22-7.99c-5.46-1.58-12.05-2.26-17.28-4.01c-8.86-2.97-18.16-5.62-27.44-7.5c-120.43-24.4-232.1-19.56-352.56,.5c-34.1,5.68-67.22,12.29-99.73,23.94c-6.54,2.35-15.28,4.88-21.27,8.06c-1.37,.73-2.6,2.41-4,3c-1.82,.76-3.84,.64-5.73,1.64c-3.53,1.87-6.78,4.46-10.27,6.36c-6.9,3.75-14.59,7.42-21,12c-6.94,4.96-14.14,10.03-20.82,15.48c-3,2.44-5.9,6.3-9.17,8.12c-12.63,7.03-105.85,11.33-124.5,10.49c-29.98-1.36-60.9-3-90.56-8.82c-3.22-.63-6.55-.32-9.65-1.55c-6.37-2.53-13.74-11.25-19.35-15.65c-5.77-4.54-12.85-9.13-18.95-13.07c-3.5-2.26-8.33-4.05-12-6c-4.23-2.25-8.34-5.37-12.62-7.54c-1.79-.9-3.84-.83-5.56-1.69c-15.08-7.58-30.63-13.4-46.72-18.5c-5.94-1.88-12.26-2.87-18.33-4.27c-2.56-.6-4.61-2.02-7.21-2.56c-26.46-5.54-52.97-9.76-79.56-14.44c-24.12-4.25-48.76-6.8-73.03-8.9c-7.42-.64-15.69-.09-22.97-1.1c-7-.97-14.3,.08-21-1c-12.03-1.94-24.57-1.13-36.79-1.13c-34.04,.02-67.55,1.71-101.21,5.13c-27.81,2.83-57.99,8.25-85.13,14.95c-1.9,.47-3.5,1.68-5.35,2.1c-14.4,3.27-27.5,7.59-41.52,11.95c-3.61,1.12-6.52,.99-10,3c-7.36-7.36-22.05-35.79-28.48-46.51c-11.2-18.68-23.33-37.21-35.52-55.49c-1.89-2.83-6.02-11.53-8.42-13.06c-3.2-2.05-8.01-2.45-11.58-3.94c-10.23-4.28-20.72-7.82-31-12c-.06-11.96-2.18-28.62,1-40c43.77,14.25,86.18,32.88,129.93,47.05c12.55,4.07,49.8,20.95,60.07,20.95c0-12,0-24,0-36c-11.24-3.75-21.86-9-33.5-11.83c-15.07-3.67-30.52-6.18-45.44-9.29c-1.74-.36-3.18-1.6-4.92-2.06c-5.07-1.33-10.35-1.59-15.37-2.81c-2.22-.53-4.02-1.81-6.21-2.33c-4.88-1.16-10.99-1.19-15.56-2.68c-5.68-1.85-11.81-3.88-17.63-5.13c-2-.43-4.48-.25-6.37-.87c-5.47-1.8-11.49-3.87-17.06-5.13c-5.69-1.28-12.44-2.05-17.94-3.87c-10.2-3.37-21.43-7.06-32-9c.04-38.88,.08-77.75,.09-116.63c.01-15.42,2.38-37.78-1.09-52.37c-4.11,.56-6.87,2.09-10.67,3.13c-5.11,1.4-10.5,1.59-15.57,2.87c-1.68,.42-3.23,1.64-4.76,2c-1.48,.35-3.53-.38-5,0c-10.14,2.62-20.24,5.91-30.44,8.32c-4.88,1.16-9.98,1.5-14.79,2.67c-2.22,.53-4.02,1.81-6.21,2.33c-4.87,1.15-10.01,1.47-14.8,2.68c-1.68,.42-3.23,1.64-4.76,2c-1.48,.35-3.54-.38-5,0c-6.83,1.8-13.97,4.83-21,6c14.47,19.81,31.04,38.66,46.55,57.7c9.92,12.17,19.39,26.24,30.45,37.3c-3.13,8.67-9.16,16.37-14,24c-4.41,6.96-7.97,15.06-12.2,22.19c-2.01,3.39-4.75,6.58-6.8,9.81c-4.41,6.96-7.97,15.06-12.2,22.19c-8.31,13.99-16.99,28.14-25.8,41.81c-1.71,2.65-5,8.89-5,12c26.27-6.81,54.49-9.55,81.26-14.28c13.66-2.41,27.35-4.59,41-7c8.39-1.48,17.21-3.91,25.74-3.72ZM84,1585c8.17-.95,65.18-11.18,68-14c1.32,.33,2.64,.66,4,1c0,54,0,108,0,162c-14.33,2.87-28.61,5.54-43,8c-7.81,1.34-16.07,4-24,4c4.11-8.85,11.35-17.98,17-26c13.29-18.88,27.39-39.09,39-59c-4.34-7.65-11.45-14.6-17-21.5c-14.55-18.1-30.32-35.78-44-54.5Zm1876,162c-22.41-2.61-44.68-8.45-67-12c-3.39-14.34-1.1-35.84-1.09-50.94c.01-37.69,.05-75.37,.09-113.06c12.13,1.22,63.39,10.21,72,15c-7.89,7.48-57.55,68.23-61,76c20.81,26.76,36.19,58.24,57,85Z"/>
+          <path d="M320,1553c-3.16-1.58-7.51-3.82-10.69-.75c-1.21,1.17-2.46,3.53-2.92,5.15c-.52,1.86,.06,3.94-.39,5.6c-1.9,6.97-13.66,52.18-12,56c.81,1.87,3.83,4.15,5.75,4.69c2.99,.84,9.94,2.14,12.63,.12c1.33-1,2.77-3.51,3.22-5.1c.54-1.89-.06-4.02,.4-5.71c1.52-5.57,3.63-11.46,4.88-17.08c.95-4.3,.97-9.69,2.12-13.92c1.14-4.19,1.94-8.82,3.15-12.89c.51-1.67,1.75-3.22,1.96-4.92c.32-2.56,.42-7.56-1.3-9.69c-1.66-2.07-4.5-1.61-6.81-1.5Z"/>
+          <path d="M1776,1560c-2.11,6.33,1.22,26.22,1,34c4.68,1.67,8.28-1.21,13-2c0-5.31-10.22-28.22-14-32Z"/>
+          <path d="M383,1640c2.14-1.7,4.1-3.41,5.2-5.98c2.66-6.21,8.77-42.02,10.3-51.02c.81-4.79,2.68-10.35-1.22-14.49c-1.36-1.44-4.91-1.46-6.83-1.92c-3.77-.92-7.71-1.78-10.61,1.52c-2.18,2.48-13.06,52.89-13.65,61.56c-.13,1.92,.66,4.8,1.56,6.52c1.69,3.2,11.86,4.31,15.25,3.81Z"/>
+          <path d="M454,1571c-1.7-.34-3.35-.67-5-1c-3.44,3.44-8.94,24.53-7,29c.54,1.25,2.57,3.05,3.89,2.91c7.38-.83,5.98-5.98,7.11-11.91c1.24-6.48,2.98-12.39,1-19Z"/>
+          <path d="M1586,1580c0,.34,0,.67,0,1c-2.89,.39-16.2,1.7-18,3c-1.37,.99-1.87,4.21-1.81,5.77c.25,6.24,10.33,60.85,12.36,63.12c.51,.57,1.77,1.86,2.45,2.11c1.24,.46,19.98-2.26,21-3c3.66-2.65,.75-12.42,0-16c-2.22-10.61-6.09-44.92-9.75-52.19c-1.27-2.52-3.77-3.03-6.25-3.81Z"/>
+          <path d="M1399,1612c-3.58-1.19-22.38,.59-24,5c-1.65,4.47,2.79,23.94,6,28c1.94-.17,18.57-1.76,19-2c3.88-2.16-1.12-25.62-1-31Z"/>
+          <path d="M676,1631c-2.08,3.12-9.85,26.38-9.78,29.89c.03,1.43,1.1,2.92,1.78,4.11c4,0,8,0,12,0c.15-5.31-1.03-26.29-1.99-31.23c-.23-1.17-1.21-1.97-2.01-2.77Z"/>
+          <path d="M902,1668c4.78,.17,19.27,1.92,22.63-1.67c2.51-2.69,3.43-30.35,.37-33.33c-1.24-1.21-9.47-2.09-11.42-2.13c-2.01-.05-9.6-.59-10.93,.46c-1.06,.84-1.39,33.27-.65,36.67Z"/>
+          <path d="M488,1636c-1.7-.04-4.94-.47-6.33,.62c-1.94,1.53-5.91,26.83-3.67,29.38c4.91,5.6,8.31-2.16,9.15-6.23c1.48-7.15,4.75-17.18,.85-23.77Z"/>
+          <path d="M1304,1671c4.65,0,9.51,.44,14-1c0-5.42-5.53-28.53-9-32c-4.47,6.7-2.96,24.31-5,33Z"/>
+          <path d="M994,1650c-4.16,8.32-6,24.67-6,34c4.41,.08,8.71,.25,13-1c0-5.9-3.44-29.44-7-33Z"/>
+          <path d="M1156,1671c-4.15-.07-8.02-.33-12,1c0,9.43-1.08,19.78,1,29c4.37,.08,19.32,.39,22.38-2.31c4.19-3.7,1.74-24-1.44-27.5c-2.05-2.25-7.43-1.35-9.94-1.19c0,.34,0,.67,0,1Z"/>
+          <path d="M497,1792c-4.22-.08-7.86,.09-12,1c-.08,6.29-.5,12.84,1,19c7.75,.08,14.95-.87,22.5-1.13c15.97-.53,32.5-.44,48.46,.03c3.1,.09,5.97,1.12,8.99,1.2c59.5,1.44,119.86,8.85,178.47,20.58c15.98,3.2,32.2,5.96,47.78,10.26c2.31,.64,4.86,.49,7.13,1.28c16.01,5.55,32.57,11.71,48.67,16.78c1.66,.52,3.33,.51,4.99,1.26c2.13,.97,3.85,2.6,6.03,3.58c2.82,1.26,6.33,1.73,8.98,3.16c9.37,5.06,18.07,10.34,27,16c4.4,2.79,9.79,4.61,14,8c3.88,3.13,19.87,15.96,23.07,17.32c5.52,2.35,15.9,2.96,22.01,3.62c24.79,2.67,50.12,3.18,75.17,3.2c7.43,0,14.67-1.1,21.88-1.24c10.66-.2,20.93-.21,31.55-1.28c8.96-.9,18.5-3.07,27.32-3.62c1.73-.11,3.15,.36,4.88-.28c4.07-1.52,20.19-15.23,25.12-18.72c8.84-6.25,18.67-10.74,28-16c1.4-.79,2.57-2.27,4-3c1.82-.92,4.19-1.07,6-2c1.38-.71,2.6-2.41,4-3c1.51-.64,3.38-.57,4.98-1.27c5.91-2.61,11.72-6.66,18.02-8.73c19.99-6.57,40.07-13.38,60.4-18.32c65.13-15.82,131.85-21.85,197.85-27.72c5.25-.47,10.76,.26,16.05,.07c2.38-.09,4.73-1.1,7.2-1.16c15.83-.37,31.86-.21,47.68,.01c9.81,.14,18.84,2.58,28.82,.12c.08-6.29,.5-12.84-1-19c-5.29,.1-10.04-1.02-15.23-1.13c-21.39-.42-43.26-.62-64.63,.02c-29.22,.88-58.49,6.18-87.62,9.54c-22.09,2.55-44.43,3.75-66.26,6.89c-16.59,2.38-33.22,6.27-49.66,9.56c-11.57,2.31-23.32,4.01-34.51,7.29c-32.5,9.51-65.99,21.1-94.8,38.43c-7.83,4.72-17.12,9.79-24.29,15.4c-4.4,3.44-14.4,12.12-19.26,13.75c-3.91,1.31-9.59,.74-13.74,1.25c-24.84,3.08-50.77,4.45-75.98,4.13c-3.51-.05-6.74-1.16-10.15-1.23c-13.95-.26-52.98-.83-64.42-5.1c-5.48-2.04-22.92-16.67-29.45-20.8c-7.05-4.46-14.93-8.79-22-13c-1.71-1.02-4.27-1.32-6.15-2.31c-24.91-13.16-52.27-22.82-79.14-30.62c-2.49-.72-5.15-.56-7.67-1.26c-22.45-6.27-47.82-12.11-71.05-15.09c-16.68-2.14-33.55-3.45-50.28-5.31c-20.92-2.32-41.83-4.73-62.71-7.41c-6.69-.86-13.74-2.43-20.37-2.99c-5.09-.42-10.62,.72-15.63-.01c-10.93-1.58-21.83-1.1-32.88-1.08c-15.71,.03-31.41,.04-47.12,.08c0,.34,0,.67,0,1Z"/>
+          <path d="M358,1827c-19.59,.3-40.03-9.6-58-17c-.34,.34-.67,.67-1,1c3.34,9.24,11.93,20.54,17,29c14.09-2.35,27.66-8.84,42-10c0-1.02,0-2.01,0-3Z"/>
+          <path d="M1749,1812c-1.36-.34-2.68-.67-4-1c-2.15,2.15-35.76,14.78-40.28,15.78c-4.49,1-10.1,.32-14.72,.22c0,1.02,0,2.01,0,3c5.14,1,12.23,1.42,17,3c8.11,2.69,17.32,6,26,6c4.34-9.3,11.64-17.61,16-27Z"/>
+          <path d="M528,1822c-1.92,1.92-4.72,2.1-6.12,4.74c-1.42,2.68-.25,9.15,2.12,11.26c2.77,2.47,35.05,7.8,40.2,8.03c3.24,.15,9.18,.21,11.8-2.03c3.02-2.59,1.79-7.28,.43-10.38c-1.18-2.67-2.46-3.67-5.27-4.46c-10.39-2.95-32.36-6.73-43.16-7.16Z"/>
+          <path d="M1468,1829c-.78,3.9,.53,8.51,4.06,10.7c3.33,2.07,42.54,6.65,46.94,5.3c7-2.15,7.95-11.03,2.05-15.12c-2.74-1.89-6.94-1.92-10.16-2.49c-5.46-.97-32.9-5.39-36.66-4.28c-1.81,.53-4.93,4.42-6.23,5.89Z"/>
+          <path d="M1536,1838c7.36,2.45,13.85,4.36,21.49,6.06c5.31,1.18,10.68,2.36,16.01,3.44c6.51,1.32,17.01,2.59,16.81-7.29c-.07-3.54-1.57-6.2-4.54-8.08c-2.57-1.63-41.6-9.82-44.8-9.27c-7.39,1.29-8.11,9.65-4.97,15.14Z"/>
+          <path d="M595,1824c-2.23,2.23-5.93,1.8-7.37,5.31c-1.33,3.23,.12,8.93,2.78,11.07c3.04,2.44,14.61,3.6,18.79,4.59c8.11,1.91,41.11,14.92,32.98-6.99c-.86-2.32-2.82-3.26-5.12-3.67c-14.07-2.49-27.89-7.48-42.06-10.31Z"/>
+          <path d="M511,1843c1.28-3.75,1.59-9.58-1.95-12.21c-4.7-3.5-46.26-5.68-51.17-3.41c-3.89,1.8-2.98,8.76-.88,11.62c2.5,3.4,6.62,4.11,10.51,4.03c10.64-.22,35.59,7.96,43.49-.03Z"/>
+          <path d="M1459,1843c.42-2.73-.02-7.84-2-10c-4.69-5.1-25.02-3.05-32-4c-6.09-.83-20.27-4.08-22.55,4.68c-.59,2.27-.25,5.01,.96,7.02c2.65,4.42,7.69,5.03,12.51,5.27c9.09,.46,29.07,3.18,36.77,1.78c2.62-.48,4.79-2.73,6.31-4.75Z"/>
+          <path d="M654,1834c-.96,2.81-1.43,7.25,0,10c.85,1.63,3.4,3.33,5.03,4.08c3.67,1.69,38.18,11.88,40.85,11.63c8.45-.8,10.82-10.84,4.7-16.09c-1.58-1.35-6.73-2.35-8.96-3.18c-5.26-1.96-11.31-2.68-16.62-4.44c-7.16-2.36-18.74-8.99-25-2Z"/>
+          <path d="M1393.88,1848.56c.21-4.38-1.34-9.46-5.67-11.49c-3.2-1.5-43.78-1.13-47.18,.58c-5.33,2.67-4.58,9.04-1.65,13.19c3.27,4.64,7.95,3.86,13.07,3.77c7.98-.14,32.74,1.75,38.63-1.99c1.6-1.01,2.19-2.36,2.8-4.06Z"/>
+          <path d="M718,1846c-.86,4.41,.04,7.72,3.6,10.69c3.88,3.24,39.23,15.07,44.4,14.31c7.85-1.15,9.27-10.56,3.52-15.31c-2.56-2.11-7.41-3.01-10.61-4.05c-7.81-2.56-28.48-12.51-35.62-10.54c-1.69,.47-4.16,3.55-5.29,4.9Z"/>
+          <path d="M1306,1848c-6.83-.06-13.87-.44-20.68,.01c-20.62,1.37-14.47,18.67-2.22,18.34c3.54-.09,6.8-1.37,10.31-1.45c6.75-.15,30.58,1.77,34.59-3.9c1.5-2.11,.85-6.86,.23-9.18c-1.95-7.27-16.51-4.93-22.23-4.82c0,.34,0,.67,0,1Z"/>
+          <path d="M836,1883c-.35-2.09-1.28-7.66-3-9c-1.91-1.5-27.09-14-30-15c-6.12-2.1-9.91-7.23-16.29-3.18c-2.38,1.5-3.62,2.85-4.1,5.63c-.41,2.36,.47,5.06,2.14,6.8c3.72,3.86,37.36,20.61,42.25,20.75c4.24,.12,6.37-3.15,9-6Z"/>
+          <path d="M1212,1883c5.93,2.13,36.63-3.81,44.62-5.25c5.73-1.04,9.32-4.01,8.02-10.19c-.51-2.42-1.75-4.91-3.64-6.56c-.15-.13-.8-.19-1-.2c-7.92-.32-16.71,2.08-24.58,3.26c-10.72,1.62-36.99,1-23.42,18.94Z"/>
+          <path d="M894,1913c.68-3.65,.39-6.39-1.91-9.47c-3.15-4.2-22.36-16.99-27.82-21.08c-2-1.5-5-4.7-7.27-5.45c-8.07-2.67-14.69,4.84-10.91,12.45c1.79,3.6,35.64,29.08,38.85,29.11c3.41,.04,7.13-3.03,9.06-5.56Z"/>
+          <path d="M1152,1912c11.79,2.41,31.15-7.06,42.66-11.19c3.91-1.41,7.61-2.82,8.85-7.12c.8-2.81,.4-5.26-1.26-7.67c-5.38-7.78-13.23-.97-19.25,.98c-7.23,2.34-29.9,7.5-33.37,13.94c-1.73,3.2,1.19,8.22,2.37,11.06Z"/>
+          <path d="M902,1914c-1.03,3.4-1.49,7.32,.68,10.38c1.36,1.9,35.93,22.31,38.63,22.77c2.82,.49,5.33-.65,7.52-2.35c10.42-8.11-4.06-14.68-8.89-18.3c-4.04-3.02-26.78-16.79-30.63-16.75c-2.74,.03-5.35,2.48-7.31,4.25Z"/>
+          <path d="M1097,1941c9.7,1.03,33.18-4.98,43.56-7.31c6.33-1.42,9.25-9.47,5.07-14.63c-1.75-2.14-5.3-2.49-7.82-2.43c-4.32,.1-39.23,7.36-41.88,8.97c-6.37,3.87-4.03,11.68,1.07,15.4Z"/>
+          <path d="M1018,1947c.4-2.81,.64-6.88-1.19-9.31c-2.8-3.72-39.9-11.6-45.27-11.28c-6.27,.37-11.61,5.4-8.96,11.78c2.35,5.66,7.72,6.07,12.98,7.12c9.57,1.92,23.12,6.26,32.44,6.69c3.84,.18,7.53-2.32,10-5Z"/>
+          <path d="M1034,1928c0,.34,0,.67,0,1c-5.35,1.41-8.28,4.94-6.09,10.71c.74,1.96,1.9,4.09,3.83,5.02c3.92,1.88,41.46,5.94,45.82,5.02c5.06-1.06,7.38-5.06,6.32-9.91c-.87-3.99-1.44-4.3-4.88-5.84c-6.48-2.9-37.1-6.22-45-6Z"/>
+        </g>
+      </g>
+      <symbol id="monogram" viewBox="0 0 52 46">
+        <path fill-rule="evenodd" d="M8 1H44L51 8V38L44 45H8L1 38V8ZM9.5 4.5L4.5 9.5V36.5L9.5 41.5H42.5L47.5 36.5V9.5L42.5 4.5Z"/>
+        <path d="M14 9H21V20H24L31 9H39L30 22.8L39.5 37H31L24 26H21V37H14Z"/>
+        <path d="M8 21H11V25H8ZM41 21H44V25H41Z"/>
+      </symbol>
+      <symbol id="sign" viewBox="0 0 280 64">
+        <use href="#monogram" width="70" height="64" fill="currentColor"/>
+        <text x="82" y="51" font-size="53" font-weight="900" letter-spacing="-2.4" textLength="196" lengthAdjust="spacingAndGlyphs" fill="currentColor">КОНАН</text>
+      </symbol>
+      <symbol id="versions" viewBox="0 0 24 24"><path d="M3 3H10V10H3ZM14 3H21V10H14ZM3 14H10V21H3ZM14 14H21V21H14Z"/></symbol>
+      <symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 2V22M4 14L12 22 20 14"/></symbol>
+      <symbol id="bars" viewBox="0 0 24 24"><path d="M2 6H22M2 12H22M2 18H22"/></symbol>
+      <symbol id="bag" viewBox="0 0 24 24">
+        <path d="M3 7H21L22 20Q22 21 20 21H4Q2 21 2 20ZM8 7V5Q8 2.5 12 2.5T16 5V7M3 9L5 14H10M21 9L19 14H14M10 12H14V16H10Z"/>
+      </symbol>
+      <symbol id="boot" viewBox="0 0 24 24">
+        <path d="M3 3H11Q12 12 19 13Q22 13.5 22 17V19Q20 21 14 21L8 19V21H2V16L3 12ZM2 16Q19 20 22 17M8 7L11 6M9 10L12 9M11 13L14 11"/>
+      </symbol>
+      <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 2V16M6 10L12 16 18 10M3 15V21H21V15"/></symbol>
+      <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3H16V4"/></symbol>
+      <symbol id="reset" viewBox="0 0 24 24"><path d="M3 10A9 9 0 1 1 5 18M3 3V10H10"/></symbol>
+      <symbol id="flame" viewBox="0 0 24 24"><path d="M12 22C0 22 3 9 8 7Q7 11 10 12Q14 8 11 2C22 8 24 22 12 22ZM12 22Q7 20 13 14Q17 21 12 22Z"/></symbol>
+      <symbol id="foil-icon" viewBox="0 0 24 24"><path d="M10 3Q10 12 2 13Q10 14 10 22Q11 14 19 13Q11 12 10 3ZM19 2V8M16 5H22"/></symbol>
+      <symbol id="press-icon" viewBox="0 0 24 24"><path d="M2 3H22M9 3V9H15V3M5 9H19V13H5ZM2 21H22M12 15V19M9 16L12 19 15 16"/></symbol>
+      <symbol id="bar-icon" viewBox="0 0 24 24"><path d="M2 9 14 3 22 7 10 13ZM2 9V16L10 21 22 14V7M10 13V21M8 9L14 6"/></symbol>
+      <!-- Свет по нижней кромке и тень внутри углублений. -->
+      <filter id="deboss" x="-10%" y="-12%" width="120%" height="124%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation=".75" result="blur"/>
+        <feOffset in="blur" dy="1.9" dx=".55" result="shift"/>
+        <feFlood flood-color="#ffcf94" flood-opacity=".86"/>
+        <feComposite in2="shift" operator="in" result="edge"/>
+        <feComposite in="SourceAlpha" in2="shift" operator="out" result="inside"/>
+        <feFlood flood-color="#180500"/>
+        <feComposite in2="inside" operator="in" result="shade"/>
+        <feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/><feMergeNode in="shade"/></feMerge>
+      </filter>
+      <filter id="press" x="-10%" y="-12%" width="120%" height="124%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation=".9"/>
+        <feOffset dy="2" result="shift"/>
+        <feComposite in="shift" in2="SourceAlpha" operator="out" result="rim"/>
+        <feFlood flood-color="#fff1ca" flood-opacity=".8"/>
+        <feComposite in2="rim" operator="in" result="shine"/>
+        <feComposite in="SourceGraphic" in2="shift" operator="out" result="dark"/>
+        <feComponentTransfer in="SourceGraphic" result="faint"><feFuncA type="linear" slope=".36"/></feComponentTransfer>
+        <feMerge><feMergeNode in="shine"/><feMergeNode in="faint"/><feMergeNode in="dark"/></feMerge>
+      </filter>
+      <filter id="foil" x="-10%" y="-12%" width="120%" height="124%">
+        <feDropShadow dx="-.5" dy="-1" stdDeviation=".7" flood-color="#251000" flood-opacity=".93"/>
+      </filter>
+      <linearGradient id="gold" x2=".9" y2=".48">
+        <stop stop-color="#a25c16"/><stop offset=".12" stop-color="#ffedaa"/>
+        <stop offset=".29" stop-color="#de9837"/><stop offset=".49" stop-color="#ffe695"/>
+        <stop offset=".57" stop-color="#fff8c8"/><stop offset=".77" stop-color="#e1a334"/>
+        <stop offset=".93" stop-color="#fff0a3"/><stop offset="1" stop-color="#b57214"/>
+      </linearGradient>
+      <linearGradient id="milled" x2="1" y2=".32">
+        <stop stop-color="#9d611c"/><stop offset=".2" stop-color="#d59c48"/>
+        <stop offset=".39" stop-color="#ac701c"/><stop offset=".72" stop-color="#724109"/>
+        <stop offset="1" stop-color="#ac6d1a"/>
+      </linearGradient>
+      <linearGradient id="side">
+        <stop stop-color="#3f2008"/><stop offset=".07" stop-color="#c99850"/>
+        <stop offset=".14" stop-color="#83501a"/><stop offset=".25" stop-color="#d29b50"/>
+        <stop offset=".45" stop-color="#925711"/><stop offset=".67" stop-color="#552c04"/>
+        <stop offset=".92" stop-color="#b97924"/><stop offset=".94" stop-color="#d79d49"/>
+        <stop offset="1" stop-color="#4b2b0e"/>
+      </linearGradient>
+      <pattern id="cut" width="1" height=".42" patternUnits="userSpaceOnUse">
+        <path d="M0 .14H1" stroke="#fff5ba" stroke-opacity=".24" stroke-width=".06"/>
+        <path d="M0 .3H1" stroke="#291200" stroke-opacity=".39" stroke-width=".08"/>
+      </pattern>
+      <path id="sidewall" d="M0 3L3 0H45L48 3V49L45 52H3L0 49Z"/>
+      <path id="face" d="M0 3L3 0H45L48 3V45L45 48H3L0 45Z"/>
+      <symbol id="die" viewBox="-.2 -.3 48.4 56.6">
+        <use href="#sidewall" y="3.8" fill="#301707"/>
+        <use href="#sidewall" y="3.4" fill="url(#side)"/>
+        <path d="M0 45V52.4L3 55.4V48M45 48V55.4L48 52.4V45" fill="#442000" opacity=".46"/>
+        <use href="#sidewall" y="3.4" fill="url(#cut)"/>
+        <use href="#face" y="2.4" fill="#fdcf72" stroke="#4e2d12" stroke-width=".24"/>
+        <use href="#face" y="2.1" fill="url(#milled)"/>
+        <use href="#face" y="2.1" fill="url(#cut)"/>
+        <g transform="translate(48 0) scale(-1 1)">
+          <use href="#mark" y="2.1" fill="#4e2705"/>
+          <use href="#mark" y="1.95" fill="#75420b"/>
+          <use href="#mark" y="1.8" fill="#e9aa4e"/>
+          <use href="#mark" y="1.7" fill="url(#gold)" stroke="#fff0ae" stroke-width=".025"/>
+          <use href="#mark" y="1.7" fill="url(#cut)"/>
+        </g>
+      </symbol>
+      <symbol id="saddle" viewBox="0 0 480 320">
+        <g fill="none">
+          <rect x="6" y="6" width="468" height="308" rx="24" stroke="#351709" opacity=".5" stroke-width="1.4"/>
+          <rect x="18" y="18" width="444" height="284" rx="15" stroke="#341205" opacity=".48" stroke-width="2.8"/>
+          <rect x="18" y="18" width="444" height="284" rx="15" stroke="#210f05" stroke-dasharray="1 11" stroke-linecap="round" stroke-width="4"/>
+          <rect x="18" y="18" width="444" height="284" rx="15" stroke="#291404" stroke-dasharray="9 3" stroke-dashoffset="-1" stroke-linecap="round" stroke-width="2.7"/>
+          <rect x="18" y="17" width="444" height="284" rx="15" stroke="#f1bd82" stroke-dasharray="9 3" stroke-dashoffset="-1" stroke-linecap="round" stroke-width="2"/>
+          <rect x="18" y="16.5" width="444" height="284" rx="15" stroke="#ffe6b7" stroke-dasharray="7 5" stroke-dashoffset="-2" stroke-width=".65"/>
+        </g>
+      </symbol>
+      <marker id="arrow" viewBox="0 0 10 6" markerWidth="10" markerHeight="6" refX="10" refY="3" orient="auto-start-reverse">
+        <path d="M0 0L10 3 0 6Z" fill="#463421"/>
+      </marker>
+      <marker id="dim" viewBox="0 0 9 6" markerWidth="9" markerHeight="6" refX="9" refY="3" orient="auto-start-reverse">
+        <path d="M0 0L9 3 0 6Z" fill="#f9d38e"/>
+      </marker>
+    </defs>
+  </svg>
+  <nav class="version-bar" aria-label="Версии брендбука">
+    <div class="versions">
+      <a href="./index.html"><svg class="icon" aria-hidden="true"><use href="#versions"/></svg>Все 5 версий</a>
+      <a href="./v1-cimmerian.html">01 • Кузня Кожи</a>
+      <a href="./v2-heritage.html">02 • Обувной Дом</a>
+      <a href="./v3-cliche.html" aria-current="page">03 • Латунное Клише</a>
+      <a href="./v4-master.html">04 • У Конана</a>
+      <a href="./v5-nordic.html">05 • KÓNAN Studio</a>
+    </div>
+  </nav>
+  <main>
+    <section class="hero graph" aria-labelledby="heading">
+      <header class="wrap mast">
+        <a class="wordmark" href="#top" aria-label="Конан, в начало">
+          <svg class="brand-icon" aria-hidden="true"><use href="#monogram"/></svg>КОНАН
+        </a>
+        <nav class="site-links" id="links" aria-label="Разделы мастерской">
+          <a href="#services">Услуги</a>
+          <a href="#craft">Ремесло</a>
+          <a href="#works">Работы и цены</a>
+          <a href="#stand">Клише</a>
+          <a href="#brand">Брендбук</a>
+        </nav>
+        <a class="btn" href="#contacts">Связаться <svg class="icon" aria-hidden="true"><use href="#go"/></svg></a>
+        <button class="menu" type="button" aria-controls="links" aria-expanded="false" aria-label="Меню разделов"><svg class="icon" aria-hidden="true"><use href="#bars"/></svg></button>
+      </header>
+      <div class="wrap hero-body">
+        <div class="intro">
+          <div class="kicker"><i class="slashes"></i>Кожевенная мастерская</div>
+          <h1 id="heading">Клише <span>Конана</span></h1>
+          <p>Если на коже стоит моё клише — за каждый стежок я отвечаю лично. Пошив из натуральной кожи и точный ремонт обуви.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#contacts" data-job="Пошив из кожи">
+              <svg class="icon" aria-hidden="true"><use href="#bag"/></svg>Заказать изделие из кожи
+            </a>
+            <a class="btn" href="#contacts" data-job="Ремонт обуви и сумок">
+              <svg class="icon" aria-hidden="true"><use href="#boot"/></svg>Ремонт обуви и сумок
+            </a>
+          </div>
+          <a class="jump" href="#stand"><svg class="icon" aria-hidden="true"><use href="#down"/></svg><span>Примерить клише на коже</span></a>
+        </div>
+        <figure class="worktop" aria-label="Оттиск с северным медведем и шорным ножом на прошитой коньячной коже и зеркальное латунное клише">
+          <svg class="pattern" viewBox="0 0 880 720" aria-hidden="true">
+            <g transform="rotate(17 520 295)" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M410 -110H692Q722 -110 722 -80V278Q722 302 698 302H440Q410 302 410 272V98Q464 40 410 -18Z"/>
+              <path d="M427 -96H693Q706 -96 706 -80V274Q706 286 692 286H442Q427 286 427 272V104Q481 42 427 -23Z" stroke-dasharray="7 6"/>
+              <path d="M379 182H765M565 -80V326" stroke-dasharray="22 6 3 6"/>
+              <circle cx="676" cy="185" r="14"/><circle cx="676" cy="185" r="5"/>
+              <path d="M676 158V212M648 185H704M691 182L756 92H835"/>
+              <path d="M737 -20V276M729 276H748M729 55H748"/>
+              <text x="758" y="85" stroke="none" fill="currentColor" font-size="14" font-family="monospace">R 3.5</text>
+            </g>
+            <g transform="rotate(-24 470 470)" fill="none" stroke="currentColor">
+              <path d="M64 295H720L770 345V464L736 498H700Q590 413 510 498H64Q35 498 35 470V324Q35 295 64 295Z"/>
+              <path d="M64 310H712L755 353V456L728 483H705Q590 395 502 483H64Q50 483 50 469V326Q50 310 64 310Z" stroke-dasharray="7 6"/>
+              <path d="M96 276V528M0 394H805" stroke-dasharray="16 4 3 4"/>
+              <circle cx="96" cy="394" r="26"/><circle cx="96" cy="394" r="9"/>
+            </g>
+          </svg>
+          <svg class="measure" viewBox="0 0 660 540" aria-hidden="true">
+            <g transform="rotate(-10 310 250)">
+              <g fill="none" stroke="#493622" stroke-width="1.25">
+                <path d="M173 81V32M409 81V32M61 132H23M61 368H23"/>
+                <path marker-start="url(#arrow)" d="M173 45H247M409 45H335M35 132V206M35 368V294"/>
+              </g>
+              <text x="291" y="50" text-anchor="middle">48,0 мм</text>
+              <text transform="translate(40 250) rotate(-90)" text-anchor="middle">48,0 мм</text>
+            </g>
+            <g fill="none" stroke="#433421" stroke-width="1.25">
+              <path d="M591 148L622 117H659M310 467L274 503H119"/>
+              <path d="M19 40H39M29 30V50M626 235H646M636 225V245M14 502H34M24 492V512"/>
+              <circle cx="29" cy="40" r="5"/><circle cx="24" cy="502" r="5"/>
+            </g>
+            <text x="653" y="108" text-anchor="end">R 3.5</text>
+            <text x="119" y="495">ЛАТУНЬ ЛС59-1</text>
+            <path d="M310 467H386M591 148H513" stroke="#433421" stroke-width="1.25"/>
+          </svg>
+          <div class="sample hide">
+            <svg class="seam" aria-hidden="true"><use href="#saddle"/></svg>
+            <svg class="stamp" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" fill="currentColor"/></svg>
+          </div>
+          <div class="metal">
+            <svg viewBox="-.2 -.3 48.4 56.6" aria-hidden="true"><use href="#die"/></svg>
+          </div>
+        </figure>
+      </div>
+      <div class="ruler"></div>
+    </section>
+    <section class="dark bench" id="stand" aria-labelledby="stand-heading">
+      <div class="wrap block">
+        <div class="section-head">
+          <div>
+            <div class="kicker"><i class="slashes"></i>Интерактивный стенд</div>
+            <h2 id="stand-heading">Примерить клише на коже</h2>
+          </div>
+          <span class="mono serial">КН-03 &nbsp; / &nbsp; 48 × 48 мм</span>
+        </div>
+        <div class="stand">
+          <figure class="stage">
+            <div class="hide preview" data-hide="saddle" data-mode="hot">
+              <svg class="seam" aria-hidden="true"><use href="#saddle"/></svg>
+              <svg class="stamp" viewBox="0 0 48 48" role="img" aria-label="Оттиск с северным медведем и шорным ножом">
+                <use class="impression" href="#mark" fill="currentColor"/>
+              </svg>
+              <div class="metal">
+                <svg viewBox="-.2 -.3 48.4 56.6" role="img" aria-label="Зеркальная рабочая сторона штампа"><use href="#die"/></svg>
+              </div>
+            </div>
+            <figcaption>
+              <span id="reading" aria-live="polite">Коньячная седельная · Горячее тиснение</span>
+              <button class="replay-btn" type="button"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg>Повторить</button>
+            </figcaption>
+          </figure>
+          <div class="controls">
+            <fieldset>
+              <legend class="mono">01 &nbsp; / &nbsp; Вид кожи</legend>
+              <div class="options">
+                <label class="choice">
+                  <input type="radio" name="leather" value="saddle" checked>
+                  <i class="hide" data-hide="saddle"></i><span>Коньячная<small>Седельная</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="leather" value="black">
+                  <i class="hide" data-hide="black"></i><span>Чёрный хром<small>Мелкое зерно</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="leather" value="veg">
+                  <i class="hide" data-hide="veg"></i><span>Растишка<small>Veg-Tan · без краски</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="leather" value="wine">
+                  <i class="hide" data-hide="wine"></i><span>Кордован<small>Бордо</small></span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend class="mono">02 &nbsp; / &nbsp; Способ тиснения</legend>
+              <div class="options">
+                <label class="choice">
+                  <input type="radio" name="mode" value="hot" checked>
+                  <svg class="icon" aria-hidden="true"><use href="#flame"/></svg><span>Горячее<small>Blind Deboss</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="mode" value="gold">
+                  <svg class="icon" aria-hidden="true"><use href="#foil-icon"/></svg><span>Золотая фольга<small>Горячий перенос</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="mode" value="press">
+                  <svg class="icon" aria-hidden="true"><use href="#press-icon"/></svg><span>Холодное<small>Под прессом</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="mode" value="brass">
+                  <svg class="icon" aria-hidden="true"><use href="#bar-icon"/></svg><span>Само клише<small>Латунь · зеркало</small></span>
+                </label>
+              </div>
+            </fieldset>
+            <p class="mode-help" aria-live="polite">Горячее слепое тиснение. Кожа темнеет под разогретой латунью, а по нижнему краю букв остаётся тонкий светлый кант.</p>
+            <a class="btn primary download" href="./cliche/cliche-v3-cliche.svg" download="cliche-v3-cliche.svg">
+              <svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>Скачать готовый чертёж клише (.SVG 1:1 для ЧПУ)
+            </a>
+            <a class="source-link" href="./cliche/cliche-v3-cliche.svg" download="cliche-v3-cliche.svg">Прямая ссылка на SVG · 48 × 48 мм</a>
+          </div>
+        </div>
+        <div class="passport" id="passport">
+          <figure class="drawing">
+            <figcaption class="mono"><span>Разрез А–А</span><span>48 × 48 × 10 мм</span></figcaption>
+            <svg viewBox="-34 0 620 318" role="img" aria-label="Условный разрез латунной плиты 48 × 48 × 10 мм с рабочим рельефом высотой 2,8 мм и центральным глухим отверстием М8 на обороте">
+              <defs>
+                <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                  <rect width="8" height="8" fill="#deaa4926"/>
+                  <path d="M0 0V8" stroke="#e6b766" stroke-width="1.5"/>
+                </pattern>
+              </defs>
+              <g fill="none" stroke="#f9d38e" stroke-width="1.1">
+                <path d="M30 91V25M510 91V25M24 97H-24M24 197H-24M516 97H574M516 125H574"/>
+                <path d="M30 41H245M510 41H295M-4 97V135M-4 197V159M540 70V97M540 153V125" marker-start="url(#dim)" marker-end="url(#dim)"/>
+                <text x="270" y="46" text-anchor="middle">48,0</text>
+                <text x="-4" y="152" text-anchor="middle">10</text>
+                <text x="553" y="116">2,8</text>
+                <path fill="url(#hatch)" stroke-width="2" d="M30 197V97H71L80 125H103L112 97H124L133 125H159L168 97H186L195 125H238L247 97H264L273 125H312L321 97H340L349 125H393L402 97H416L425 125H460L469 97H510V197H303V150L270 139L237 150V197Z"/>
+                <path d="M230 197V149H237L230 156 237 162 230 168 237 174 230 180 237 186 230 192 235 197M310 197V149H303L310 156 303 162 310 168 303 174 310 180 303 186 310 192 305 197"/>
+                <path d="M270 75V236M25 125H518" stroke="#ff8956" stroke-dasharray="18 5 3 5"/>
+                <path d="M230 204V255M310 204V255"/>
+                <path d="M230 242H252M310 242H288" marker-start="url(#dim)" marker-end="url(#dim)"/>
+                <text x="270" y="247" text-anchor="middle">М8</text>
+                <path d="M344 160L408 231H504" stroke="#ff8956"/>
+                <circle cx="344" cy="160" r="3.2" fill="#ff8956"/>
+                <text x="411" y="222">ЛС59-1</text>
+                <path d="M365 125L387 71H520" stroke="#ff8956"/>
+                <text x="392" y="64">Фреза 35°</text>
+                <path d="M30 272H510" opacity=".5"/>
+                <text x="270" y="299" text-anchor="middle">Тыльная сторона · по центру</text>
+              </g>
+            </svg>
+          </figure>
+          <article class="spec">
+            <h3>Паспорт клише</h3>
+            <dl id="details">
+              <div><dt>Материал</dt><dd>Латунь ЛС59-1</dd></div>
+              <div><dt>Плита, Ш × В × Т</dt><dd>48 × 48 × 10 мм</dd></div>
+              <div><dt>Скосы углов</dt><dd>3 × 3 мм</dd></div>
+              <div><dt>Глубина гравировки</dt><dd>2,8 мм</dd></div>
+              <div><dt>Угол гравёра</dt><dd>35°</dd></div>
+              <div><dt>Резьба с тыла</dt><dd>М8 по центру</dd></div>
+              <div><dt>Крепление</dt><dd>Паяльник 100 Вт / ручной пресс</dd></div>
+            </dl>
+            <p id="orientation"><strong>SVG дан со стороны оттиска.</strong> Чёрное оставить в рельефе. Для лицевой стороны клише отразить рисунок по горизонтали один раз.</p>
+            <p id="tolerance">До фрезеровки согласовать глубину резьбы, припуск по краю и выборку в узких просветах. При полном угле 35° конус на глубине 2,8 мм расширяется на 1,77 мм. Для мелких деталей потребуется отдельный проход или уменьшение глубины на этих участках.</p>
+            <button type="button" class="btn copy-order"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg>Скопировать текст заказа для гравёра</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="graph" id="services" aria-labelledby="services-title">
+      <div class="wrap block">
+        <div class="section-head">
+          <div>
+            <div class="kicker"><i class="slashes"></i>Мастерская Сергея</div>
+            <h2 id="services-title">Два дела одного мастера</h2>
+          </div>
+          <span class="mono serial">Лекала / 01–02</span>
+        </div>
+        <div class="services">
+          <article class="job">
+            <svg class="pattern-art" viewBox="0 0 420 225" role="img" aria-label="Чертёж выкройки портмоне с карманами для карт">
+              <defs>
+                <symbol id="wallet" viewBox="0 0 300 170">
+                  <g stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                    <rect x="3" y="3" width="294" height="164" rx="12" fill="#e1b17b"/>
+                    <path d="M13 24H109Q113 35 135 37V157H13ZM287 24H191Q187 35 165 37V157H287Z" fill="#c58c55"/>
+                    <path d="M13 63H109Q113 74 135 76V157H13ZM287 63H191Q187 74 165 76V157H287Z" fill="#e8b981"/>
+                    <path d="M13 105H109Q113 116 135 118V157H13ZM287 105H191Q187 116 165 118V157H287Z" fill="#d5733d"/>
+                    <g stroke-width="1.5" stroke-dasharray="5 4" fill="none">
+                      <rect x="8" y="8" width="284" height="154" rx="8"/>
+                      <path d="M19 24V151H129V38M281 24V151H171V38M145 3V167M155 3V167"/>
+                    </g>
+                  </g>
+                </symbol>
+              </defs>
+              <use href="#wallet" x="56" y="43" width="300" height="170"/>
+              <g fill="none" stroke="#493622">
+                <path d="M59 44V11M353 44V11M360 46H399M360 210H399"/>
+                <path d="M59 24H177M353 24H232M382 46V103M382 210V154" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+                <path d="M206 39V224M30 85H375" stroke-dasharray="12 5 2 5"/>
+              </g>
+              <g fill="currentColor" font-size="14" font-family="monospace" text-anchor="middle">
+                <text x="205" y="29">220.0</text><text transform="translate(387 129) rotate(-90)">120.0</text>
+              </g>
+            </svg>
+            <h3>Пошив из натуральной кожи</h3>
+            <p>Сначала спрошу, что вы носите с собой. По размеру любимого блокнота выкрою сумку, под число карт соберу портмоне. Шью кошельки, картхолдеры, ремни и обувь по индивидуальным меркам.</p>
+            <a class="link" href="#contacts" data-job="Пошив из кожи">Обсудить пошив <svg class="icon" aria-hidden="true"><use href="#go"/></svg></a>
+          </article>
+          <article class="job">
+            <svg class="pattern-art" viewBox="0 0 420 225" role="img" aria-label="Сборочный эскиз кожаного ботинка со сменной подошвой">
+              <defs>
+                <symbol id="shoe" viewBox="0 0 320 210">
+                  <g stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+                    <path d="M31 13Q69 27 134 7L151 40 165 86Q205 121 263 126Q303 130 306 161L294 170H213L92 151 21 151Q10 132 25 94Z" fill="#dba368"/>
+                    <path d="M24 98Q38 87 75 93Q104 97 125 135L162 159 94 151H21Q14 131 24 98Z" fill="#bf6531"/>
+                    <path d="M128 15L151 86 180 108 150 126 111 100 97 25ZM230 120Q232 153 211 169H293L306 161Q302 128 265 126Z" fill="#e6bd8c"/>
+                    <path d="M21 151H94Q180 169 208 169H292L306 161 312 175Q286 194 208 191L93 168 91 190H19Z" fill="#8c5534"/>
+                    <path d="M20 161H92L205 182Q288 186 308 169M30 24Q75 36 137 16"/>
+                    <path d="M30 37Q70 48 96 37M21 104Q80 78 118 139L152 158M107 29L117 94 151 119 174 104M222 118Q228 146 201 166" fill="none" stroke-dasharray="5 4" stroke-width="1.5"/>
+                    <g stroke-width="5" stroke-linecap="round">
+                      <path d="M121 36L146 30M126 53L151 46M131 70L157 62M137 86L163 77M151 99L171 87"/>
+                    </g>
+                  </g>
+                </symbol>
+              </defs>
+              <use href="#shoe" x="40" y="8" width="292" height="192"/>
+              <g fill="none" stroke="#493622">
+                <path d="M57 189V217M325 181V217M182 86L259 25H330M46 148H15M46 182H15"/>
+                <path d="M57 206H164M325 206H219M26 148V182" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+                <circle cx="182" cy="86" r="4"/>
+              </g>
+              <text x="191" y="211" font-size="14" text-anchor="middle" font-family="monospace">280.0</text>
+              <text x="262" y="18" font-size="14" font-family="monospace">5 × Ø 4</text>
+            </svg>
+            <h3>Честный ремонт обуви и сумок</h3>
+            <p>Проверю износ подмётки, швов и фурнитуры. Если у молнии стёрся только бегунок, сохраню родную тесьму. Меняю молнии и набойки, ставлю профилактику, прошиваю сапоги, восстанавливаю кожу и крепления ручек.</p>
+            <a class="link" href="#contacts" data-job="Ремонт обуви и сумок">Описать поломку <svg class="icon" aria-hidden="true"><use href="#go"/></svg></a>
+          </article>
+        </div>
+      </div>
+      <div class="wrap block ruled" id="craft">
+        <div class="section-head">
+          <div>
+            <div class="kicker"><i class="slashes"></i>От шкуры до клейма</div>
+            <h2>Ремесло в деталях</h2>
+          </div>
+          <span class="mono serial">Техкарта / 04 этапа</span>
+        </div>
+        <div class="process">
+          <article>
+            <span class="mono">01 / Материал</span>
+            <svg viewBox="0 0 180 110" aria-hidden="true">
+              <g transform="rotate(-10 90 55)" stroke="#422414" stroke-width="2">
+                <path d="M30 18L57 6Q88 28 124 6L148 19Q125 52 160 79L132 103Q90 82 47 103L20 79Q54 49 30 18Z" fill="#b55d34"/>
+                <path d="M38 21L57 13Q88 34 123 13L139 22Q119 53 151 79L131 95Q92 76 48 95L29 79Q59 50 38 21Z" fill="none" stroke-dasharray="4 4"/>
+                <path d="M64 70L103 31 122 50 83 89Z" fill="#eebf88"/>
+                <path d="M77 70L103 44M90 70L110 50" stroke-width="1"/>
+              </g>
+            </svg>
+            <h3>Отбор кожи</h3>
+            <p>Сгибаю край и смотрю, как возвращается цвет. Для клапана сумки ищу мягкий участок, для ремня беру плотную спину.</p>
+          </article>
+          <article>
+            <span class="mono">02 / Сборка</span>
+            <svg viewBox="0 0 180 110" aria-hidden="true">
+              <g transform="rotate(-10 90 55)">
+                <path d="M20 33H160V90H20Z" fill="#bb6735" stroke="#422414" stroke-width="2"/>
+                <path d="M20 43H160" stroke="#331509" stroke-width="5" stroke-dasharray="2 11" stroke-linecap="round"/>
+                <path d="M20 43H110Q157 47 154 20T85 14" fill="none" stroke="#fff3ca" stroke-width="3"/>
+                <path d="M83 12L25 69 88 18Z" fill="#c6c4b0" stroke="#312114" stroke-width="2"/>
+                <path d="M76 23L83 17" stroke="#54301d" stroke-width="2"/>
+                <path d="M20 82H160" stroke="#623217" stroke-width="2" stroke-dasharray="6 3"/>
+              </g>
+            </svg>
+            <h3>Раскрой и шов</h3>
+            <p>Переношу лекало, режу по линии и пробиваю шаг. Две иглы с вощёной нитью встречаются в каждом отверстии.</p>
+          </article>
+          <article>
+            <span class="mono">03 / Кромка</span>
+            <svg viewBox="0 0 180 110" aria-hidden="true">
+              <g stroke="#41291b" stroke-width="2" transform="rotate(-12 90 55)">
+                <path d="M22 63H159V88H22Z" fill="#8c4824"/>
+                <path d="M22 48H159V71H22Z" fill="#c37542"/>
+                <path d="M22 80H159"/>
+                <path d="M50 51Q32 41 57 33L78 28V23H92V31H98V23H111V32Q150 39 140 49Q133 57 50 51Z" fill="#d3a15e"/>
+                <path d="M56 43H131M64 37H77" fill="none"/>
+              </g>
+            </svg>
+            <h3>Полировка уреза</h3>
+            <p>Выравниваю слои, снимаю острый угол и выглаживаю торец деревянным сликером. Провожу пальцем вдоль всего края.</p>
+          </article>
+          <article>
+            <span class="mono">04 / Подпись</span>
+            <svg viewBox="0 0 180 110" aria-hidden="true">
+              <g transform="translate(48 8) rotate(-6 48 45)">
+                <use href="#die" width="96" height="90"/>
+              </g>
+              <path d="M30 29L42 35M35 14L46 25M157 66L170 69M153 78L162 86" fill="none" stroke="#bd4c24" stroke-width="3"/>
+            </svg>
+            <h3>Горячий оттиск</h3>
+            <p>Сначала проверяю нагрев на обрезке той же кожи. Затем выставляю клише по меткам и одним нажимом ставлю своё имя.</p>
+          </article>
+        </div>
+        <div id="works">
+          <h2 class="subhead">Работы и цены</h2>
+          <svg class="defs" aria-hidden="true">
+            <defs>
+              <symbol id="belt" viewBox="0 0 80 56">
+                <path d="M7 21C7 2 66 2 66 21V35C66 54 7 54 7 35Z" fill="#b26632" stroke="currentColor" stroke-width="2"/>
+                <ellipse cx="36.5" cy="21" rx="29.5" ry="13" fill="#daa46c" stroke="currentColor" stroke-width="2"/>
+                <ellipse cx="36.5" cy="21" rx="19" ry="8" fill="#76401e" stroke="currentColor" stroke-width="2"/>
+                <path d="M38 36H72V49H38Z" stroke="currentColor" fill="#af5930" stroke-width="2"/>
+                <path d="M56 33H72V52H56ZM66 42H58" stroke="#d1a04b" stroke-width="4" fill="none"/>
+              </symbol>
+              <symbol id="satchel" viewBox="0 0 80 56">
+                <g stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+                  <path d="M26 15V10Q26 3 40 3T54 10V15" fill="none"/>
+                  <path d="M11 13H69L74 51H6Z" fill="#bf6637"/>
+                  <path d="M11 13H69L65 33H15Z" fill="#dfa16a"/>
+                  <path d="M16 17L19 29H61L64 17" fill="none" stroke-dasharray="3 3" stroke-width="1.4"/>
+                  <rect x="34" y="27" width="12" height="12" fill="#d6a244"/>
+                </g>
+              </symbol>
+              <symbol id="zipper" viewBox="0 0 80 56">
+                <path d="M8 11L71 34M4 21L67 44" stroke="#ad6436" stroke-width="10"/>
+                <path d="M7 16L70 39" stroke="#443122" stroke-width="5" stroke-dasharray="3 3"/>
+                <path d="M33 18L46 22 41 36 28 30Z" fill="#d6a65e" stroke="currentColor" stroke-width="2"/>
+                <path d="M36 26L49 9 54 13 40 29Z" fill="#f3cc86" stroke="currentColor" stroke-width="2"/>
+              </symbol>
+              <symbol id="heel" viewBox="0 0 80 56">
+                <path d="M13 11Q20 3 33 7L53 12V43L37 49Q10 54 8 29Q8 16 13 11Z" stroke="currentColor" stroke-width="2" fill="#b97340"/>
+                <path d="M24 13Q30 6 44 9L65 16V46L49 52Q21 55 19 32Q19 20 24 13Z" stroke="#232122" stroke-width="2" fill="#474443"/>
+                <path d="M27 23L44 15M26 31L55 17M27 39L58 24M34 44L58 32M45 47L58 41" stroke="#dfbd8b" stroke-width="1.8"/>
+              </symbol>
+            </defs>
+          </svg>
+          <div class="products">
+            <a class="product" href="#contacts" data-job="Портмоне">
+              <svg class="mini" aria-hidden="true"><use href="#wallet"/></svg>
+              <h3>Портмоне</h3>
+              <p>Два отделения для купюр и шесть карманов для карт.</p>
+              <span class="price">от 4 500 ₽ <svg class="icon" aria-hidden="true"><use href="#go"/></svg></span>
+            </a>
+            <a class="product" href="#contacts" data-job="Ремень">
+              <svg class="mini" aria-hidden="true"><use href="#belt"/></svg>
+              <h3>Ремень</h3>
+              <p>Цельная полоса кожи, ширина 35 мм. Длину подгоню по мерке.</p>
+              <span class="price">от 3 200 ₽ <svg class="icon" aria-hidden="true"><use href="#go"/></svg></span>
+            </a>
+            <a class="product" href="#contacts" data-job="Сумка через плечо">
+              <svg class="mini" aria-hidden="true"><use href="#satchel"/></svg>
+              <h3>Сумка через плечо</h3>
+              <p>Клапан на застёжке, внутренний карман и съёмный ремень.</p>
+              <span class="price">от 12 000 ₽ <svg class="icon" aria-hidden="true"><use href="#go"/></svg></span>
+            </a>
+            <a class="product" href="#contacts" data-job="Обувь по мерке">
+              <svg class="mini" aria-hidden="true"><use href="#shoe"/></svg>
+              <h3>Обувь по мерке</h3>
+              <p>Кожаные ботинки с примеркой и подбором подошвы.</p>
+              <span class="price">от 28 000 ₽ <svg class="icon" aria-hidden="true"><use href="#go"/></svg></span>
+            </a>
+            <a class="product" href="#contacts" data-job="Замена молнии">
+              <svg class="mini" aria-hidden="true"><use href="#zipper"/></svg>
+              <h3>Замена молнии</h3>
+              <p>Одна молния в сапоге. Подберу цвет тесьмы и размер звена.</p>
+              <span class="price">от 1 200 ₽ <svg class="icon" aria-hidden="true"><use href="#go"/></svg></span>
+            </a>
+            <a class="product" href="#contacts" data-job="Набойки">
+              <svg class="mini" aria-hidden="true"><use href="#heel"/></svg>
+              <h3>Набойки</h3>
+              <p>Пара износостойких набоек с подгонкой по форме каблука.</p>
+              <span class="price">от 700 ₽ <svg class="icon" aria-hidden="true"><use href="#go"/></svg></span>
+            </a>
+          </div>
+          <p class="note">Цены ориентировочные. Итоговую стоимость и срок назову после выбора кожи и фурнитуры или осмотра вещи до начала ремонта.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand ruled" id="brand" aria-labelledby="brand-title">
+      <div class="wrap block">
+        <div class="section-head">
+          <div>
+            <div class="kicker"><i class="slashes"></i>Брендбук / Конан</div>
+            <h2 id="brand-title">Система знака</h2>
+          </div>
+          <span class="mono serial">Фирменный стиль / 03</span>
+        </div>
+        <div class="logo-grid">
+          <figure>
+            <svg viewBox="0 0 280 64" role="img" aria-label="Основной логотип Конан"><use href="#sign"/></svg>
+            <figcaption class="mono">01 / Вывеска</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="0 0 48 48" role="img" aria-label="Северный медведь и шорный нож в контуре выделанной шкуры"><use href="#mark"/></svg>
+            <figcaption class="mono">02 / Клеймо 48 × 48</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="0 0 52 46" role="img" aria-label="Монограмма К для пуллера молнии"><use href="#monogram"/></svg>
+            <figcaption class="mono">03 / Фурнитура</figcaption>
+          </figure>
+        </div>
+        <h3 class="subhead">Кожа и металл</h3>
+        <div class="colors">
+          <button type="button" class="chip" style="--tone:#E8D3B9" aria-label="Скопировать #E8D3B9, Кожа Veg-Tan">
+            Кожа Veg-Tan
+            <span class="mono">#E8D3B9<svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></span>
+          </button>
+          <button type="button" class="chip" style="--tone:#5C2C16;--contrast:#fff" aria-label="Скопировать #5C2C16, Горячий оттиск">
+            Горячий оттиск
+            <span class="mono">#5C2C16<svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></span>
+          </button>
+          <button type="button" class="chip" style="--tone:#1A1D20;--contrast:#fff" aria-label="Скопировать #1A1D20, Инженерный графит">
+            Инженерный графит
+            <span class="mono">#1A1D20<svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></span>
+          </button>
+          <button type="button" class="chip" style="--tone:#D4532A;--contrast:#fff" aria-label="Скопировать #D4532A, Терракота">
+            Терракота
+            <span class="mono">#D4532A<svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></span>
+          </button>
+          <button type="button" class="chip" style="--tone:#D1A04B" aria-label="Скопировать #D1A04B, Латунная стружка">
+            Латунная стружка
+            <span class="mono">#D1A04B<svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></span>
+          </button>
+        </div>
+        <h3 class="subhead">Шрифтовая пара</h3>
+        <div class="fonts">
+          <div>
+            <span class="mono">Montserrat / 800 + 500</span>
+            <b>Ручная работа</b>
+            <p>Внутри каждой сумки есть маленькая метка. По ней я узнаю свою работу даже через десять лет.</p>
+          </div>
+          <div class="numeric">
+            <span class="mono">JetBrains Mono / 600 + 400</span>
+            <b>4 500 ₽</b>
+            <p>КН-03 &nbsp; 48 × 48 мм<br>Портмоне · кожа 1,4 мм · шаг 3,5 мм</p>
+          </div>
+        </div>
+        <h3 class="subhead">Знак в мастерской</h3>
+        <div class="examples">
+          <figure>
+            <div class="mock tag-back">
+              <div class="tag hide">
+                <div class="tag-border"></div>
+                <svg class="stamp" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" fill="currentColor"/></svg>
+              </div>
+            </div>
+            <figcaption class="mono">Бирка на сумку</figcaption>
+          </figure>
+          <figure>
+            <div class="mock desk">
+              <div class="ticket">
+                <strong><svg viewBox="0 0 52 46" aria-hidden="true"><use href="#monogram"/></svg>КОНАН</strong>
+                Приём обуви &nbsp; № 0038
+                <hr>
+                Ботинки &nbsp; / &nbsp; 1 пара<br>
+                Работа &nbsp; &nbsp; / &nbsp; Набойки<br>
+                К оплате &nbsp;/ &nbsp; 700 ₽
+                <hr>
+                <em>ПРИНЯЛ &nbsp; / &nbsp; СЕРГЕЙ</em>
+              </div>
+            </div>
+            <figcaption class="mono">Квитанция на ремонт</figcaption>
+          </figure>
+          <figure>
+            <div class="mock wall">
+              <div class="shop-sign">
+                <svg viewBox="0 0 280 64" aria-hidden="true"><use href="#sign"/></svg>
+                <span>КОЖА · РЕМОНТ ОБУВИ</span>
+              </div>
+            </div>
+            <figcaption class="mono">Уличная вывеска</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap block contact-body">
+        <div>
+          <div class="kicker"><i class="slashes"></i>Контакты мастерской</div>
+          <h2 id="contacts-title">Написать Сергею</h2>
+          <p>Друзья зовут меня Конаном. Расскажите, какую вещь хотите заказать или вернуть в строй. Для ремонта добавьте в мессенджере два снимка — вещь целиком и повреждение вблизи.</p>
+          <address id="address"></address>
+          <div class="channels">
+            <a class="btn" id="telegram" href="#contacts" target="_blank" rel="noopener noreferrer">Telegram <svg class="icon" aria-hidden="true"><use href="#go"/></svg></a>
+            <a class="btn" id="whatsapp" href="#contacts" target="_blank" rel="noopener noreferrer">WhatsApp <svg class="icon" aria-hidden="true"><use href="#go"/></svg></a>
+            <a class="btn" id="phone" href="#contacts">Телефон</a>
+          </div>
+        </div>
+        <div class="brief">
+          <label class="mono" for="subject">Что нужно сделать?</label>
+          <select id="subject">
+            <option>Пошив из кожи</option>
+            <option>Ремонт обуви и сумок</option>
+            <option>Портмоне</option>
+            <option>Ремень</option>
+            <option>Сумка через плечо</option>
+            <option>Обувь по мерке</option>
+            <option>Замена молнии</option>
+            <option>Набойки</option>
+          </select>
+          <label class="mono" for="message">Детали заказа</label>
+          <textarea id="message" rows="4" maxlength="1500" placeholder="Например, нужен коричневый ремень шириной 35 мм с латунной пряжкой."></textarea>
+          <button class="btn primary" type="button" id="brief-copy"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg>Скопировать заявку</button>
+          <p class="note">Вставьте текст в переписку с мастером. Сайт не отправляет заявку автоматически.</p>
+        </div>
+      </div>
+      <footer class="wrap footer mono">
+        <span>Конан &nbsp; / &nbsp; Кожевенная мастерская</span>
+        <a href="#top">Наверх ↑</a>
+      </footer>
+    </section>
+  </main>
+  <div class="toast mono" role="status" aria-live="polite"></div>
+  <dialog class="dialog" aria-labelledby="dialog-title">
+    <h3 id="dialog-title">Контакты мастерской</h3>
+    <p id="dialog-help"></p>
+    <textarea rows="7" aria-label="Текст для копирования" readonly></textarea>
+    <form method="dialog"><button class="btn" type="submit">Закрыть</button></form>
+  </dialog>
+  <script>
+    'use strict';
+
+    // Контакты меняются только здесь. Telegram указывается без символа @.
+    const workshop = {
+      phone: '+7 (000) 000-00-00',
+      telegram: '',
+      whatsapp: '',
+      address: 'Адрес мастерской — [город], [улица, дом]'
+    };
+
+    const $ = selector => document.querySelector(selector);
+    const all = selector => [...document.querySelectorAll(selector)];
+    const bar = $('.versions');
+    const active = $('.versions [aria-current]');
+    function centerVersion() {
+      bar.scrollLeft = active.offsetLeft - bar.offsetLeft - (bar.clientWidth - active.offsetWidth) / 2;
+    }
+    centerVersion();
+    window.addEventListener('resize', centerVersion);
+
+    const menu = $('.menu');
+    function toggleMenu(show) {
+      menu.setAttribute('aria-expanded', String(show));
+      $('#links').classList.toggle('open', show);
+    }
+    menu.addEventListener('click', () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('click', event => {
+      if (!menu.contains(event.target)) toggleMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        toggleMenu(false);
+        menu.focus();
+      }
+    });
+
+    const toast = $('.toast');
+    let toastTimer;
+    function announce(message) {
+      clearTimeout(toastTimer);
+      toast.textContent = message;
+      toast.classList.add('show');
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+    function showText(title, help, text) {
+      const dialog = $('.dialog');
+      $('#dialog-title').textContent = title;
+      $('#dialog-help').textContent = help;
+      const area = dialog.querySelector('textarea');
+      area.value = text;
+      dialog.showModal();
+      area.focus();
+      area.select();
+    }
+    async function copyText(text, confirmation) {
+      try {
+        await navigator.clipboard.writeText(text);
+        announce(confirmation);
+      } catch {
+        const previous = document.activeElement;
+        const helper = document.createElement('textarea');
+        helper.className = 'sr';
+        helper.value = text;
+        document.body.append(helper);
+        helper.select();
+        let done = false;
+        try { done = document.execCommand('copy'); } catch { done = false; }
+        helper.remove();
+        previous.focus({preventScroll:true});
+        if (done) announce(confirmation);
+        else showText('Скопируйте текст', 'Браузер ограничил доступ к буферу. Скопируйте выделенный текст вручную.', text);
+      }
+    }
+
+    const preview = $('.preview');
+    const leatherNames = {
+      saddle:'Коньячная седельная',
+      black:'Чёрный хром',
+      veg:'Неокрашенная растишка',
+      wine:'Кордован бордо'
+    };
+    const modes = {
+      hot:['Горячее тиснение', $('.mode-help').textContent],
+      gold:['Золотая фольга', 'Тонкая фольга ложится в углубления. На тёмной коже светлые грани букв особенно заметны.'],
+      press:['Холодный пресс', 'Пресс уплотняет волокна без нагрева. Цвет почти не меняется, рисунок читается благодаря боковому свету.'],
+      brass:['Зеркальное клише', 'Так выглядит инструмент со стороны рельефа. Буквы вырезаны зеркально, чтобы на коже читалось «Клише Конана».']
+    };
+    function replay() {
+      preview.classList.remove('replay');
+      void preview.offsetWidth;
+      preview.classList.add('replay');
+    }
+    function updatePreview() {
+      const hide = $('input[name=leather]:checked').value;
+      const mode = $('input[name=mode]:checked').value;
+      preview.dataset.hide = hide;
+      preview.dataset.mode = mode;
+      $('#reading').textContent = leatherNames[hide] + ' · ' + modes[mode][0];
+      $('.mode-help').textContent = modes[mode][1];
+      replay();
+    }
+    $('.controls').addEventListener('change', updatePreview);
+    $('.replay-btn').addEventListener('click', replay);
+    updatePreview();
+
+    // Экспортируем только замкнутые контуры, без фильтров и зеркального преобразования предпросмотра.
+    function productionSVG() {
+      const contours = $('#mark > g');
+      const paths = Array.from(contours.children, path => '    <path d="' + path.getAttribute('d') + '"/>');
+      return [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="48mm" height="48mm" viewBox="0 0 48 48">',
+        '  <g fill="#000000" fill-rule="evenodd" transform="' + contours.getAttribute('transform') + '">',
+        ...paths, '  </g>', '</svg>', ''
+      ].join('\n');
+    }
+    function downloadDrawing(event) {
+      if (!window.Blob || !URL.createObjectURL) return;
+      const blob = new Blob([productionSVG()], {type:'image/svg+xml;charset=utf-8'});
+      const url = URL.createObjectURL(blob);
+      const anchor = document.createElement('a');
+      anchor.href = url;
+      anchor.download = event.currentTarget.download;
+      document.body.append(anchor);
+      event.preventDefault();
+      anchor.click();
+      anchor.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+    }
+    $('.download').addEventListener('click', downloadDrawing);
+    // Браузер может проигнорировать download между двумя локальными файлами.
+    if (location.protocol === 'file:') $('.source-link').addEventListener('click', downloadDrawing);
+    $('.copy-order').addEventListener('click', () => {
+      const params = all('#details div').map(row => row.firstElementChild.textContent + ' — ' + row.lastElementChild.textContent);
+      const order = [
+        'Прошу изготовить одно латунное клише «Северный медведь» с шорным ножом в контуре выделанной шкуры для тиснения кожи толщиной 2,2 мм.',
+        'Прилагаю cliche-v3-cliche.svg, масштаб 1:1, габарит рисунка 48 × 48 мм.',
+        ...params,
+        $('#orientation').textContent,
+        'Резьбовое отверстие сзади глухое.',
+        $('#tolerance').textContent,
+        'Прошу прислать на согласование вид рабочей стороны и пробный оттиск.'
+      ].join('\n');
+      copyText(order, 'Заказ для гравёра скопирован');
+    });
+    all('.chip').forEach(chip => {
+      const hex = chip.style.getPropertyValue('--tone').trim();
+      chip.addEventListener('click', () => copyText(hex, 'Скопировано ' + hex));
+    });
+
+    const subject = $('#subject');
+    const message = $('#message');
+    function hint() {
+      message.placeholder = ['Замена молнии','Набойки','Ремонт обуви и сумок'].includes(subject.value)
+        ? 'Какая вещь и что с ней случилось? Укажите длину молнии или размер обуви, если знаете.'
+        : 'Напишите, что хотите заказать. Укажите размер, цвет кожи и пожелания к фурнитуре.';
+    }
+    function requestText() {
+      return ['Здравствуйте, Сергей!', 'Меня интересует услуга «' + subject.value + '».',
+        message.value.trim(), 'Подскажите, пожалуйста, стоимость и сроки.'].filter(Boolean).join('\n');
+    }
+    all('[data-job]').forEach(link => link.addEventListener('click', () => {
+      subject.value = link.dataset.job;
+      hint();
+    }));
+    subject.addEventListener('change', hint);
+    $('#brief-copy').addEventListener('click', () => copyText(requestText(), 'Заявка скопирована'));
+    $('#address').textContent = workshop.address;
+    $('#phone').textContent = workshop.phone;
+    const digits = value => value.replace(/\D/g, '');
+    const number = digits(workshop.phone);
+    const ready = number.length >= 10 && !number.endsWith('0000000000');
+    const contactLinks = {
+      telegram: workshop.telegram && 'https://t.me/' + workshop.telegram.replace(/^@/,''),
+      whatsapp: (workshop.whatsapp || ready) && 'https://wa.me/' + (digits(workshop.whatsapp) || number),
+      phone: ready && 'tel:+' + number
+    };
+    Object.entries(contactLinks).forEach(([id, url]) => {
+      const channel = document.getElementById(id);
+      channel.href = url || '#contacts';
+      if (!url) {
+        channel.removeAttribute('target');
+        channel.addEventListener('click', event => {
+          event.preventDefault();
+          showText('Контакт пока не указан', 'В подарочной версии контакты оставлены для Сергея. Заявку можно скопировать и передать мастеру лично.', requestText());
+        });
+      }
+    });
+
+    // Бесшовное зерно. Высоты нескольких масштабов дают складки и мелкие поры.
+    function makeSurfaces() {
+      const size = 512;
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      const texture = ctx.createImageData(size,size);
+      const pixels = texture.data;
+      const height = new Float32Array(size*size);
+      let seed = 32842;
+      function random() {
+        seed = (Math.imul(1664525,seed) + 1013904223) >>> 0;
+        return seed/4294967296;
+      }
+      function tone(index,value) {
+        const i = index*4;
+        pixels[i] = pixels[i+1] = pixels[i+2] = value;
+        pixels[i+3] = 255;
+      }
+      function setSurface(property) {
+        ctx.putImageData(texture,0,0);
+        document.documentElement.style.setProperty(property, 'url(' + canvas.toDataURL() + ')');
+      }
+      for (let i=0; i<height.length; i++) tone(i,random()*255);
+      setSurface('--paper-grain');
+      function layer(step,weight) {
+        const count = size/step;
+        const grid = Float32Array.from({length:count*count}, () => random()-.5);
+        for (let y=0; y<size; y++) {
+          const row = Math.floor(y/step);
+          const next = (row+1)%count;
+          const ty = y%step/step;
+          for (let x=0; x<size; x++) {
+            const col = Math.floor(x/step);
+            const right = (col+1)%count;
+            const tx = x%step/step;
+            const a = grid[row*count+col]*(1-tx) + grid[row*count+right]*tx;
+            const b = grid[next*count+col]*(1-tx) + grid[next*count+right]*tx;
+            height[y*size+x] += weight*(a*(1-ty)+b*ty);
+          }
+        }
+      }
+      layer(128,.9);
+      layer(32,.7);
+      layer(8,.65);
+      layer(4,.63);
+      layer(2,.66);
+      layer(1,.27);
+      for (let y=0; y<size; y++) {
+        for (let x=0; x<size; x++) {
+          const i = y*size+x;
+          const h = height[i];
+          const normal = height[((y+1)%size)*size+((x+1)%size)]-h;
+          const pore = random()<.032 ? -50 : 0;
+          tone(i,128+h*25+normal*87+pore);
+        }
+      }
+      setSurface('--hide-grain');
+    }
+    makeSurfaces();
+  </script>
+</body>
+</html>

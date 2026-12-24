@@ -1,0 +1,1395 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111213">
+<meta name="description" content="Кожевенная мастерская Сергея «Конана». Сумки, мелкая кожгалантерея, обувь на заказ и ремонт. Фирменный стиль KÓNAN и чертёж латунного клише.">
+<title>KÓNAN Leather Studio — кожевенная мастерская Сергея</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%23111213'/%3E%3Cpath%20fill='%23f3f1ec'%20d='M6%207H10V25H6ZM13%2015L21%207H27L18%2016L27%2025H21L13%2017Z'/%3E%3C/svg%3E">
+<template id="fonts">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+</template>
+<script>
+  function loadStudioFonts() {
+    document.head.append(document.querySelector('#fonts').content);
+  }
+  if (navigator.onLine) loadStudioFonts();
+  else window.addEventListener('online', loadStudioFonts, { once:true });
+</script>
+<style>
+:root {
+  --ink:#111213;
+  --stone:#F3F1EC;
+  --tan:#B97746;
+  --steel:#7A7D82;
+  --sand:#DFD8CC;
+  --rust:#95542b;
+  --line:rgb(17 18 19 / .17);
+  --soft:#696762;
+  --display:Manrope,Arial,'Liberation Sans',sans-serif;
+  --body:Inter,Arial,'Liberation Sans',sans-serif;
+  --gutter:clamp(22px,6.4vw,124px);
+  --space:clamp(64px,7.2vw,136px);
+}
+* { box-sizing:border-box }
+html { scroll-behavior:smooth;scroll-padding-top:60px }
+body { color:var(--ink);background:var(--stone);margin:0;font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased }
+button,a { color:inherit;cursor:pointer;touch-action:manipulation }
+button { background:none;border:0;padding:0;font:inherit }
+a { text-decoration:none }
+button,a,summary { -webkit-tap-highlight-color:transparent }
+button:focus-visible,a:focus-visible,summary:focus-visible { outline:3px solid #cb793f;outline-offset:3px }
+p,h1,h2,h3,h4,ul,dl,dd,figure,fieldset { margin:0 }
+ul { list-style:none;padding:0 }
+h1,h2,h3,h4 { font:600 1em/1.1 var(--display);letter-spacing:-.046em;text-wrap:balance }
+h2 { font-size:clamp(38px,4.4vw,80px) }
+h3 { font-size:clamp(26px,2.5vw,46px) }
+svg { display:block;max-width:100%;fill:currentColor;overflow:visible }
+::selection { background:var(--sand);color:var(--ink) }
+.library { position:absolute;overflow:hidden;width:0;height:0 }
+.wrap { width:min(calc(100% - var(--gutter)*2),1540px);margin-inline:auto }
+.icon { width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:1.6 }
+.small { font:600 11px/1.5 var(--body);letter-spacing:.145em;text-transform:uppercase }
+.action,.round,.link { display:inline-flex;align-items:center;justify-content:center;gap:16px;transition:.24s ease }
+.action,.link { font:500 14px/1.35 var(--body);letter-spacing:-.025em }
+.action { background:var(--ink);color:white;padding:17px 23px;border-radius:4px;min-height:52px;text-align:center }
+.action:hover { background:var(--rust);color:white }
+.link { padding:10px 0;border-bottom:1px solid;gap:10px }
+.link:hover,header nav a:hover { color:var(--rust) }
+.round { width:45px;height:45px;border:1px solid #11121361;border-radius:50%;flex:none }
+.round:hover { background:var(--ink);border-color:var(--ink);color:white }
+.versions { position:sticky;top:0;z-index:999;background:var(--ink);color:#d2d1ce }
+.rail { display:flex;overflow:auto;gap:4px;scrollbar-width:none;align-items:center;padding:7px 12px }
+.rail::-webkit-scrollbar { display:none }
+.rail a { white-space:nowrap;border-radius:30px;font:500 12px/1.4 var(--body);padding:7px 15px;display:flex;gap:9px;align-items:center }
+.rail a:first-child { margin-left:auto }
+.rail a:last-child { margin-right:auto }
+.rail a:hover { background:#303030;color:white }
+.rail a[aria-current] { color:var(--ink);background:var(--sand) }
+.mast { display:flex;align-items:center;justify-content:space-between;height:86px;gap:16px }
+.brand { display:flex;gap:12px;align-items:center }
+.brand svg { width:39px }
+.brand span { font:800 21px/1 var(--display);letter-spacing:-.045em }
+.brand b { display:block;margin-top:5px;font:600 8px/1 var(--body);letter-spacing:.18em }
+.mast nav { display:flex;gap:clamp(22px,3vw,62px);font:500 14px var(--body);letter-spacing:-.015em }
+.mast .action { min-height:42px;padding:10px 19px;background:transparent;color:inherit;border:1px solid #1112138a;border-radius:40px }
+.mast .action:hover { background:var(--ink);color:white }
+#menu { display:none }
+.studio { position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(104deg,#f7f5f0 12%,#f3f1ec 44%,#dfd9cf 100%) }
+.studio::before {
+  content:"";position:absolute;inset:0;z-index:-2;
+  background:linear-gradient(123deg,transparent 58%,#fffdf8aa 63% 68%,transparent 70% 79%,#fffcf655 80% 92%,transparent 93%);
+  mask-image:linear-gradient(black 25%,transparent 88%);
+  filter:blur(13px);
+}
+.studio::after {
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(ellipse 50% 22% at 86% 89%,#a7968238,transparent),linear-gradient(0deg,#f3f1ec99,transparent 28%);
+}
+header { border-bottom:1px solid var(--line) }
+.hero { display:grid;grid-template-columns:45% 55%;align-items:center;position:relative }
+.intro { z-index:1;padding:clamp(44px,5.1vw,88px) 0 clamp(68px,7vw,120px) }
+.hero h1 { width:91%;max-width:630px }
+.hero h1 svg { width:100% }
+.hero h1 span { display:block;font:500 clamp(13px,1.45vw,25px)/1.3 var(--body);letter-spacing:.54em;margin:3.7% 0 0 1% }
+.tagline { font:500 clamp(34px,3.32vw,62px)/1.1 var(--display);letter-spacing:-.053em;margin:clamp(30px,3.4vw,60px) 0 19px }
+.lead { font-size:clamp(15px,1.16vw,20px);letter-spacing:-.017em;line-height:1.62;color:#504f4b }
+.ctas { display:flex;gap:clamp(18px,2vw,36px);align-items:center;margin-top:clamp(28px,2.7vw,48px);flex-wrap:wrap }
+.ctas>* { white-space:nowrap }
+.gallery { align-self:stretch;position:relative;display:flex;align-items:center;justify-content:center;padding-block:clamp(30px,3vw,52px) 74px }
+.hero-art { width:102%;flex:none;max-width:none;position:relative;margin-left:4% }
+.hero-art svg { width:100% }
+.hot { position:absolute;right:14%;top:56%;border:0;background:#fffef8eb;box-shadow:0 0 0 7px #ffffff42,0 3px 12px #34180538;width:36px;height:36px }
+.hot:hover { box-shadow:0 0 0 10px #ffffff59 }
+.gallery figcaption { display:flex;gap:20px;align-items:center;position:absolute;bottom:5%;right:0;width:91% }
+.counter { font:500 13px var(--body);font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:13px }
+.counter span:last-child { color:#615e59 }
+.progress { width:clamp(50px,6vw,112px);height:1px;background:#11121335 }
+.progress i { display:block;height:2px;margin-top:-1px;background:var(--ink);width:25%;transition:width .3s }
+#piece-title { text-align:left;font:500 14px var(--body);margin-right:auto;letter-spacing:-.02em }
+#piece-title:hover { text-decoration:underline }
+.arrows { display:flex;gap:9px }
+.prev { transform:rotate(180deg) }
+.block { padding-block:var(--space);border-top:1px solid var(--line) }
+.head { display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:clamp(32px,3.7vw,68px) }
+.head p { color:var(--soft);max-width:390px;letter-spacing:-.01em }
+.index { color:var(--rust);display:flex;align-items:center;gap:14px;margin-bottom:20px }
+.index::before { content:"";height:1px;width:38px;background:currentColor }
+
+.pair,.triptych,.products,.steps { display:grid;gap:clamp(16px,1.8vw,32px) }
+.pair { grid-template-columns:repeat(2,minmax(0,1fr)) }
+.triptych { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.products,.steps { grid-template-columns:repeat(4,minmax(0,1fr)) }
+.service { background:#e9e5dd;display:flex;flex-direction:column }
+.service>svg { width:100%;overflow:hidden;background:linear-gradient(125deg,#a09688,#cbc4b6) }
+.service:nth-child(2)>svg { background:var(--ink) }
+.service>div { padding:clamp(24px,3vw,54px);display:flex;flex-direction:column;align-items:start;flex:1 }
+.service h3 { margin:15px 0;max-width:20em }
+.service p,.type p,.passport p,.subhead p,.dialog-copy p,#effect { color:#54534f;letter-spacing:-.012em }
+.service p { margin-bottom:18px;max-width:48ch }
+.service .link { margin-top:auto }
+.product { text-align:left;align-self:start;font-size:15px }
+.plate { display:grid;position:relative;place-items:center;aspect-ratio:1;background:linear-gradient(125deg,#ebe8e2,#ded7ca);overflow:hidden }
+.plate::after { content:"+";width:32px;height:32px;display:grid;place-items:center;font-size:21px;background:var(--stone);border-radius:50%;position:absolute;right:12px;bottom:12px;transition:.25s }
+.plate svg { width:84%;transition:transform .6s cubic-bezier(.16,1,.3,1) }
+.product:hover svg { transform:scale(1.09) }
+.product:hover .plate::after { background:var(--ink);color:white }
+.products strong,.repair-row strong { display:block;font:600 clamp(17px,1.45vw,28px)/1.3 var(--display);letter-spacing:-.035em }
+.products strong { margin:18px 0 5px }
+.product>span:last-child,.repair-row span { color:var(--soft) }
+.repair-row { display:flex;gap:24px;align-items:center;margin-top:36px;padding:12px 0;width:100%;text-align:left;border-block:1px solid var(--line) }
+.repair-row strong { margin-right:auto }
+.repair-row:hover strong { color:var(--rust) }
+.repair-row svg:first-child { width:76px;overflow:hidden }
+.dark { background:var(--ink);color:var(--stone) }
+.dark p,.dark .index { color:var(--sand) }
+.dark .index::before { background:var(--tan) }
+.steps article { border-top:1px solid #ffffff40 }
+.steps svg { width:84%;margin:28px auto;fill:none;stroke:#dfc7ab;stroke-linejoin:round }
+.steps h3 { font-size:clamp(22px,1.75vw,34px);margin-bottom:16px }
+.steps p { font-size:15px;padding-right:14px;color:#bfbdb9 }
+
+.bench { display:grid;grid-template-columns:1.6fr 1fr;align-items:stretch;background:#eae6df }
+[data-leather="cognac"] { --skin:#ae5828;--depth:#5f240c;--cold:#96451d;--noise:.35 }
+[data-leather="chrome"] { --skin:#242528;--depth:#080808;--cold:#19191b;--noise:.49 }
+[data-leather="natural"] { --skin:#e8ba87;--depth:#99572d;--cold:#d1a072;--noise:.24 }
+[data-leather="wine"] { --skin:#671f2b;--depth:#2b0710;--cold:#571321;--noise:.25 }
+#stage {
+  display:grid;place-items:center;isolation:isolate;position:relative;overflow:hidden;
+  background:
+    linear-gradient(118deg,#fff8e81f 6%,transparent 27%,#1f0a0017 69%,#fffce911 74%,transparent 84%),
+    radial-gradient(ellipse at 24% 14%,#fff9e533,transparent 54%),
+    radial-gradient(ellipse at 40% 40%,transparent 20%,#10060266 106%),
+    var(--skin);
+}
+#stage::after { content:"";position:absolute;inset:0;z-index:-1;box-shadow:inset 0 0 80px #11050022 }
+.texture { max-width:none;position:absolute;inset:0;z-index:-1;mix-blend-mode:overlay;opacity:var(--noise);overflow:hidden }
+#stage[data-leather="chrome"] .texture { transform:scale(1.38) }
+#stage[data-leather="wine"] .texture { transform:scale(.84,1.08);width:126%;left:-13% }
+.imprint { width:54%;margin-bottom:3%;position:relative }
+.imprint svg { width:100% }
+.surface { fill:var(--depth);filter:url(#recess) }
+.relief { display:none }
+[data-mode="cold"] .surface { fill:var(--cold);opacity:.86 }
+[data-mode="foil"] .surface,[data-mode="brass"] .surface { fill:url(#gold);filter:drop-shadow(0 1px 1px #271403bd) }
+[data-mode="brass"] .imprint {
+  width:57%;border-radius:5px;isolation:isolate;
+  background:linear-gradient(120deg,#d1a550,#fff0aa 17%,#a6702c 48%,#ffda85 74%,#846231);
+  box-shadow:0 2px #77501f,0 5px #af7f36,0 10px #9b6c2b,0 15px #8b6025,0 20px #573b14,4px 26px 21px #140c04aa,13px 35px 42px #26120180;
+}
+[data-mode="brass"] .imprint::before {
+  content:"";position:absolute;inset:1.7%;border-radius:3px;z-index:-1;
+  background:repeating-linear-gradient(0deg,#fff5d512,transparent 1px,#3b200916 2px),
+    linear-gradient(128deg,#96713c,#d2a858 20%,#956525 45%,#b3843a 65%,#8f5b20);
+  box-shadow:inset 1px 1px 4px #422506b3;
+}
+[data-mode="brass"] .relief { display:block;filter:drop-shadow(-2px 3px 2px #3218009c) }
+[data-mode="brass"] .imprint svg { transform:scaleX(-1) }
+#material-label { position:absolute;bottom:6%;color:white;text-align:center;font-size:10px;padding-inline:12px;text-shadow:0 1px 3px #231607 }
+#stage[data-leather="natural"] figcaption { color:#231607;text-shadow:none }
+.settings { padding:clamp(26px,3vw,60px);display:flex;flex-direction:column;justify-content:center;gap:24px }
+fieldset { border:0;padding:0;min-width:0 }
+legend { font:600 22px var(--display);letter-spacing:-.04em;padding:0;margin-bottom:12px }
+.settings button { font-size:14px;line-height:1.3;letter-spacing:-.02em }
+.leathers { display:grid;gap:5px }
+.leathers button { display:flex;align-items:center;gap:13px;padding:6px 1px;text-align:left }
+.leathers button:hover,.leathers button[aria-pressed="true"] { color:#713e1e }
+.leathers button[aria-pressed="true"] { font-weight:600 }
+.leathers button[aria-pressed="true"]::after { content:"✓";margin-left:auto }
+.leathers i { display:block;width:32px;height:32px;flex:none;border-radius:50%;background:linear-gradient(145deg,#fff4,transparent 54%,#0003),var(--skin);box-shadow:inset 0 0 2px #1114 }
+.leathers [aria-pressed="true"] i { outline:1px solid var(--ink);outline-offset:3px }
+.modes { display:grid;grid-template-columns:1fr 1fr;gap:6px }
+.modes button { border:1px solid #11121340;border-radius:3px;padding:12px 5px;min-height:48px }
+.modes button:hover { border-color:var(--ink) }
+.modes [aria-pressed="true"] { background:var(--ink);color:white }
+#effect { font-size:14px;min-height:6.4em }
+.passport { border:1px solid var(--line);border-top:0;display:grid;grid-template-columns:1fr 1fr;gap:32px 8%;padding:clamp(24px,3.2vw,60px) }
+.passport p { max-width:55ch;margin:18px 0 26px }
+.passport dl>div { display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px }
+.passport dt { color:var(--soft) }
+.passport dd { font-weight:500;text-align:right }
+.passport .link { margin-top:12px;text-align:left }
+#machining { grid-column:1/-1;max-width:none;margin:0;font-size:13px;border-top:1px solid var(--line);padding-top:20px }
+
+.triptych figure>div { aspect-ratio:1.4;display:grid;place-items:center;background:#e8e4dd;overflow:hidden }
+.marks svg { width:69% }
+.marks figure:nth-child(2)>div { background:var(--ink);color:var(--sand) }
+.marks figure:nth-child(2) svg { width:55% }
+.marks figure:last-child>div { background:var(--tan) }
+.marks figure:last-child svg { width:26% }
+.triptych figcaption { margin-top:14px;font-size:14px }
+.subhead { display:flex;justify-content:space-between;align-items:end;gap:14px;margin:clamp(42px,5.5vw,110px) 0 24px }
+.subhead p { font-size:14px }
+.palette { display:grid;grid-template-columns:repeat(5,1fr);gap:10px }
+.palette button { text-align:left;display:flex;flex-direction:column;gap:4px;font-size:14px }
+.palette button::before { content:"";width:100%;aspect-ratio:1.66;background:var(--chip);box-shadow:inset 0 0 0 1px #1112131c;margin-bottom:8px;transition:.2s }
+.palette button:hover::before { transform:translateY(-4px);box-shadow:inset 0 0 0 1px var(--ink) }
+.palette b { font-weight:400;color:var(--soft);display:flex;align-items:center;gap:7px }
+.palette b::after { content:"";width:8px;height:9px;display:inline-block;border:1px solid;border-radius:1px;box-shadow:2px 2px 0 -1px var(--stone),3px 3px }
+.type article { padding:28px 0;border-block:1px solid var(--line) }
+.type article:first-child { font-family:var(--display) }
+.type article>div { font-size:clamp(38px,4.6vw,78px);letter-spacing:-.06em;font-weight:600;margin:14px 0 }
+.type p { max-width:48ch }
+.scenes figure>div { aspect-ratio:1.15 }
+.scenes .hang { background:linear-gradient(45deg,#a7957d,#e6ded1) }
+.hang svg { width:89% }
+.scenes .paper { background:linear-gradient(128deg,#777571,#322f2c) }
+.ticket { background:#faf7f0;width:60%;padding:6%;font:400 min(.84vw,15px)/1.6 var(--body);transform:rotate(7deg);box-shadow:3px 13px 20px #11121375 }
+.ticket svg { width:52%;margin-bottom:4% }
+.ticket span { display:block }
+.ticket strong { display:block;margin:10% 0 4%;border-block:1px dashed;padding:4% 0;font:700 min(1.22vw,22px) var(--display) }
+.ticket span:last-child { margin-top:12%;font-size:min(.78vw,14px) }
+.scenes .street {
+  position:relative;
+  background:linear-gradient(120deg,#ffffff69 25%,transparent 28% 52%,#12111028 53%),
+    linear-gradient(90deg,transparent 68%,#121110 68% 70%,transparent 70% 87%,#121110 87% 89%,transparent 89%),
+    linear-gradient(90deg,#b9b2a7 65%,#292b29 65% 72%,#444944 72% 88%,#222522 88%);
+}
+.sign { width:61%;padding:12% 8%;background:var(--ink);color:#f4eede;transform:perspective(320px) rotateY(-22deg);box-shadow:-5px 2px #454443,-32px 22px 16px #19181952;text-align:center }
+.sign::before,.sign::after { content:"";position:absolute;width:23%;height:5%;background:#272727;left:-23%;top:14% }
+.sign::after { top:78% }
+.sign span { font:500 min(.78vw,14px) var(--body);letter-spacing:.28em }
+.sign svg { margin-bottom:6% }
+.contact { margin:48px 0;gap:12% }
+.contact h3 { font-size:24px }
+.contact p { max-width:50ch;margin-top:16px }
+#channels>* { border-bottom:1px solid #ffffff45;display:flex;justify-content:space-between;align-items:center;padding:12px 0;font-size:20px }
+#channels span,#contact-info { color:#c4c1bb;font-size:14px }
+#channels a:hover { color:var(--tan) }
+.end { border-top:1px solid #ffffff45;display:flex;align-items:center;justify-content:space-between;padding-top:28px }
+footer.block { padding-bottom:32px }
+
+dialog { width:min(520px,92vw);background:var(--stone);padding:0;border:0;color:inherit;max-height:90dvh }
+dialog::backdrop { background:#0f0e0caf }
+body:has(dialog[open]) { overflow:hidden }
+.close { position:absolute;top:16px;right:16px;z-index:1;transform:rotate(45deg);background:var(--stone) }
+.dialog-art { display:flex;justify-content:center;background:#ded7cb;overflow:hidden }
+.dialog-art svg { width:min(62%,34vh);margin:18px }
+.dialog-copy,#manual { padding:clamp(22px,3vw,36px) }
+.dialog-copy p { margin-top:14px }
+.dialog-copy .ctas { gap:16px;margin-top:24px }
+textarea { display:block;width:100%;margin:24px 0;font:inherit }
+#toast { position:fixed;bottom:28px;left:50%;transform:translate(-50%,20px);transition:.25s;opacity:0;pointer-events:none;z-index:1200;background:var(--ink);color:white;box-shadow:0 6px 30px #1114;border:1px solid #fff4;border-radius:4px;padding:12px 24px;font-size:14px;text-align:center;width:max-content;max-width:92vw }
+#toast.show { opacity:1;transform:translate(-50%,0) }
+
+@media (max-width:1240px) {
+  :root { --gutter:4.6vw }
+  .ctas { gap:16px }
+  .ctas .action { padding:15px;gap:9px }
+  .ctas>* { font-size:13px }
+  .hero { grid-template-columns:47% 53% }
+  .head p { max-width:320px }
+  .bench { grid-template-columns:1.4fr 1fr }
+  .gallery figcaption { width:97% }
+}
+@media (max-width:1000px) {
+  .mast nav { gap:16px;font-size:13px }
+  .mast .action { padding-inline:13px;gap:8px }
+  .intro .ctas { flex-direction:column;align-items:start;gap:10px }
+  .hero-art { width:110%;margin-left:0 }
+  .gallery figcaption { width:100%;gap:14px }
+  .hero h1 { width:96% }
+  .arrows .round { width:38px;height:38px }
+  .head,.subhead { flex-direction:column;align-items:start }
+  .head p { max-width:60ch }
+  .products,.steps { grid-template-columns:1fr 1fr;row-gap:34px }
+  .steps svg { width:65% }
+  .bench { grid-template-columns:1.15fr 1fr }
+  .imprint { width:71% }
+  [data-mode="brass"] .imprint { width:76% }
+  .settings { padding:24px }
+  .passport { gap:25px }
+  .triptych figcaption,.palette button { font-size:13px }
+  .ticket { width:69% }
+}
+@media (max-width:790px) {
+  :root { --gutter:6vw }
+  .mast { height:72px }
+  .mast .brand { margin-right:auto;gap:8px }
+  .brand svg { width:31px }
+  .brand span { font-size:18px }
+  .brand b { font-size:7px }
+  .mast nav { display:none;position:absolute;top:72px;z-index:5;left:0;width:100%;background:var(--stone);box-shadow:0 20px 22px #1112;padding:12px var(--gutter) 22px }
+  .mast nav.shown { display:grid;gap:0 }
+  .mast nav a { border-bottom:1px solid var(--line);font-size:16px;padding:13px 0 }
+  #menu { display:flex;width:40px;height:40px }
+  .hero { display:flex;flex-direction:column;align-items:stretch }
+  .intro { padding:36px 0 0;display:flex;flex-direction:column }
+  .hero h1 { width:min(94%,450px) }
+  .hero h1 span { font-size:clamp(12px,3.2vw,16px) }
+  .tagline { font-size:clamp(34px,7.8vw,50px);margin:26px 0 13px }
+  .lead { font-size:clamp(14px,3vw,18px) }
+  .intro .ctas { flex-direction:row;gap:18px;align-items:center;margin-top:22px }
+  .gallery { padding:20px 0 82px;align-self:stretch }
+  .hero-art { width:min(104%,540px) }
+  .gallery figcaption { bottom:26px }
+  .studio { background:linear-gradient(142deg,#faf8f4,#f1eee7 48%,#ddd7cb) }
+  .hot { width:30px;height:30px }
+  .counter { font-size:11px;gap:7px }
+  .progress { width:38px }
+  .pair,.bench,.passport { grid-template-columns:1fr }
+  .bench { display:flex;flex-direction:column }
+  #stage { aspect-ratio:1.35;position:sticky;top:45px;z-index:2 }
+  .imprint { width:60% }
+  [data-mode="brass"] .imprint { width:63%;margin-bottom:8% }
+  #effect { min-height:4.8em }
+  .palette { grid-template-columns:repeat(3,1fr);row-gap:22px }
+  .contact { gap:26px }
+  .service h3 { max-width:18em }
+  .triptych { grid-template-columns:1fr;gap:25px }
+  .triptych figure>div { aspect-ratio:1.65 }
+  .scenes .hang svg { width:59% }
+  .scenes .ticket { width:45%;padding:4%;font-size:2.07vw }
+  .scenes .ticket strong { font-size:3.04vw }
+  .scenes .ticket span:last-child { font-size:1.85vw }
+  .scenes .sign span { font-size:2.3vw }
+  .scenes .sign { width:53%;padding:9% 7% }
+  .marks svg { max-width:300px }
+  .marks figure:nth-child(2) svg { max-width:264px }
+  .marks figure:last-child svg { max-width:120px }
+}
+@media (max-width:525px) {
+  .mast { gap:10px }
+  .mast .action { min-height:38px;font-size:13px }
+  .rail a { padding-inline:12px }
+  .intro .ctas { gap:14px }
+  .intro .ctas>* { white-space:normal;text-align:left;flex:1;font-size:13px;min-height:48px;justify-content:space-between }
+  .intro .link { border:0 }
+  .gallery figcaption { gap:10px }
+  #piece-title { font-size:13px }
+  .arrows { gap:5px }
+  .progress { width:21px }
+  .steps { grid-template-columns:1fr }
+  .steps svg { max-width:210px }
+  .steps p { padding:0 }
+  .plate::after { width:25px;height:25px;right:7px;bottom:7px }
+  .product { font-size:14px }
+  .repair-row { gap:10px;font-size:13px }
+  .repair-row span { flex-shrink:0 }
+  .repair-row svg:first-child { width:50px }
+  .passport { padding:18px }
+  .passport dl>div { font-size:13px }
+  .passport dd { max-width:54% }
+  .passport .action { padding:14px;font-size:13px }
+  .palette { grid-template-columns:1fr 1fr }
+  .settings { padding:22px 16px }
+  .settings button { font-size:13px }
+  #material-label { font-size:9px;letter-spacing:.08em;bottom:4% }
+  .head h2 { font-size:clamp(32px,8.4vw,38px) }
+  .end .small { font-size:9px }
+}
+@media (max-width:370px) {
+  .mast .action svg,.counter .progress,.counter span:last-child { display:none }
+  .mast .action { padding-inline:9px;font-size:12px }
+  .intro .ctas .action { padding:12px 9px }
+  .modes button { font-size:12px }
+}
+@media (max-height:650px) {
+  #stage { position:relative;top:0 }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto }
+  * { transition:none!important }
+}
+.dialog-art use[href^="#cut-"] { fill:#f5eee1;stroke:#4d3625;stroke-width:3;stroke-linejoin:round }
+.stitch { stroke:#ac632c;stroke-dasharray:7 6;fill:none }
+.cut-view { text-align:center }
+.cut-view button { font-size:13px;margin-top:4px }
+.cut-view p { color:var(--soft);max-width:40ch;margin:12px auto 0;padding-inline:16px;font-size:13px }
+</style>
+</head>
+<body>
+<svg class="library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <path id="arrow" d="M3 12H21M13 4L21 12L13 20"/>
+    <path id="up" d="M5 19L19 5M5 5H19V19"/>
+    <path id="plus" d="M4 12H20M12 4V20"/>
+    <path id="copy" d="M8 8H21V21H8Z M3 16V3H16"/>
+    <path id="download" d="M12 2V16M6 10L12 16L18 10M3 17V21H21V17"/>
+    <g id="stamp" fill-rule="evenodd">
+      <path d="M10.8087 22.9402C10.7039 22.8668 10.7327 22.8077 10.9722 22.6045C11.3401 22.2923 11.3390 22.2928 11.7065 22.3239C12.2611 22.3709 12.7392 22.5179 12.7539 22.6459C12.7641 22.7348 12.6628 22.8730 12.5461 22.9295C12.4176 22.9916 10.8956 23.0011 10.8087 22.9402ZM21.7472 22.9402C21.6679 22.8847 21.6844 22.8100 21.8002 22.7013C21.9543 22.5566 22.2573 22.3463 22.3119 22.3463C22.6784 22.3458 23.4422 22.5191 23.5656 22.6307C23.6518 22.7087 23.5682 22.8791 23.4117 22.9445C23.2963 22.9927 21.8167 22.9889 21.7472 22.9402ZM34.8875 22.9410C34.7874 22.8702 34.8169 22.7830 35.0202 22.5499L35.2034 22.3397 35.5424 22.3534C35.9884 22.3715 36.2021 22.4125 36.5825 22.5528C36.7572 22.6173 36.7744 22.8151 36.6147 22.9236C36.5282 22.9822 34.9680 22.9980 34.8875 22.9410ZM24.1006 22.4226C24.0363 22.3765 24.0056 22.3688 23.9321 22.3799C23.7595 22.4061 23.7059 22.3970 23.4849 22.3041C23.3333 22.2402 23.1758 22.1949 22.9908 22.1618C22.5591 22.0846 22.5646 22.0578 23.0624 21.8160C23.7541 21.4799 24.2400 21.1698 24.8810 20.6553C25.6801 20.0139 25.7323 19.7176 25.1394 19.1877C24.5635 18.6728 24.0608 17.7229 24.2862 17.5753C24.3602 17.5268 24.7093 17.4416 25.1320 17.3688C25.5045 17.3047 25.5981 17.2689 25.5719 17.2005C25.5450 17.1305 25.4616 17.1140 25.2526 17.1375C24.7265 17.1967 24.5484 17.2337 23.0000 17.6061C21.8322 17.8870 20.5634 17.9892 19.5053 17.8877C18.6309 17.8038 18.4276 17.8023 17.9575 17.8763C17.6068 17.9316 16.8682 17.9915 16.7932 17.9708C16.6851 17.9409 16.6327 17.9747 16.5467 18.1298C16.3796 18.4313 16.1635 18.6518 15.7788 18.9133C15.3276 19.2200 15.2992 19.2441 15.1798 19.4223C15.0112 19.6741 14.9099 19.7894 14.7133 19.9533C14.2099 20.3732 13.7858 21.1404 13.7212 21.7479C13.6694 22.2346 13.4377 22.4641 13.2451 22.2192C13.1826 22.1397 13.0951 22.1503 13.0087 22.2478C12.9232 22.3443 12.9337 22.3453 12.5220 22.2045C12.3436 22.1435 12.1644 22.0981 12.0615 22.0880C11.6967 22.0519 11.6974 22.0077 12.0660 21.7813C12.7631 21.3533 13.3630 20.4960 13.5017 19.7299C13.5634 19.3887 13.6453 19.2280 13.9188 18.9114C14.5184 18.2170 14.8640 17.5754 14.7606 17.3485C14.7026 17.2214 14.6240 17.2782 14.5293 17.5159C14.4830 17.6322 14.4217 17.7508 14.3931 17.7793C14.2181 17.9544 13.3709 17.8989 11.8931 17.6156C11.1120 17.4659 10.9778 17.4580 10.8066 17.5517C10.5091 17.7144 10.0632 18.3247 9.9609 18.7091C9.8975 18.9472 9.9073 18.9814 10.0962 19.1797C10.4133 19.5125 10.4016 19.5786 9.9839 19.8131C9.7566 19.9407 9.6625 20.0163 9.5403 20.1696C9.4031 20.3418 9.3243 20.3350 9.2151 20.1415C9.1779 20.0757 9.0809 19.9336 8.9995 19.8257C8.7414 19.4836 8.7403 19.3649 8.9903 18.8614C9.1863 18.4669 9.3260 18.0726 9.3788 17.7651C9.4545 17.3238 9.6455 17.0474 10.0183 16.8393C10.2415 16.7147 10.4192 16.6912 11.3428 16.6637C12.3323 16.6342 12.4100 16.6213 12.3940 16.4887C12.3884 16.4426 12.3422 16.4089 12.1298 16.2959C11.8019 16.1215 11.4713 15.8106 11.3360 15.5493C11.2683 15.4184 11.2312 15.3750 11.1353 15.3135C10.2583 14.7522 10.1140 13.8993 10.7709 13.1608C10.9482 12.9615 10.9661 12.9232 10.9350 12.8104C10.8822 12.6192 10.9843 12.3901 11.2977 11.9968C11.6772 11.5205 11.6817 11.2721 11.3170 10.9252C10.9916 10.6157 10.4273 10.3716 9.9709 10.3428C9.4077 10.3073 9.1191 10.1517 9.1191 9.8837C9.1191 9.8414 9.0950 9.7882 9.0551 9.7422C8.8590 9.5165 8.9091 9.2169 9.1641 9.0907C9.3568 8.9954 9.4837 8.9843 10.6577 8.9606C11.7073 8.9394 11.7687 8.9358 11.9829 8.8835C12.3708 8.7889 12.4835 8.7786 12.9454 8.7950C13.5057 8.8149 13.6945 8.7636 13.8087 8.5604C13.9154 8.3707 13.8411 8.2282 13.4837 7.9372C12.6273 7.2397 12.4019 6.7022 12.7028 6.0751C12.8782 5.7096 13.4058 5.2471 13.7646 5.1442C13.9324 5.0960 13.9834 5.2356 13.8465 5.3683C13.2437 5.9525 13.2581 6.9466 13.8739 7.2614C14.2056 7.4309 14.2837 7.3151 14.4089 6.4681C14.4408 6.2519 14.4758 6.0447 14.4866 6.0077C14.4974 5.9706 14.5275 5.8664 14.5534 5.7760C14.7758 5.0012 15.5533 4.2967 16.4453 4.0618C16.6763 4.0010 16.6956 4.1635 16.4751 4.3120C16.1308 4.5438 15.8887 4.7890 15.7378 5.0589C15.6415 5.2310 15.6367 5.2750 15.7069 5.3409C15.8165 5.4438 15.9179 5.4258 16.5625 5.1884C17.0015 5.0268 17.3254 4.9368 17.8564 4.8290C18.1097 4.7775 18.3674 4.7215 18.4292 4.7043C18.8251 4.5947 18.9100 4.5747 18.9880 4.5726C19.1737 4.5677 19.1586 4.7195 18.9631 4.8234C18.6462 4.9918 18.4478 5.0674 17.5645 5.3566C16.2831 5.7760 15.5633 6.2482 15.2542 6.8723C14.8891 7.6096 15.1410 8.1395 15.8574 8.1408C16.1256 8.1414 16.3325 8.0489 16.6708 7.7773C17.1045 7.4293 17.5538 7.2079 17.8412 7.2007C18.0653 7.1952 18.0457 7.3288 17.7992 7.4867C17.1357 7.9117 17.0425 8.4166 17.5820 8.6636C18.0989 8.9002 18.8380 8.8713 19.5248 8.5876C19.8414 8.4568 19.8780 8.4464 19.9399 8.4693C20.0992 8.5282 19.9197 8.7375 19.4789 9.0064C19.1243 9.2228 19.1365 9.2652 19.5936 9.4047C19.9730 9.5205 20.1499 9.5628 20.6416 9.6555C21.9222 9.8967 23.1076 9.9002 23.9771 9.6652C24.8643 9.4254 25.3892 9.1000 25.9331 8.4526C26.3590 7.9456 26.5725 7.7482 26.6947 7.7482C26.8124 7.7482 26.8271 7.8720 26.7318 8.0599C26.6965 8.1293 26.6600 8.2114 26.6506 8.2423C26.6188 8.3473 26.4100 8.7445 26.3030 8.9036C26.1502 9.1308 26.1389 9.1556 26.1660 9.2062C26.2200 9.3071 26.4854 9.2647 26.9194 9.0858C29.3550 8.0819 29.8428 5.9571 27.9225 4.7163C27.2785 4.3002 27.7310 4.2056 28.5065 4.5942C29.0903 4.8867 29.4601 5.2520 29.8021 5.8738C29.9934 6.2217 30.0514 6.2950 30.1899 6.3640C30.7651 6.6506 31.4874 5.6493 31.3353 4.7761C31.2629 4.3603 31.5480 4.4093 31.7708 4.8511C32.1599 5.6224 31.8219 6.5130 30.9287 7.0700C30.8237 7.1355 30.6468 7.2455 30.5356 7.3145C29.6328 7.8747 29.6231 8.2997 30.5132 8.2955C31.6423 8.2902 32.6624 7.7786 33.2424 6.9267C33.6358 6.3487 33.7651 6.8174 33.3993 7.4956C32.9211 8.3820 31.9105 8.8496 30.2549 8.9503C29.9399 8.9695 29.5608 9.0050 29.4126 9.0292C28.9286 9.1081 28.8425 9.1341 27.3125 9.6620C27.0469 9.7537 26.7892 9.8397 26.7397 9.8533C26.6903 9.8668 26.5236 9.9130 26.3691 9.9558C25.4329 10.2155 24.7149 10.3372 23.6177 10.4219C23.2782 10.4481 23.2021 10.4744 23.2021 10.5654C23.2021 10.6472 23.3838 10.7923 23.6289 10.9064C23.9895 11.0743 23.9990 11.0800 24.0069 11.1351C24.0422 11.3847 23.4146 11.2739 22.5957 10.8860C21.9980 10.6030 21.4647 10.4353 20.6521 10.2750C20.3066 10.2068 19.9784 10.1371 19.9229 10.1200C19.8673 10.1030 19.6954 10.0566 19.5410 10.0170C19.3866 9.9774 19.2148 9.9316 19.1592 9.9152C19.1036 9.8989 18.9823 9.8633 18.8896 9.8363C18.7970 9.8092 18.4837 9.7085 18.1934 9.6125C17.5396 9.3964 17.3820 9.3533 17.1265 9.3204C16.3492 9.2205 15.9771 9.1335 15.8659 9.0257C15.7001 8.8650 15.0320 8.8281 14.5881 8.9552C13.9223 9.1458 14.0961 9.3080 14.8354 9.1860C15.3043 9.1087 15.8081 9.1539 15.7854 9.2713C15.7790 9.3045 15.7399 9.3093 15.4640 9.3104C15.0307 9.3121 14.6445 9.4439 14.6445 9.5902C14.6445 9.7003 14.8127 9.7016 15.1136 9.5937C15.4849 9.4606 15.6204 9.4579 16.9779 9.5559C17.7007 9.6081 16.7638 10.1727 15.9521 10.1741C15.6411 10.1746 15.6205 10.2403 15.8682 10.4412C16.0565 10.5939 16.2461 10.8009 16.4565 11.0833C16.8926 11.6689 17.0225 11.8077 17.3286 12.0149C17.7475 12.2986 18.0981 12.4100 18.8848 12.5095C19.5163 12.5893 19.6320 12.6181 20.4170 12.8914C22.2119 13.5163 23.3157 13.6116 26.3818 13.4065C28.2406 13.2822 29.4679 13.3355 30.3447 13.5788C30.4127 13.5976 30.6249 13.6528 30.8164 13.7015C31.0079 13.7501 31.1949 13.7994 31.2319 13.8111C31.4527 13.8805 31.8836 13.9261 32.4224 13.9372C33.1045 13.9512 33.1940 13.9651 33.4668 14.0989C33.7287 14.2274 33.9146 14.4055 34.0948 14.7005C34.1622 14.8109 34.2602 14.9579 34.3125 15.0271C34.5197 15.3011 34.4804 15.3505 34.0549 15.3505C33.7933 15.3505 33.7343 15.3567 33.6995 15.3880C33.5106 15.5580 33.0427 15.3686 32.6380 14.9583C32.3055 14.6211 31.9915 14.4068 31.8537 14.4227C31.7405 14.4359 31.7690 14.4992 31.9956 14.7375C32.6167 15.3906 32.7499 15.8030 32.6273 16.6935C32.5619 17.1684 32.5904 17.3570 32.7656 17.6117C33.0086 17.9649 33.6698 18.3278 34.3536 18.4834C34.8320 18.5923 34.9096 18.6625 35.0737 19.1348C35.3544 19.9422 35.8966 20.6961 36.5888 21.2411C36.9613 21.5344 37.0960 21.6843 37.1505 21.8663C37.2016 22.0366 37.0687 22.1212 36.9258 22.0095C36.7998 21.9109 36.6562 21.9830 36.6562 22.1449C36.6562 22.2673 36.6269 22.2735 36.3800 22.2034C36.1314 22.1328 35.7734 22.0768 35.5703 22.0768C35.3917 22.0768 35.3660 22.0494 35.3455 21.8376C35.2837 21.1966 34.5987 20.3416 33.6914 19.7729C33.1459 19.4310 32.8237 19.3092 32.1226 19.1797C31.2500 19.0185 31.1452 18.9974 30.8950 18.9320C29.8529 18.6596 29.2782 18.4577 28.5479 18.1075C28.1597 17.9214 28.0652 17.9033 27.9063 17.9844C27.2596 18.3146 27.0789 18.9487 27.4590 19.5540C27.7384 19.9990 27.6856 20.0699 26.7622 20.4878C26.0164 20.8254 25.1356 21.3879 24.8251 21.7250C24.7685 21.7864 24.6802 21.9320 24.6075 22.0838C24.4233 22.4684 24.2894 22.5578 24.1006 22.4226ZM10.1748 21.1847C10.0587 21.1409 9.6891 20.7846 9.6166 20.6466C9.5299 20.4815 9.7116 20.2058 10.0448 19.9968C10.0978 19.9635 10.1902 19.8924 10.2502 19.8387C10.4073 19.6982 10.4724 19.7030 10.6212 19.8659C10.8381 20.1032 10.8337 20.1478 10.5315 20.7625C10.3294 21.1736 10.2849 21.2262 10.1748 21.1847ZM29.0869 17.8589C29.0869 17.8374 28.9550 17.6950 28.7938 17.5425C28.0693 16.8572 27.9011 16.1450 28.2977 15.4424C28.3754 15.3047 28.3847 15.2462 28.3356 15.2054C28.2805 15.1597 28.2125 15.2011 27.9926 15.4138C27.1166 16.2611 27.3672 17.1493 28.6636 17.7922C28.9861 17.9521 29.0869 17.9680 29.0869 17.8589ZM17.1537 17.4066C17.4586 17.0873 17.7174 16.8822 18.3057 16.4939C19.1421 15.9418 19.4260 15.4749 19.3028 14.8542C19.2110 14.3920 19.0036 14.2755 18.9738 14.6694C18.9383 15.1372 18.6411 15.5491 17.9710 16.0593C17.8178 16.1759 17.6174 16.3370 17.5256 16.4173C17.0439 16.8387 16.5835 17.6974 16.8392 17.6974C16.8595 17.6974 17.0010 17.5665 17.1537 17.4066ZM13.8024 16.5964C13.8121 16.5660 13.7797 16.4751 13.7044 16.3213C13.5073 15.9184 13.4992 15.5564 13.6794 15.2031C13.7983 14.9701 14.0336 14.9693 13.9825 15.2021C13.9666 15.2742 14.0243 15.6533 14.0617 15.7232C14.1141 15.8211 14.2844 15.7167 14.2852 15.5863C14.2856 15.5103 14.4908 15.1049 14.6294 14.9060C15.0754 14.2664 15.9774 13.6299 16.8775 13.3196C17.2063 13.2062 17.2275 13.1944 17.2275 13.1256C17.2275 13.0481 17.1845 13.0383 16.9847 13.0700C16.1413 13.2040 15.1430 13.5827 14.4626 14.0269C14.3785 14.0818 14.1846 14.1858 14.0317 14.2580C13.4138 14.5501 13.1587 14.8186 13.0257 15.3168C12.9312 15.6710 12.8178 15.6605 12.6277 15.2800C12.4508 14.9258 12.4321 14.8491 12.4337 14.4858C12.4368 13.7847 12.6955 13.2775 13.4371 12.5182C13.7693 12.1781 13.8187 12.1017 13.7253 12.0720C13.6605 12.0515 13.2321 12.2456 12.9124 12.4405C12.7404 12.5454 12.6337 12.4709 12.7016 12.2932C12.7872 12.0691 13.0117 11.7989 13.3987 11.4541C13.7915 11.1042 13.9633 10.8658 14.0107 10.6049C14.0699 10.2792 13.9177 10.2343 13.7245 10.5205C13.5666 10.7546 13.4020 10.8786 12.9329 11.1171C12.2660 11.4563 12.0057 11.6581 11.6061 12.1462C11.4943 12.2828 11.5288 12.3638 11.6952 12.3552C11.9215 12.3435 11.8800 12.4764 11.5476 12.8269C11.0144 13.3893 10.8042 13.7822 10.8327 14.1632C10.8596 14.5203 10.9744 14.5613 11.1393 14.2727C11.3027 13.9867 11.4775 13.9588 11.4775 14.2186C11.4775 14.6593 11.6125 15.1740 11.7964 15.4347C11.8447 15.5032 11.9137 15.5134 11.9816 15.4621C12.0799 15.3877 12.1338 15.4161 12.3620 15.6625C12.5502 15.8657 12.8671 16.1330 13.0835 16.2712C13.1206 16.2948 13.2659 16.3879 13.4065 16.4780C13.6771 16.6514 13.7756 16.6809 13.8024 16.5964ZM22.1353 15.5847C22.6244 15.4829 23.0857 15.3511 24.0107 15.0486C24.4616 14.9012 24.9064 14.7593 24.9990 14.7332C25.0917 14.7072 25.2155 14.6716 25.2742 14.6541C25.4522 14.6010 26.0504 14.4913 26.3130 14.4636C26.5894 14.4345 26.6690 14.4063 26.6795 14.3337C26.6930 14.2402 26.6162 14.2294 26.1395 14.2578C25.0039 14.3255 24.2992 14.4898 22.7529 15.0473C21.9806 15.3257 21.8001 15.3843 21.3618 15.4982C21.1114 15.5634 21.0041 15.6679 21.1372 15.7172C21.1994 15.7402 21.7195 15.6711 22.1353 15.5847ZM10.1973 9.8379C10.1973 9.8081 10.1556 9.7696 10.0681 9.7185C9.9013 9.6210 9.8754 9.5578 9.9471 9.4226C10.0231 9.2793 10.0068 9.2084 9.8837 9.1463C9.7691 9.0885 9.5786 9.0781 9.5131 9.1260C9.4497 9.1723 9.4919 9.2080 9.6101 9.2080C9.7838 9.2080 9.8233 9.2944 9.6978 9.3999C9.6277 9.4589 9.6186 9.4606 9.4339 9.4475C9.1675 9.4287 9.0653 9.4922 9.1395 9.6308C9.2196 9.7805 10.1973 9.9719 10.1973 9.8379ZM22.2363 8.4901C20.7870 8.3477 19.6168 7.6738 19.1510 6.7133C18.9892 6.3796 19.0912 6.2569 19.3726 6.4470C20.1232 6.9541 21.2605 7.0862 21.9539 6.7467C22.1829 6.6346 22.2218 6.5835 22.2045 6.4173C22.1938 6.3151 22.2022 6.2199 22.2356 6.0654C22.3159 5.6929 22.3041 5.5928 22.1121 5.0195C21.9760 4.6130 21.9688 4.5452 22.0456 4.3883C22.2596 3.9509 23.1283 3.9374 23.3369 4.3682C23.4286 4.5575 23.4231 4.6178 23.2734 5.0644C23.0646 5.6874 23.0569 5.7858 23.1839 6.2151C23.1958 6.2551 23.1987 6.3419 23.1904 6.4079C23.1734 6.5447 23.1799 6.5552 23.3517 6.6652C24.0272 7.0977 25.2785 7.0042 26.0891 6.4605C26.3845 6.2623 26.5003 6.3643 26.3473 6.6878C25.9849 7.4537 25.2066 8.0140 24.0499 8.3418C23.6304 8.4606 22.7058 8.5363 22.2363 8.4901ZM11.93 9.36 Q12.52 8.65 13.29 9.42 Q13.04 9.32 12.9 9.30 Q12.63 9.75 12.29 9.34Z"/>
+      <path d="M0.6100000000000001 13 A22.39 12.39 0 0 1 45.39 13 V33.47 A3.92 3.92 0 0 1 41.47 37.39 H4.53 A3.92 3.92 0 0 1 0.6100000000000001 33.47Z M1.25 13 A21.75 11.75 0 0 1 44.75 13 V33.47 A3.2800000000000002 3.2800000000000002 0 0 1 41.47 36.75 H4.53 A3.2800000000000002 3.2800000000000002 0 0 1 1.25 33.47Z"/>
+      <path d="M23.6420 35.4660 L22.3580 35.6760 L22.2480 36.0940 L23.5320 35.8840Z"/>
+      <path d="M21.3759 35.4660 L20.0919 35.6760 L19.9819 36.0940 L21.2659 35.8840Z"/>
+      <path d="M19.1099 35.4660 L17.8259 35.6760 L17.7159 36.0940 L18.9999 35.8840Z"/>
+      <path d="M16.8438 35.4660 L15.5598 35.6760 L15.4498 36.0940 L16.7338 35.8840Z"/>
+      <path d="M14.5778 35.4660 L13.2938 35.6760 L13.1838 36.0940 L14.4678 35.8840Z"/>
+      <path d="M12.3117 35.4660 L11.0277 35.6760 L10.9177 36.0940 L12.2017 35.8840Z"/>
+      <path d="M10.0456 35.4660 L8.7616 35.6760 L8.6516 36.0940 L9.9356 35.8840Z"/>
+      <path d="M7.7796 35.4660 L6.4956 35.6760 L6.3856 36.0940 L7.6696 35.8840Z"/>
+      <path d="M5.5196 35.4788 L4.2317 35.6633 L4.1134 36.0790 L5.4013 35.8945Z"/>
+      <path d="M3.4846 35.2875 L2.4657 34.4785 L2.0824 34.6783 L3.1013 35.4873Z"/>
+      <path d="M2.5359 33.5490 L2.3221 32.2656 L1.9038 32.1568 L2.1176 33.4402Z"/>
+      <path d="M2.5340 31.2839 L2.3240 29.9999 L1.9060 29.8899 L2.1160 31.1739Z"/>
+      <path d="M2.5340 29.0178 L2.3240 27.7338 L1.9060 27.6238 L2.1160 28.9078Z"/>
+      <path d="M2.5340 26.7517 L2.3240 25.4677 L1.9060 25.3577 L2.1160 26.6417Z"/>
+      <path d="M2.5340 24.4857 L2.3240 23.2017 L1.9060 23.0917 L2.1160 24.3757Z"/>
+      <path d="M2.5340 22.2196 L2.3240 20.9356 L1.9060 20.8256 L2.1160 22.1096Z"/>
+      <path d="M2.5340 19.9535 L2.3240 18.6695 L1.9060 18.5595 L2.1160 19.8435Z"/>
+      <path d="M2.5340 17.6875 L2.3240 16.4035 L1.9060 16.2935 L2.1160 17.5775Z"/>
+      <path d="M2.5340 15.4214 L2.3240 14.1374 L1.9060 14.0274 L2.1160 15.3114Z"/>
+      <path d="M2.4967 13.1814 L2.4019 11.8838 L1.9954 11.7370 L2.0902 13.0346Z"/>
+      <path d="M2.8600 11.0619 L3.2338 9.8156 L2.9062 9.5336 L2.5325 10.7798Z"/>
+      <path d="M3.9420 9.1704 L4.6372 8.0707 L4.3976 7.7109 L3.7024 8.8106Z"/>
+      <path d="M5.4812 7.5909 L6.3725 6.6431 L6.2055 6.2444 L5.3142 7.1923Z"/>
+      <path d="M7.2889 6.2988 L8.3030 5.4838 L8.1930 5.0659 L7.1788 5.8808Z"/>
+      <path d="M9.2589 5.2494 L10.3548 4.5482 L10.2903 4.1208 L9.1944 4.8220Z"/>
+      <path d="M11.3319 4.4051 L12.4852 3.8029 L12.4585 3.3715 L11.3052 3.9737Z"/>
+      <path d="M13.4728 3.7382 L14.6681 3.2245 L14.6739 2.7923 L13.4786 3.3061Z"/>
+      <path d="M15.6593 3.2291 L16.8863 2.7965 L16.9211 2.3657 L15.6940 2.7983Z"/>
+      <path d="M17.8761 2.8641 L19.1274 2.5079 L19.1887 2.0800 L17.9373 2.4362Z"/>
+      <path d="M20.1120 2.6342 L21.3820 2.3516 L21.4681 1.9280 L20.1981 2.2106Z"/>
+      <path d="M22.3580 2.5340 L23.6420 2.3240 L23.7520 1.9060 L22.4680 2.1160Z"/>
+      <path d="M24.6060 2.5612 L25.8999 2.4245 L26.0335 2.0135 L24.7396 2.1502Z"/>
+      <path d="M26.8484 2.7165 L28.1480 2.6555 L28.3054 2.2529 L27.0057 2.3139Z"/>
+      <path d="M29.0768 3.0033 L30.3777 3.0224 L30.5595 2.6302 L29.2586 2.6111Z"/>
+      <path d="M31.2812 3.4283 L32.5779 3.5345 L32.7856 3.1554 L31.4889 3.0492Z"/>
+      <path d="M33.4490 4.0023 L34.7340 4.2057 L34.9696 3.8433 L33.6845 3.6399Z"/>
+      <path d="M35.5621 4.7410 L36.8243 5.0566 L37.0908 4.7163 L35.8286 4.4007Z"/>
+      <path d="M37.5936 5.6666 L38.8145 6.1160 L39.1161 5.8064 L37.8951 5.3570Z"/>
+      <path d="M39.4998 6.8098 L40.6466 7.4243 L40.9882 7.1594 L39.8414 6.5450Z"/>
+      <path d="M41.2057 8.2101 L42.2151 9.0310 L42.6007 8.8358 L41.5913 8.0149Z"/>
+      <path d="M42.5774 9.9076 L43.3287 10.9699 L43.7527 10.8856 L43.0014 9.8234Z"/>
+      <path d="M43.3889 11.9025 L43.7125 13.1627 L44.1386 13.2350 L43.8151 11.9748Z"/>
+      <path d="M43.4660 14.1374 L43.6760 15.4214 L44.0940 15.5314 L43.8840 14.2474Z"/>
+      <path d="M43.4660 16.4035 L43.6760 17.6875 L44.0940 17.7975 L43.8840 16.5135Z"/>
+      <path d="M43.4660 18.6695 L43.6760 19.9535 L44.0940 20.0635 L43.8840 18.7795Z"/>
+      <path d="M43.4660 20.9356 L43.6760 22.2196 L44.0940 22.3296 L43.8840 21.0456Z"/>
+      <path d="M43.4660 23.2017 L43.6760 24.4857 L44.0940 24.5957 L43.8840 23.3117Z"/>
+      <path d="M43.4660 25.4677 L43.6760 26.7517 L44.0940 26.8617 L43.8840 25.5777Z"/>
+      <path d="M43.4660 27.7338 L43.6760 29.0178 L44.0940 29.1278 L43.8840 27.8438Z"/>
+      <path d="M43.4660 29.9999 L43.6760 31.2839 L44.0940 31.3939 L43.8840 30.1099Z"/>
+      <path d="M43.4679 32.2650 L43.6741 33.5496 L44.0918 33.6608 L43.8856 32.3762Z"/>
+      <path d="M43.3789 34.3373 L42.6708 35.4288 L42.9061 35.7913 L43.6143 34.6998Z"/>
+      <path d="M41.7641 35.4533 L40.4846 35.6888 L40.3829 36.1089 L41.6625 35.8734Z"/>
+      <path d="M39.5044 35.4660 L38.2204 35.6760 L38.1104 36.0940 L39.3944 35.8840Z"/>
+      <path d="M37.2384 35.4660 L35.9544 35.6760 L35.8444 36.0940 L37.1284 35.8840Z"/>
+      <path d="M34.9723 35.4660 L33.6883 35.6760 L33.5783 36.0940 L34.8623 35.8840Z"/>
+      <path d="M32.7062 35.4660 L31.4222 35.6760 L31.3122 36.0940 L32.5962 35.8840Z"/>
+      <path d="M30.4402 35.4660 L29.1562 35.6760 L29.0462 36.0940 L30.3302 35.8840Z"/>
+      <path d="M28.1741 35.4660 L26.8901 35.6760 L26.7801 36.0940 L28.0641 35.8840Z"/>
+      <path d="M25.9081 35.4660 L24.6241 35.6760 L24.5141 36.0940 L25.7981 35.8840Z"/>
+      <path d="M4.55 30.26V24.32H6.7177V26.4754L8.8667 24.32H11.268L8.6518 26.9336L11.3988 30.26H8.848L7.2129 28.2913L6.7177 28.792V30.26Z"/>
+      <path d="M15.2688 30.3958Q14.4652 30.3958 13.7878 30.1667Q13.1104 29.9375 12.6152 29.5175Q12.12 29.0975 11.8444 28.5289Q11.5688 27.9604 11.5688 27.29Q11.5688 26.6111 11.8444 26.0468Q12.12 25.4825 12.6152 25.0625Q13.1104 24.6425 13.7878 24.4133Q14.4652 24.1842 15.2594 24.1842Q16.063 24.1842 16.7357 24.4133Q17.4084 24.6425 17.9036 25.0625Q18.3988 25.4825 18.6745 26.0468Q18.9501 26.6111 18.9501 27.29Q18.9501 27.9604 18.6745 28.5289Q18.3988 29.0975 17.9036 29.5175Q17.4084 29.9375 16.7357 30.1667Q16.063 30.3958 15.2688 30.3958ZM15.2594 28.775Q15.5678 28.775 15.8341 28.6732Q16.1004 28.5713 16.3012 28.3804Q16.5021 28.1895 16.6142 27.9137Q16.7264 27.6379 16.7264 27.29Q16.7264 26.9421 16.6142 26.6663Q16.5021 26.3905 16.3012 26.1996Q16.1004 26.0087 15.8341 25.9068Q15.5678 25.805 15.2594 25.805Q14.9511 25.805 14.6848 25.9068Q14.4185 26.0087 14.2176 26.1996Q14.0168 26.3905 13.9046 26.6663Q13.7925 26.9421 13.7925 27.29Q13.7925 27.6379 13.9046 27.9137Q14.0168 28.1895 14.2176 28.3804Q14.4185 28.5713 14.6848 28.6732Q14.9511 28.775 15.2594 28.775Z"/>
+      <path d="M14.0894 23.64 l1.26 -1.28 h1.95 l-1.88 1.28Z"/>
+      <path d="M19.6101 30.26V24.32H21.4227L23.9081 27.0185V24.32H26.0571V30.26H24.2445L21.7591 27.5615V30.26Z"/>
+      <path d="M26.5871 30.26 29.4462 24.32H31.6139L34.473 30.26H32.1932L31.7541 29.2247H29.2687L28.8295 30.26ZM31.1467 27.7822 30.5114 26.2887 29.876 27.7822Z"/>
+      <path d="M35.003 30.26V24.32H36.8156L39.301 27.0185V24.32H41.45V30.26H39.6374L37.152 27.5615V30.26Z"/>
+      <path d="M5.75 34.37V31.75H6.5378V33.6851H7.5927V34.37Z"/>
+      <path d="M8.1227 34.37V31.75H10.0221V32.4162H8.8971V32.7231H9.8852V33.3594H8.8971V33.7038H10.0655V34.37Z"/>
+      <path d="M10.4655 34.37 11.4869 31.75H12.2614L13.2829 34.37H12.4684L12.3115 33.9134H11.4235L11.2666 34.37ZM12.0945 33.2771 11.8675 32.6183 11.6405 33.2771Z"/>
+      <path d="M14.0372 34.37V32.4349H13.3529V31.75H15.5093V32.4349H14.825V34.37Z"/>
+      <path d="M17.5248 34.37V33.4043H16.7971V34.37H16.0093V31.75H16.7971V32.6782H17.5248V31.75H18.3127V34.37Z"/>
+      <path d="M18.9127 34.37V31.75H20.8121V32.4162H19.6871V32.7231H20.6752V33.3594H19.6871V33.7038H20.8555V34.37Z"/>
+      <path d="M21.4055 34.37V31.75H22.497Q23.0345 31.75 23.3149 32.0157Q23.5953 32.2815 23.5953 32.7381Q23.5953 33.0413 23.4651 33.2584Q23.3516 33.453 23.1547 33.5653L23.6454 34.37H22.8041L22.4069 33.7113H22.1933V34.37ZM22.1933 33.045H22.4803Q22.6439 33.045 22.7224 32.9627Q22.8008 32.8803 22.8008 32.7381Q22.8008 32.5959 22.7224 32.5135Q22.6439 32.4312 22.4803 32.4312H22.1933Z"/>
+      <path d="M26.2035 34.4299Q25.9097 34.4299 25.636 34.355Q25.3623 34.2802 25.1854 34.1604L25.4391 33.5166Q25.606 33.6252 25.8113 33.6907Q26.0166 33.7562 26.2102 33.7562Q26.3237 33.7562 26.3888 33.7393Q26.4539 33.7225 26.4839 33.6907Q26.514 33.6589 26.514 33.6139Q26.514 33.5428 26.4438 33.5017Q26.3737 33.4605 26.2586 33.4324Q26.1434 33.4043 26.0066 33.3725Q25.8697 33.3407 25.7312 33.2883Q25.5926 33.2359 25.4775 33.1498Q25.3623 33.0637 25.2922 32.9234Q25.2221 32.783 25.2221 32.5734Q25.2221 32.3301 25.3439 32.1299Q25.4658 31.9297 25.7078 31.8099Q25.9498 31.6901 26.3103 31.6901Q26.5473 31.6901 26.7777 31.7463Q27.008 31.8024 27.1916 31.9184L26.9546 32.5585Q26.781 32.4611 26.6191 32.4125Q26.4572 32.3638 26.3036 32.3638Q26.1901 32.3638 26.1234 32.3863Q26.0566 32.4087 26.0282 32.4462Q25.9999 32.4836 25.9999 32.5285Q25.9999 32.5959 26.07 32.6352Q26.1401 32.6745 26.2552 32.7007Q26.3704 32.7269 26.5089 32.7568Q26.6475 32.7868 26.7843 32.8392Q26.9212 32.8916 27.0364 32.9777Q27.1515 33.0637 27.2216 33.2022Q27.2917 33.3407 27.2917 33.5466Q27.2917 33.7861 27.1699 33.9864Q27.0481 34.1866 26.8077 34.3082Q26.5674 34.4299 26.2035 34.4299Z"/>
+      <path d="M28.3461 34.37V32.4349H27.6617V31.75H29.8182V32.4349H29.1339V34.37Z"/>
+      <path d="M31.4365 34.4299Q30.8991 34.4299 30.5986 34.1043Q30.2982 33.7786 30.2982 33.191V31.75H31.086V33.1648Q31.086 33.4642 31.1828 33.5896Q31.2796 33.715 31.4432 33.715Q31.6101 33.715 31.7052 33.5896Q31.8004 33.4642 31.8004 33.1648V31.75H32.5748V33.191Q32.5748 33.7786 32.2744 34.1043Q31.9739 34.4299 31.4365 34.4299Z"/>
+      <path d="M33.1848 34.37V31.75H34.3365Q34.727 31.75 35.0241 31.9091Q35.3212 32.0681 35.4881 32.3601Q35.6551 32.652 35.6551 33.06Q35.6551 33.4642 35.4881 33.758Q35.3212 34.0519 35.0241 34.2109Q34.727 34.37 34.3365 34.37ZM33.9726 33.6813H34.3031Q34.47 33.6813 34.5952 33.6102Q34.7204 33.5391 34.7905 33.3987Q34.8606 33.2584 34.8606 33.06Q34.8606 32.8579 34.7905 32.7194Q34.7204 32.5809 34.5952 32.5098Q34.47 32.4387 34.3031 32.4387H33.9726Z"/>
+      <path d="M36.2651 34.37V31.75H37.0529V34.37Z"/>
+      <path d="M38.9348 34.4299Q38.6477 34.4299 38.4057 34.3288Q38.1637 34.2278 37.9867 34.0425Q37.8098 33.8572 37.7113 33.6065Q37.6129 33.3557 37.6129 33.06Q37.6129 32.7606 37.7113 32.5117Q37.8098 32.2628 37.9867 32.0775Q38.1637 31.8922 38.4057 31.7912Q38.6477 31.6901 38.9314 31.6901Q39.2185 31.6901 39.4589 31.7912Q39.6992 31.8922 39.8761 32.0775Q40.053 32.2628 40.1515 32.5117Q40.25 32.7606 40.25 33.06Q40.25 33.3557 40.1515 33.6065Q40.053 33.8572 39.8761 34.0425Q39.6992 34.2278 39.4589 34.3288Q39.2185 34.4299 38.9348 34.4299ZM38.9314 33.715Q39.0416 33.715 39.1367 33.6701Q39.2319 33.6252 39.3036 33.541Q39.3754 33.4567 39.4155 33.3351Q39.4555 33.2135 39.4555 33.06Q39.4555 32.9065 39.4155 32.7849Q39.3754 32.6633 39.3036 32.579Q39.2319 32.4948 39.1367 32.4499Q39.0416 32.405 38.9314 32.405Q38.8213 32.405 38.7261 32.4499Q38.631 32.4948 38.5592 32.579Q38.4875 32.6633 38.4474 32.7849Q38.4073 32.9065 38.4073 33.06Q38.4073 33.2135 38.4474 33.3351Q38.4875 33.4567 38.5592 33.541Q38.631 33.6252 38.7261 33.6701Q38.8213 33.715 38.9314 33.715Z"/>
+    </g>
+    <path id="monogram" d="M16.15 3.65H17.8V10.6H16.15Z M18.85 6.65L21.85 3.65H24.05L20.575 7.125L24.05 10.6H21.85L18.85 7.6Z"/>
+    <path id="letter-k" d="M4 13.15H5.2V15.68L7.68 13.15H9.35L6.42 16.15L9.5 19.35H7.8L5.2 16.65V19.35H4Z"/>
+    <path id="letter-o" d="M13.65 13.05C17.85 13.05 17.85 19.45 13.65 19.45C9.45 19.45 9.45 13.05 13.65 13.05Z M13.65 14.2C11.09 14.2 11.09 18.3 13.65 18.3C16.21 18.3 16.21 14.2 13.65 14.2Z"/>
+    <path id="blade" d="M12.55 12.1L13.8 10.65H15.25L13.7 12.1Z"/>
+    <path id="letter-n" d="M18 19.35V13.15H19.25L21.439 16.68A.36 .36 0 0 0 22.1 16.483V13.15H23.3V19.35H22.05L19.861 15.82A.36 .36 0 0 0 19.2 16.017V19.35Z"/>
+    <path id="letter-a" d="M24.3 19.35L26.55 13.15H28.15L30.4 19.35H29.1L28.6 17.9H26.1L25.6 19.35Z M26.45 16.85H28.25L27.74 15.2H26.96Z"/>
+    <path id="last-n" d="M31.4 19.35V13.15H32.65L34.839 16.68A.36 .36 0 0 0 35.5 16.483V13.15H36.7V19.35H35.45L33.261 15.82A.36 .36 0 0 0 32.6 16.017V19.35Z"/>
+    <g id="word" fill-rule="evenodd">
+      <use href="#letter-k"/>
+      <use href="#letter-o"/>
+      <use href="#letter-n"/>
+      <use href="#letter-a"/>
+      <use href="#last-n"/>
+    </g>
+    <g id="nameplate">
+      <use href="#word"/>
+      <use href="#blade"/>
+    </g>
+    <!-- Мягкий боковой свет, крашеный урез и мелкое зерно кожи -->
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".59 .77" numOctaves="3" seed="14" result="noise"/>
+      <feColorMatrix in="noise" values="0 0 0 .48 .26 0 0 0 .48 .26 0 0 0 .48 .26 0 0 0 0 1" result="grey"/>
+      <feComposite in="grey" in2="SourceGraphic" operator="in" result="skin"/>
+      <feBlend in="skin" in2="SourceGraphic" mode="overlay"/>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="soft" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="lift" x="-40%" y="-30%" width="200%" height="180%">
+      <feDropShadow dx="4" dy="6" stdDeviation="4" flood-color="#1e0902" flood-opacity=".52"/>
+    </filter>
+    <linearGradient id="hide" x1="0" x2="1" y1="0" y2=".35">
+      <stop stop-color="#723116"/>
+      <stop offset=".04" stop-color="#ae5928"/>
+      <stop offset=".14" stop-color="#cb7940"/>
+      <stop offset=".37" stop-color="#b3602d"/>
+      <stop offset=".69" stop-color="#a44e1e"/>
+      <stop offset=".91" stop-color="#8b401d"/>
+      <stop offset=".98" stop-color="#702f12"/>
+      <stop offset="1" stop-color="#ac5c2e"/>
+    </linearGradient>
+    <linearGradient id="fold" x2="0" y2="1">
+      <stop stop-color="#160703" stop-opacity=".37"/>
+      <stop offset=".045" stop-color="#ffd09a" stop-opacity=".09"/>
+      <stop offset=".25" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".7" stop-opacity=".09"/>
+      <stop offset=".92" stop-color="#371101" stop-opacity=".34"/>
+      <stop offset=".965" stop-color="#ba7242" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#1f0900" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="gusset" x2="1" y2=".08">
+      <stop stop-color="#210a02"/>
+      <stop offset=".42" stop-color="#381405"/>
+      <stop offset=".7" stop-color="#693013"/>
+      <stop offset=".93" stop-color="#783c1d"/>
+      <stop offset="1" stop-color="#301001"/>
+    </linearGradient>
+    <linearGradient id="strap" x1="0" x2=".86" y2=".52">
+      <stop stop-color="#763111"/>
+      <stop offset=".19" stop-color="#df9151"/>
+      <stop offset=".53" stop-color="#8a3a16"/>
+      <stop offset=".8" stop-color="#aa5521"/>
+      <stop offset="1" stop-color="#63290e"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".72" y2="1">
+      <stop stop-color="#5f3610"/>
+      <stop offset=".16" stop-color="#ffe49b"/>
+      <stop offset=".3" stop-color="#ce8b39"/>
+      <stop offset=".52" stop-color="#fff1b2"/>
+      <stop offset=".62" stop-color="#bb7721"/>
+      <stop offset=".86" stop-color="#fbd37d"/>
+      <stop offset="1" stop-color="#a46923"/>
+    </linearGradient>
+    <radialGradient id="stud" cx=".29" cy=".24" r=".85">
+      <stop stop-color="#fffbe3"/>
+      <stop offset=".34" stop-color="#e8b561"/>
+      <stop offset=".84" stop-color="#824307"/>
+      <stop offset="1" stop-color="#f8c96e"/>
+    </radialGradient>
+    <g id="tab">
+      <path d="M-15 0L-17 91Q0 113 17 91L15 0Z" fill="url(#hide)" stroke="#4c1a08" stroke-width="2"/>
+      <path d="M-11 4L-12 89Q0 105 12 89L11 4M-11 44H11" fill="none" stroke="#dc9153" stroke-dasharray="4 2" stroke-width="1.3"/>
+      <circle cy="60" r="5" fill="url(#stud)" stroke="#532109"/>
+    </g>
+    <path id="front" d="M74 209Q300 243 548 231C550 324 543 480 551 579Q556 617 532 618L134 575Q108 572 108 551C109 463 80 334 74 209Z"/>
+    <path id="handle" d="M184 247C178 81 218 26 296 31C377 36 412 106 414 258"/>
+
+    <g id="tote">
+      <g filter="url(#soft)">
+        <path fill="#53351f" opacity=".3" d="M65 565L513 516L900 560L1123 602L530 627Z"/>
+        <path fill="#2a160c" opacity=".76" d="M98 568L275 489L694 549L570 625Z"/>
+      </g>
+      <path d="M119 566L527 607L672 547L562 620Q546 625 520 621Z" fill="#1e0e06" filter="url(#blur)"/>
+      <g fill="none">
+        <use href="#handle" transform="translate(107 -7) scale(.98 .92)" stroke="#2c0e04" stroke-width="31"/>
+        <use href="#handle" transform="translate(105 -8) scale(.98 .92)" stroke="url(#gusset)" stroke-width="26"/>
+        <use href="#handle" transform="translate(104 -8) scale(.98 .92)" stroke="#bf7547" stroke-width="23" stroke-dasharray="1 6" opacity=".4"/>
+        <use href="#handle" transform="translate(104 -8) scale(.98 .92)" stroke="url(#gusset)" stroke-width="20"/>
+      </g>
+      <path d="M74 209L188 179Q417 197 676 188L548 242Z" fill="#301107" stroke="#65270a" stroke-width="4"/>
+      <path d="M78 210L191 182Q425 201 673 190" fill="none" stroke="#d08753" stroke-width="1.7"/>
+      <path d="M183 185Q353 202 671 192L548 236L80 211Z" fill="url(#fold)"/>
+      <path d="M544 233Q582 219 576 207C578 197 637 207 676 188C681 279 669 409 684 524Q689 549 671 557L547 614Z" fill="url(#gusset)" stroke="#421705" stroke-width="3" filter="url(#grain)"/>
+      <path d="M576 207C597 319 580 445 660 539C588 484 547 398 576 207Z" fill="#190702" opacity=".63" filter="url(#blur)"/>
+      <path d="M669 199C673 353 658 458 678 535Q679 544 661 554L556 601" stroke="#ad6540" stroke-width="1.5" stroke-dasharray="5 3" fill="none"/>
+      <path d="M670 549L562 601Q608 527 642 537Z" fill="#230b04" opacity=".5" filter="url(#blur)"/>
+      <use href="#front" fill="url(#hide)" stroke="#401609" stroke-width="4"/>
+      <use href="#front" fill="url(#fold)"/>
+      <use href="#front" fill="#a66237" filter="url(#grain)" opacity=".83" style="mix-blend-mode:soft-light"/>
+      <path d="M109 240Q105 347 153 513Q125 482 122 511Z" fill="#ffe1ae" opacity=".14" filter="url(#blur)"/>
+      <path d="M524 260L538 594Q533 575 470 563C532 576 508 427 524 260Z" fill="#441104" opacity=".46" filter="url(#blur)"/>
+      <path d="M117 536Q137 562 240 565L511 598Q539 601 541 569" fill="none" stroke="#331506" stroke-width="10" opacity=".58" filter="url(#blur)"/>
+      <path d="M75 211Q330 244 547 233L549 587" fill="none" stroke="#e8965c" stroke-width="2" opacity=".8"/>
+      <path d="M84 218Q275 248 539 241C541 355 535 473 543 582Q545 608 529 609L139 568Q116 566 116 544C114 451 87 296 84 218Z" fill="none" stroke="#59200c" stroke-width="2.6" stroke-dasharray="5 3" opacity=".8"/>
+      <path d="M84 219Q275 249 539 242C541 355 535 473 543 583Q545 609 529 610L139 569Q116 567 116 545C114 452 87 297 84 219Z" fill="none" stroke="#da8d50" stroke-width="1.4" stroke-dasharray="5 3"/>
+      <g transform="translate(262 268) skewY(3) scale(2.14)">
+        <use href="#nameplate" y=".5" fill="#df9254"/>
+        <use href="#nameplate" fill="#5a2009"/>
+      </g>
+      <g filter="url(#lift)">
+        <g fill="none">
+          <use href="#handle" stroke="#311106" stroke-width="33"/>
+          <use href="#handle" stroke="#e4975d" stroke-width="29" x="-1.2"/>
+          <use href="#handle" stroke="url(#strap)" stroke-width="27"/>
+          <use href="#handle" stroke="#e7a56a" stroke-width="21" stroke-dasharray="1.6 5" opacity=".72"/>
+          <use href="#handle" stroke="url(#strap)" stroke-width="18"/>
+        </g>
+        <use href="#tab" x="184" y="205"/>
+        <use href="#tab" x="414" y="217"/>
+      </g>
+      <g transform="translate(186 216) rotate(16)" filter="url(#lift)">
+        <path d="M-21 -20C17 -17 24 1 1 49C-10 32 -22 9 -21 -20Z" stroke="#491a05" stroke-width="9" fill="none"/>
+        <path d="M-22 -22C17 -19 23 -1 0 47C-11 30 -23 7 -22 -22Z" stroke="url(#strap)" stroke-width="6" fill="none"/>
+        <path d="M-21 56L-13 42H13L21 56V141H-21Z" fill="url(#hide)" stroke="#4a1908" stroke-width="2"/>
+        <path d="M-16 58L-9 47H9L16 58V136H-16Z" fill="none" stroke="#d88f52" stroke-dasharray="3 2"/>
+        <circle cy="56" r="5.5" fill="#50230b" stroke="url(#gold)" stroke-width="3"/>
+        <path d="M0 35V57" stroke="#652608" stroke-width="6" stroke-linecap="round"/>
+        <use href="#monogram" transform="translate(-40 98) scale(2)" fill="#431408"/>
+      </g>
+    </g>
+  </defs>
+</svg>
+<nav class="versions" aria-label="Версии мастерской">
+  <div class="rail">
+    <a href="./index.html"><svg viewBox="0 0 16 16" width="13" aria-hidden="true"><path d="M0 0H6V6H0ZM10 0H16V6H10ZM0 10H6V16H0ZM10 10H16V16H10Z"/></svg>Все 5 версий</a>
+    <a href="./v1-cimmerian.html">01 • Кузня Кожи</a>
+    <a href="./v2-heritage.html">02 • Обувной Дом</a>
+    <a href="./v3-cliche.html">03 • Латунное Клише</a>
+    <a href="./v4-master.html">04 • У Конана</a>
+    <a href="./v5-nordic.html" aria-current="page">05 • KÓNAN Studio</a>
+  </div>
+</nav>
+<div class="studio" id="top">
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="#top" aria-label="KÓNAN Leather Studio, в начало">
+        <svg viewBox="16.15 3.65 7.9 6.95" aria-hidden="true"><use href="#monogram"/></svg>
+        <span>KÓNAN<b>LEATHER STUDIO</b></span>
+      </a>
+      <nav id="sections" aria-label="Мастерская">
+        <a href="#atelier">Мастерская</a>
+        <a href="#collection">Изделия</a>
+        <a href="#process">Процесс</a>
+        <a href="#cliche">Клише</a>
+        <a href="#identity">Брендбук</a>
+      </nav>
+      <a class="action" href="#contacts">Связаться <svg class="icon" viewBox="0 0 24 24"><use href="#up"/></svg></a>
+      <button class="round" id="menu" aria-expanded="false" aria-controls="sections" aria-label="Меню разделов">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M2 8H22M2 16H22"/></svg>
+      </button>
+    </div>
+  </header>
+  <div class="hero wrap">
+    <div class="intro">
+      <h1 aria-label="KÓNAN Leather Studio">
+        <svg viewBox="4 10.65 32.7 8.8" aria-hidden="true">
+          <use href="#word"/>
+          <use href="#blade" fill="#B97746"/>
+        </svg>
+        <span>LEATHER STUDIO</span>
+      </h1>
+      <p class="tagline">Чистая форма<br>натуральной кожи.</p>
+      <p class="lead">Сумки, кошельки и обувь ручной работы.<br>Авторский уход и ремонт в мастерской Сергея.</p>
+      <div class="ctas">
+        <a class="action" href="#collection">Заказать изделие из кожи <svg class="icon" viewBox="0 0 24 24"><use href="#up"/></svg></a>
+        <a class="link" href="#repair">Ремонт обуви и сумок <svg class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <figure class="gallery" aria-label="Витрина мастерской">
+      <div class="hero-art">
+        <svg viewBox="0 0 760 670" aria-hidden="true"><use id="piece" href="#tote"/></svg>
+        <button class="hot round" aria-label="Подробнее об изделии"><svg class="icon" viewBox="0 0 24 24"><use href="#plus"/></svg></button>
+      </div>
+      <figcaption>
+        <div class="counter" aria-hidden="true"><span id="current">01</span><div class="progress"><i></i></div><span>04</span></div>
+        <button id="piece-title" aria-live="polite">Сумка-тоут «Форма»</button>
+        <div class="arrows">
+          <button class="round prev" aria-label="Предыдущее изделие"><svg class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+          <button class="round next" aria-label="Следующее изделие"><svg class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+        </div>
+      </figcaption>
+    </figure>
+  </div>
+</div>
+<svg class="library" aria-hidden="true">
+  <defs>
+    <linearGradient id="black" x2=".76" y2="1">
+      <stop stop-color="#151413"/>
+      <stop offset=".21" stop-color="#494747"/>
+      <stop offset=".51" stop-color="#2e2b2a"/>
+      <stop offset=".88" stop-color="#151311"/>
+      <stop offset="1" stop-color="#312f2d"/>
+    </linearGradient>
+    <g id="cut-tote">
+      <path d="M99 135H333L315 343H116Z M365 135H601L584 343H384Z"/>
+      <path d="M107 368H326V426H107Z M349 368H449V454H349Z M471 368H571V454H471Z"/>
+      <path d="M628 137L667 151V457H612Z"/>
+      <path d="M105 481H576V499H105Z M105 517H576V535H105Z"/>
+      <g class="stitch">
+        <path d="M109 145H323L305 333H126Z M375 145H591L574 333H394Z M117 377H316V417H117Z M359 377H439V444H359Z M481 377H561V444H481Z"/>
+        <path d="M158 143V191H176V143M254 143V191H272V143M424 143V191H442V143M520 143V191H538V143"/>
+      </g>
+    </g>
+    <g id="cut-wallet">
+      <rect x="86" y="128" width="276" height="188" rx="16"/>
+      <rect x="398" y="128" width="276" height="188" rx="16"/>
+      <path d="M86 350Q224 395 362 350V503Q362 516 349 516H99Q86 516 86 503Z M398 350Q536 395 674 350V503Q674 516 661 516H411Q398 516 398 503Z"/>
+      <g class="stitch">
+        <rect x="97" y="139" width="254" height="166" rx="8"/>
+        <rect x="409" y="139" width="254" height="166" rx="8"/>
+        <path d="M97 364Q224 407 351 364V505H97Z M409 364Q536 407 663 364V505H409Z"/>
+      </g>
+    </g>
+    <g id="cut-boot">
+      <path d="M98 321C28 179 151 83 286 144C334 166 378 271 338 321L275 299Q216 180 160 299Z"/>
+      <path d="M392 142H545L579 319Q502 301 416 315L374 239Z M601 143H689L664 298H626Z"/>
+      <path d="M92 461C92 384 174 340 275 364S427 398 555 381C697 362 688 531 566 512C412 492 376 500 265 527C169 550 92 530 92 461Z"/>
+      <g class="stitch">
+        <path d="M105 305C45 179 153 104 278 155Q354 190 332 304M405 152H535L565 305Q493 291 425 301L388 237Z"/>
+        <path d="M107 461Q109 348 270 378Q400 412 555 396C677 372 677 511 566 498Q385 477 263 513Q107 548 107 461Z"/>
+      </g>
+    </g>
+    <g id="cut-belt">
+      <path d="M86 229H613L683 274L613 319H86Z M86 364H335V404H86Z M86 435H335V475H86Z"/>
+      <rect x="131" y="258" width="70" height="32" rx="16"/>
+      <circle cx="378" cy="274" r="7"/>
+      <circle cx="427" cy="274" r="7"/>
+      <circle cx="476" cy="274" r="7"/>
+      <circle cx="525" cy="274" r="7"/>
+      <circle cx="574" cy="274" r="7"/>
+      <path class="stitch" d="M97 240H610L663 274L610 308H97Z M166 229V319M95 384H326M95 455H326"/>
+    </g>
+    <g id="wallet" transform="rotate(-12 380 345)">
+      <g filter="url(#lift)">
+        <rect x="108" y="161" width="544" height="356" rx="25" fill="#1c100b" stroke="#060505" stroke-width="5"/>
+        <rect x="108" y="155" width="544" height="356" rx="25" fill="url(#black)" stroke="#130c07" stroke-width="3" filter="url(#grain)"/>
+        <rect x="143" y="196" width="474" height="262" rx="17" fill="#d6c9ae" stroke="#8c6b42" stroke-width="3"/>
+        <path d="M165 221H282M165 232H234" stroke="#94734c" stroke-width="4"/>
+        <path d="M110 250Q380 342 650 250V480Q650 507 625 507H136Q110 507 110 481Z" fill="url(#hide)" stroke="#32170d" stroke-width="5" filter="url(#grain)"/>
+        <path d="M110 324Q380 416 650 324V480Q650 507 625 507H136Q110 507 110 481Z" fill="url(#black)" stroke="#0e0c0b" stroke-width="4" filter="url(#grain)"/>
+        <path d="M123 342Q380 429 637 342V475Q637 496 619 496H140Q123 496 123 476Z" fill="none" stroke="#8a7761" stroke-width="2" stroke-dasharray="8 5"/>
+        <use href="#nameplate" transform="translate(296 375) scale(4)" fill="url(#gold)"/>
+      </g>
+    </g>
+    <g id="boot">
+      <ellipse cx="400" cy="537" rx="315" ry="15" opacity=".5" filter="url(#soft)"/>
+      <g stroke="#161414" stroke-width="4">
+        <path d="M64 460Q82 529 178 532H352L489 504L496 533H685V427Z" fill="#1c1b19"/>
+        <path d="M65 460Q82 508 186 512L344 510Q553 464 683 490V469Z" fill="#633716"/>
+        <path d="M403 169V78Q429 42 452 81V168M609 164V64Q624 39 643 63L634 182" fill="#2b231e"/>
+        <path d="M63 463Q72 378 215 371Q306 349 363 262Q395 224 385 126Q540 150 645 128C628 317 701 352 682 467Q574 462 380 490Q87 519 63 463Z" fill="url(#black)" filter="url(#grain)"/>
+        <path d="M444 149Q475 414 546 349L599 149Z" fill="#171612"/>
+      </g>
+      <path d="M451 150Q478 402 544 337L590 150Z" fill="none" stroke="#56544f" stroke-width="5" stroke-dasharray="1.4 3"/>
+      <path d="M393 145Q432 417 559 367L620 144M240 370Q295 389 286 490M78 465Q141 510 419 473Q580 451 673 457" fill="none" stroke="#a78d70" stroke-width="1.6" stroke-dasharray="5 4"/>
+      <path d="M679 389Q556 375 527 460L680 458Z" fill="url(#black)" stroke="#141312" stroke-width="3" filter="url(#grain)"/>
+      <use href="#monogram" fill="#100e0d" transform="translate(511 380) scale(5)"/>
+      <path d="M97 424Q155 372 237 393" fill="none" stroke="#e8e2d4" stroke-width="15" opacity=".18" filter="url(#blur)"/>
+    </g>
+    <g id="belt" transform="rotate(-19 380 340)">
+      <ellipse cx="379" cy="393" rx="278" ry="122" fill="#301201" filter="url(#soft)" opacity=".4"/>
+      <g stroke="#441d09" stroke-width="5">
+        <path d="M84 320V226C91 34 664 42 674 230V320Z" fill="url(#gusset)"/>
+        <ellipse cx="378" cy="245" rx="259" ry="123" fill="url(#hide)"/>
+        <ellipse cx="378" cy="245" rx="215" ry="104" fill="url(#gusset)"/>
+        <ellipse cx="378" cy="238" rx="180" ry="81" fill="url(#hide)"/>
+        <ellipse cx="378" cy="244" rx="150" ry="65" fill="url(#gusset)"/>
+        <path d="M84 221C93 434 648 434 674 228V364C640 565 103 564 84 355Z" fill="url(#hide)" filter="url(#grain)"/>
+        <path d="M32 301L66 267Q171 405 428 407V550Q178 552 36 448Z" fill="url(#strap)" filter="url(#grain)"/>
+        <path d="M452 372L487 365V512L452 521Z" fill="url(#hide)"/>
+      </g>
+      <g fill="none" stroke="url(#gold)" stroke-width="24" filter="url(#lift)">
+        <rect x="213" y="386" width="191" height="189" rx="32"/>
+        <path d="M197 470L402 484" stroke-linecap="round"/>
+      </g>
+      <g fill="#331307"><circle cx="105" cy="412" r="8"/><circle cx="156" cy="443" r="8"/></g>
+      <use href="#monogram" fill="#56210c" transform="translate(458 401) scale(5) skewY(-11)"/>
+    </g>
+    <g id="zipper">
+      <g transform="rotate(34 380 335)">
+        <path d="M50 115H305L342 565H50Z M710 115H455L418 565H710Z" stroke="#411a08" stroke-width="6" fill="url(#hide)" filter="url(#grain)"/>
+        <path d="M332 113L368 560M428 113L392 560" stroke="#1d1612" stroke-width="46"/>
+        <path d="M355 113L378 560M405 113L382 560" stroke="url(#gold)" stroke-width="31" stroke-dasharray="12 8"/>
+        <path d="M290 113L326 560M470 113L434 560" stroke="#dda974" stroke-width="3" stroke-dasharray="10 7"/>
+        <g filter="url(#lift)">
+          <rect x="315" y="240" width="130" height="118" rx="42" fill="url(#gold)"/>
+          <rect x="350" y="294" width="60" height="174" rx="15" fill="#422108" stroke="url(#gold)" stroke-width="19"/>
+          <use href="#monogram" transform="translate(305 384) scale(3.7)" fill="#d39a56"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+</svg>
+<main>
+  <section class="block wrap" id="atelier">
+    <div class="head">
+      <div>
+        <div class="index small">01 / Мастерская</div>
+        <h2>Два дела одного мастера</h2>
+      </div>
+      <p>«Друзья зовут меня Конан. Я Сергей. В этой мастерской я шью новые вещи и возвращаю в строй те, с которыми вы не хотите расставаться».</p>
+    </div>
+    <div class="pair">
+      <article class="service">
+        <svg viewBox="0 0 450 184" aria-hidden="true"><use href="#wallet" transform="translate(-84 -154) scale(.85)"/></svg>
+        <div>
+          <span class="small">Bespoke leather goods</span>
+          <h3>Пошив из натуральной кожи на заказ</h3>
+          <p>Сумки под размер ноутбука, кошельки, портмоне и картхолдеры под ваши карты. Ремни по мерке и обувь ручной работы с примеркой.</p>
+          <a class="link" href="#collection">Выбрать изделие <svg class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="service" id="repair">
+        <svg viewBox="0 0 450 184" aria-hidden="true"><use href="#zipper" transform="translate(-48 -134) scale(.72)"/></svg>
+        <div>
+          <span class="small">Leather Care &amp; Repair Atelier</span>
+          <h3>Честный ремонт обуви и кожгалантереи</h3>
+          <p>Замена молний и набоек, профилактика подошвы, прошивка сапог, реставрация кожи и фурнитуры. Сначала осмотр и согласование цены.</p>
+          <button class="link" data-detail="4">Оценить ремонт <svg class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="block wrap" id="collection">
+    <div class="head">
+      <div>
+        <div class="index small">02 / Витрина</div>
+        <h2>Из мастерской</h2>
+      </div>
+      <p>Цены и сроки для ориентира. Выберите модель, чтобы узнать, какие мерки и фотографии понадобятся Сергею.</p>
+    </div>
+    <div class="products">
+      <button data-detail="0" class="product">
+        <span class="plate"><svg viewBox="0 0 760 670"><use href="#tote"/></svg></span>
+        <strong>Сумка-тоут «Форма»</strong>
+        <span>от 19 000 ₽</span>
+      </button>
+      <button data-detail="1" class="product">
+        <span class="plate"><svg viewBox="0 0 760 670"><use href="#wallet"/></svg></span>
+        <strong>Картхолдер «Слой»</strong>
+        <span>от 3 200 ₽</span>
+      </button>
+      <button data-detail="2" class="product">
+        <span class="plate"><svg viewBox="0 0 760 670"><use href="#boot"/></svg></span>
+        <strong>Челси «Север»</strong>
+        <span>от 32 000 ₽</span>
+      </button>
+      <button data-detail="3" class="product">
+        <span class="plate"><svg viewBox="0 0 760 670"><use href="#belt"/></svg></span>
+        <strong>Ремень «Линия»</strong>
+        <span>от 4 800 ₽</span>
+      </button>
+    </div>
+    <button class="repair-row" data-detail="4">
+      <svg viewBox="0 0 760 670" aria-hidden="true"><use href="#zipper"/></svg>
+      <strong>Ремонт обуви и сумок</strong>
+      <span>от 700 ₽</span>
+      <svg class="icon" viewBox="0 0 24 24"><use href="#up"/></svg>
+    </button>
+  </section>
+  <section class="block dark" id="process">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="index small">03 / Процесс</div>
+          <h2>Ремесло в деталях</h2>
+        </div>
+        <p>От первого сгиба кожи до личного клейма. Четыре момента, в которых видна рука мастера.</p>
+      </div>
+      <div class="steps">
+        <article>
+          <svg viewBox="0 0 220 140" aria-hidden="true">
+            <path d="M32 85L138 33L191 65L85 119Z" fill="#734123"/>
+            <path d="M32 72L138 20L191 52L85 106Z" fill="#ac6234"/>
+            <path d="M32 59L138 7L191 39L85 93Z" fill="url(#hide)"/>
+            <path d="M56 47Q109 33 112 74M76 40Q125 35 125 68M32 59Q72 83 86 92" opacity=".55"/>
+          </svg>
+          <h3>01 &nbsp; Отбор кожи</h3>
+          <p>Сгибаю лист на свету, ищу рыхлые места. Для ручек оставляю плотный участок вдоль хребта.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 220 140" aria-hidden="true">
+            <path d="M24 92L146 27L200 62L78 128Z" fill="url(#hide)"/>
+            <path d="M36 92L145 34" stroke-dasharray="8 4" stroke-width="2.6"/>
+            <path d="M103 56L78 7M135 43L172 4" stroke-width="3"/>
+            <path d="M77 7C22 22 93 54 34 90M170 4Q215 16 179 32" stroke="#d8ad71"/>
+            <path d="M100 100L176 59" stroke-dasharray="3 4"/>
+          </svg>
+          <h3>02 &nbsp; Раскрой и шов</h3>
+          <p>Переношу лекало и режу по контуру. Седельный шов веду двумя иглами с вощёной нитью.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 220 140" aria-hidden="true">
+            <path d="M23 97L150 45L193 64V80L67 132L23 111Z" fill="#592d19"/>
+            <path d="M23 97L150 45L193 64L67 116Z" fill="url(#hide)"/>
+            <path d="M67 124L193 72M62 109L185 59" stroke-dasharray="5 3"/>
+            <g transform="translate(70 13) rotate(-33)">
+              <path d="M0 0Q12 -7 22 0L22 53Q9 56 22 60V70Q9 74 22 78V88Q12 104 0 88V78Q12 74 0 70V60Q12 56 0 53Z" fill="url(#strap)"/>
+            </g>
+          </svg>
+          <h3>03 &nbsp; Урез</h3>
+          <p>Снимаю фаску, шлифую и полирую срез. Провожу по краю пальцем, чтобы найти заусенцы.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 220 140" aria-hidden="true">
+            <path d="M36 106L97 73L178 99L117 133Z" fill="url(#hide)"/>
+            <use href="#stamp" transform="matrix(1.55 .52 -1.9 1 107.2 103.4) scale(.69) translate(-23 -19)" fill="#461a06" stroke="none"/>
+            <path d="M54 46L105 20L165 39V59L114 87L54 66Z" fill="url(#gold)"/>
+            <path d="M54 46L114 66L165 39M114 66V87" stroke="#62401d"/>
+            <path d="M98 0V40Q110 51 120 40V0" fill="url(#gold)"/>
+          </svg>
+          <h3>04 &nbsp; Клеймо</h3>
+          <p>Проверяю нагрев на обрезке той же кожи. Один прижим горячего латунного клише оставляет на коже силуэт оленя и подпись KÓNAN.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="block wrap" id="cliche">
+    <div class="head">
+      <div>
+        <div class="index small">04 / Латунное клише</div>
+        <h2>Примерить клише на коже</h2>
+      </div>
+      <p>Выберите кожу и способ тиснения. В режиме «Латунь» можно рассмотреть зеркальную рабочую сторону штампа.</p>
+    </div>
+    <div class="bench">
+      <figure id="stage" data-leather="cognac" data-mode="hot">
+        <svg class="texture" width="100%" height="100%" aria-hidden="true">
+          <defs>
+            <filter id="pores" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+              <feTurbulence type="fractalNoise" baseFrequency=".23 .35" numOctaves="4" seed="28" stitchTiles="stitch"/>
+              <feDiffuseLighting surfaceScale="2.8" diffuseConstant="1.1" lighting-color="#ffffff">
+                <feDistantLight azimuth="225" elevation="34"/>
+              </feDiffuseLighting>
+            </filter>
+            <pattern id="grain-tile" width="236" height="236" patternUnits="userSpaceOnUse">
+              <rect width="236" height="236" filter="url(#pores)"/>
+            </pattern>
+            <filter id="recess" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+              <feGaussianBlur in="SourceAlpha" stdDeviation=".095" result="blurred"/>
+              <feOffset dx=".09" dy=".15" result="shade"/>
+              <feComposite in="SourceAlpha" in2="shade" operator="out" result="inside"/>
+              <feFlood flood-color="#0a0300" flood-opacity=".92"/>
+              <feComposite in2="inside" operator="in" result="shadow"/>
+              <feOffset in="blurred" dy=".12" result="rim"/>
+              <feFlood flood-color="#fff0cd" flood-opacity=".69"/>
+              <feComposite in2="rim" operator="in"/>
+              <feComposite in2="SourceAlpha" operator="out" result="light"/>
+              <feMerge>
+                <feMergeNode in="light"/>
+                <feMergeNode in="SourceGraphic"/>
+                <feMergeNode in="shadow"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grain-tile)"/>
+        </svg>
+        <div class="imprint">
+          <svg viewBox="0 0 46 38" aria-hidden="true">
+            <g class="relief">
+              <use href="#stamp" x="-.16" y=".33" fill="#66400e"/>
+              <use href="#stamp" x="-.08" y=".18" fill="#84551b"/>
+              <use href="#stamp" x=".04" y="-.06" fill="#fff2b7"/>
+            </g>
+            <use href="#stamp" class="surface"/>
+          </svg>
+        </div>
+        <figcaption class="small" aria-live="polite" id="material-label">Коньячная седельная · Горячее тиснение</figcaption>
+      </figure>
+      <div class="settings">
+        <fieldset>
+          <legend>Кожа</legend>
+          <div class="leathers">
+            <button data-leather="cognac" aria-pressed="true"><i></i>Коньячная седельная</button>
+            <button data-leather="chrome" aria-pressed="false"><i></i>Чёрный хром</button>
+            <button data-leather="natural" aria-pressed="false"><i></i>Неокрашенная растишка Veg-Tan</button>
+            <button data-leather="wine" aria-pressed="false"><i></i>Кордован / бордо</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Режим</legend>
+          <div class="modes">
+            <button data-mode="hot" aria-pressed="true">Горячее слепое</button>
+            <button data-mode="foil" aria-pressed="false">Золотая фольга</button>
+            <button data-mode="cold" aria-pressed="false">Холодный пресс</button>
+            <button data-mode="brass" aria-pressed="false">Латунь</button>
+          </div>
+        </fieldset>
+        <p id="effect" aria-live="polite">Blind Deboss. От нагрева кожа темнеет в глубине оттиска. По нижнему краю проходит узкий светлый блик.</p>
+      </div>
+    </div>
+    <article class="passport">
+      <div>
+        <div class="index small">KÓNAN / 05 &nbsp; · &nbsp; 1:1</div>
+        <h3>Паспорт заказа клише</h3>
+        <p>SVG в ориентации оттиска. Чёрное — выступающий рельеф. Для рабочей стороны отразить по горизонтали один раз.</p>
+        <a id="drawing" class="action" href="./cliche/cliche-v5-nordic.svg" download="cliche-v5-nordic.svg">
+          <svg class="icon" viewBox="0 0 24 24"><use href="#download"/></svg>
+          Скачать готовый чертёж клише (.SVG 1:1 для ЧПУ)
+        </a>
+      </div>
+      <div>
+        <dl id="specs">
+          <div><dt>Материал</dt><dd>Латунь ЛС59-1</dd></div>
+          <div><dt>Клеймо</dt><dd>Скульптурный тотемный экслибрис</dd></div>
+          <div><dt>Размер плиты</dt><dd>46 × 38 мм</dd></div>
+          <div><dt>Толщина плиты</dt><dd>10 мм</dd></div>
+          <div><dt>Глубина гравировки</dt><dd>2,8 мм</dd></div>
+          <div><dt>Угол гравёра</dt><dd>35°</dd></div>
+          <div><dt>Резьба сзади</dt><dd>М8 по центру</dd></div>
+          <div><dt>Крепление</dt><dd>Паяльник 100 Вт / ручной пресс</dd></div>
+        </dl>
+        <button class="link" id="copy-spec"><svg class="icon" viewBox="0 0 24 24"><use href="#copy"/></svg>Скопировать текст заказа для гравёра</button>
+      </div>
+      <p id="machining">Перед резкой проверьте траекторию в CAM. При полном угле 35° на глубине 2,8 мм ширина идеального конуса около 1,77 мм. Узкие просветы потребуют локального уменьшения глубины или другого инструмента. Согласуйте с мастером пробный оттиск.</p>
+    </article>
+  </section>
+  <section class="block wrap" id="identity">
+    <div class="head">
+      <div>
+        <div class="index small">05 / Брендбук</div>
+        <h2>Система логотипа</h2>
+      </div>
+      <p>Два среза образуют букву K. Над O остался след шорного ножа. На клейме над подписью изображён северный олень. По краю арки идёт седельный шов.</p>
+    </div>
+    <div class="triptych marks">
+      <figure>
+        <div>
+          <svg viewBox="0 0 200 70" aria-label="Основная надпись KÓNAN Leather Studio" role="img">
+            <use href="#word" transform="translate(-2 -47) scale(5)"/>
+            <use href="#blade" transform="translate(-2 -47) scale(5)" fill="#b97746"/>
+            <text x="100" y="65" text-anchor="middle" font-size="9" letter-spacing="4">LEATHER STUDIO</text>
+          </svg>
+        </div>
+        <figcaption>01 &nbsp; Основная вывеска</figcaption>
+      </figure>
+      <figure>
+        <div>
+          <svg viewBox="0 0 46 38" role="img" aria-label="Тотемный экслибрис с оленем и надписью KÓNAN Leather Studio"><use href="#stamp"/></svg>
+        </div>
+        <figcaption>02 &nbsp; Клеймо 46 × 38 мм</figcaption>
+      </figure>
+      <figure>
+        <div>
+          <svg viewBox="16.15 3.65 7.9 6.95" role="img" aria-label="Монограмма K"><use href="#monogram"/></svg>
+        </div>
+        <figcaption>03 &nbsp; Монограмма для пуллера</figcaption>
+      </figure>
+    </div>
+    <div class="subhead">
+      <h3>Кожа и металл</h3>
+      <p>Нажмите на оттенок, чтобы скопировать HEX.</p>
+    </div>
+    <div class="palette">
+      <button style="--chip:#111213"><span>Антрацит</span><b>#111213</b></button>
+      <button style="--chip:#F3F1EC"><span>Тёплый камень</span><b>#F3F1EC</b></button>
+      <button style="--chip:#B97746"><span>Карамельная кожа</span><b>#B97746</b></button>
+      <button style="--chip:#7A7D82"><span>Матовая сталь</span><b>#7A7D82</b></button>
+      <button style="--chip:#DFD8CC"><span>Тёплый песок</span><b>#DFD8CC</b></button>
+    </div>
+    <div class="subhead"><h3>Шрифтовая пара</h3></div>
+    <div class="pair type">
+      <article>
+        <h4 class="small">Manrope / Заголовки</h4>
+        <div>Чистая форма</div>
+        <p>Аа Бб Вв Гг Дд Ее Ёё Жж Зз &nbsp; · &nbsp; 0123456789</p>
+      </article>
+      <article>
+        <h4 class="small">Inter / Текст и цена</h4>
+        <div>19 000 ₽</div>
+        <p>Сумка-тоут из плотной седельной кожи. Внутри карман для телефона и латунный карабин для ключей.</p>
+      </article>
+    </div>
+    <div class="subhead"><h3>Стиль в мастерской</h3></div>
+    <div class="triptych scenes">
+      <figure>
+        <div class="hang">
+          <svg viewBox="0 0 320 300" aria-label="Кожаная бирка на ремешке" role="img">
+            <g transform="rotate(-14 160 150)" filter="url(#lift)">
+              <path d="M52 104L98 44H222L268 104V254H52Z" fill="url(#hide)" stroke="#431e0d" stroke-width="4" filter="url(#grain)"/>
+              <path d="M63 108L104 55H216L257 108V243H63Z" stroke="#e6aa70" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+              <circle cx="160" cy="85" r="15" stroke="url(#gold)" stroke-width="7" fill="#28180e"/>
+              <path d="M117 -37Q118 61 160 86Q187 61 196 -47" stroke="#3a1d0c" stroke-width="12" fill="none"/>
+              <use href="#stamp" transform="translate(84.1 110) scale(3.3)" fill="#622e14" filter="url(#recess)"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption>Бирка на сумку</figcaption>
+      </figure>
+      <figure>
+        <div class="paper">
+          <div class="ticket">
+            <svg viewBox="4 10.65 32.7 8.8" aria-hidden="true"><use href="#nameplate"/></svg>
+            <span>Leather Care &amp; Repair</span>
+            <strong>Приём в ремонт</strong>
+            <span>№ 0047 &nbsp; / &nbsp; Ботинки челси</span>
+            <span>Замена набоек · 1 пара</span>
+            <span>Мастер &nbsp; ___________ &nbsp; Сергей</span>
+          </div>
+        </div>
+        <figcaption>Квитанция на приём обуви</figcaption>
+      </figure>
+      <figure>
+        <div class="street">
+          <div class="sign">
+            <svg viewBox="4 10.65 32.7 8.8" aria-label="KÓNAN" role="img"><use href="#nameplate"/></svg>
+            <span>LEATHER STUDIO</span>
+          </div>
+        </div>
+        <figcaption>Вывеска у входа</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer class="block dark" id="contacts">
+  <div class="wrap">
+    <div class="index small">06 / Контакты</div>
+    <h2>Обсудим вашу вещь?</h2>
+    <div class="pair contact">
+      <div>
+        <h3>Сергей «Конан»</h3>
+        <p id="address"></p>
+        <p>Для заказа напишите, что хотите носить и какие размеры важны. Для ремонта приложите общий вид и крупный план повреждения.</p>
+      </div>
+      <div>
+        <div id="channels"></div>
+        <p id="contact-info"></p>
+      </div>
+    </div>
+    <div class="end"><span class="small">KÓNAN Leather Studio</span><a class="link" href="#top">Наверх ↑</a></div>
+  </div>
+</footer>
+<dialog id="detail" aria-labelledby="detail-title">
+  <button class="round close" aria-label="Закрыть"><svg class="icon" viewBox="0 0 24 24"><use href="#plus"/></svg></button>
+  <div class="dialog-art"><svg viewBox="0 0 760 670" aria-hidden="true"><use id="detail-image" href="#tote"/></svg></div>
+  <div class="cut-view">
+    <button class="link" id="cut" aria-pressed="false">Схема раскроя</button>
+    <p hidden id="cut-info"></p>
+  </div>
+  <div class="dialog-copy">
+    <div class="index small" id="detail-cost"></div>
+    <h3 id="detail-title">Сумка-тоут «Форма»</h3>
+    <p id="detail-text"></p>
+    <div class="ctas">
+      <a class="action" href="#contacts">Связаться с Сергеем <svg class="icon" viewBox="0 0 24 24"><use href="#up"/></svg></a>
+      <button id="request" class="link">Скопировать заявку</button>
+    </div>
+  </div>
+</dialog>
+<dialog id="manual" aria-labelledby="manual-title">
+  <h3 id="manual-title">Выделите и скопируйте текст</h3>
+  <textarea readonly aria-label="Текст для копирования" rows="9"></textarea>
+  <form method="dialog"><button class="action">Закрыть</button></form>
+</dialog>
+<div role="status" id="toast"></div>
+<script>
+'use strict';
+
+// Единственное место для контактов. Номера вводятся с кодом страны, Telegram — без @.
+const studio = {
+  address: 'Адрес мастерской уточняется',
+  phone: '',
+  whatsapp: '',
+  telegram: ''
+};
+
+const one = selector => document.querySelector(selector);
+const all = selector => [...document.querySelectorAll(selector)];
+const rail = one('.rail');
+function revealCurrent() {
+  rail.scrollLeft = rail.scrollWidth;
+}
+revealCurrent();
+window.addEventListener('resize', revealCurrent);
+const menu = one('#menu');
+function setMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  one('#sections').classList.toggle('shown', open);
+}
+menu.onclick = () => setMenu(menu.getAttribute('aria-expanded') !== 'true');
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') setMenu(false);
+});
+
+const toast = one('#toast');
+let toastTimer;
+function notify(message) {
+  (one('dialog[open]') || document.body).append(toast);
+  toast.textContent = message;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 3100);
+}
+
+async function copyText(value, message) {
+  try {
+    await navigator.clipboard.writeText(value);
+  } catch {
+    const field = document.createElement('textarea');
+    const previousFocus = document.activeElement;
+    field.value = value;
+    field.style.cssText = 'position:fixed;left:0;top:0;opacity:0';
+    (one('dialog[open]') || document.body).append(field);
+    field.select();
+    let success = false;
+    try {
+      success = document.execCommand('copy');
+    } catch {
+      success = false;
+    }
+    field.remove();
+    previousFocus?.focus({preventScroll:true});
+    if (!success) {
+      const box = one('#manual');
+      const area = box.querySelector('textarea');
+      area.value = value;
+      box.showModal();
+      area.select();
+      return;
+    }
+  }
+  notify(message);
+}
+
+// Один источник описаний для витрины, первого экрана и заявки.
+const pieces = [
+  {
+    art:'tote', cut:'Стенки, дно, карманы, боковина и ручки.', time:'от 14 дней',
+    info:'Плотная седельная кожа, длинные ручки, внутренний карман и карабин для ключей. Укажите размеры ноутбука и удобную длину ручек.',
+    ask:'Хочу заказать сумку-тоут «Форма». Подскажите, какие оттенки кожи есть в мастерской и как определить длину ручек?'
+  },
+  {
+    art:'wallet', cut:'Основа из двух слоёв и накладные карманы.', time:'от 3 дней',
+    info:'Четыре кармана под карты и центральное отделение для сложенных купюр. Напишите, сколько карт вы носите и нужен ли карман для наличных.',
+    ask:'Интересует картхолдер «Слой». Можно подобрать цвет нити и оттиск?'
+  },
+  {
+    art:'boot', cut:'Союзка, берец, эластичная вставка и стелька.', time:'от 5 недель',
+    info:'Индивидуальная пара с эластичными вставками. Укажите привычный размер, сезон и город. Снятие мерок и примерку согласуем отдельно.',
+    ask:'Хочу сшить челси «Север» по мерке. Когда можно приехать на первую примерку?'
+  },
+  {
+    art:'belt', cut:'Полоса с прорезью под язычок и две шлёвки.', time:'от 5 дней',
+    info:'Цельная полоса кожи, съёмная пряжка из латуни. Измерьте старый ремень от основания язычка до рабочего отверстия и укажите ширину шлёвок.',
+    ask:'Хочу заказать ремень «Линия» по мерке. Какие есть варианты пряжек и ширины ремня?'
+  },
+  {
+    art:'zipper', time:'от 1 дня',
+    info:'Набойки от 700 ₽, профилактика от 1 500 ₽, замена молнии от 1 800 ₽. Пришлите фото вещи целиком, подошвы или подкладки и места повреждения с двух сторон.',
+    ask:'Нужна оценка ремонта. Могу прислать общий вид и фото повреждения. Сориентируйте, пожалуйста, по цене и срокам.'
+  }
+];
+const products = all('#collection [data-detail]');
+const titleOf = index => products[index].querySelector('strong').textContent;
+let activePiece = 0;
+let chosenPiece = 0;
+function move(step) {
+  activePiece = (activePiece + step + 4) % 4;
+  one('#piece').setAttribute('href', '#' + pieces[activePiece].art);
+  one('#piece-title').textContent = titleOf(activePiece);
+  one('#current').textContent = '0' + (activePiece + 1);
+  one('.progress i').style.width = ((activePiece + 1) * 25) + '%';
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    one('.hero-art').animate([{opacity:.35,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:340});
+  }
+}
+one('.prev').onclick = () => move(-1);
+one('.next').onclick = () => move(1);
+one('.gallery').onkeydown = event => {
+  if (event.key === 'ArrowRight') move(1);
+  if (event.key === 'ArrowLeft') move(-1);
+};
+
+const detail = one('#detail');
+function setCut(open) {
+  one('#cut').setAttribute('aria-pressed', String(open));
+  one('#cut').textContent = open ? 'Вернуться к изделию' : 'Схема раскроя';
+  one('#cut-info').hidden = !open;
+  one('#detail-image').setAttribute('href', (open ? '#cut-' : '#') + pieces[chosenPiece].art);
+}
+one('#cut').onclick = () => setCut(one('#cut-info').hidden);
+function showProduct(index) {
+  chosenPiece = index;
+  const item = pieces[index];
+  one('.cut-view').hidden = !item.cut;
+  one('#cut-info').textContent = (item.cut || '') + ' Схема без масштаба.';
+  setCut(false);
+  one('#detail-title').textContent = titleOf(index);
+
+  one('#detail-text').textContent = item.info;
+  one('#detail-cost').textContent = products[index].querySelector('span:last-of-type').textContent + ' / ' + item.time;
+  detail.showModal();
+  detail.scrollTop = 0;
+}
+all('[data-detail]').forEach(product => product.onclick = () => showProduct(Number(product.dataset.detail)));
+one('#piece-title').onclick = one('.hot').onclick = () => showProduct(activePiece);
+one('.close').onclick = one('#detail a').onclick = () => detail.close();
+one('#request').onclick = () => copyText('Сергей, здравствуйте! ' + pieces[chosenPiece].ask, 'Заявка скопирована');
+detail.addEventListener('click', event => {
+  if (event.target !== detail) return;
+  const rect = detail.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom) detail.close();
+});
+
+const stage = one('#stage');
+const effects = {
+  hot:['Горячее тиснение', one('#effect').textContent],
+  foil:['Золотая фольга','Металлическая фольга ловит свет на поверхности букв. Для неё особенно подходит гладкая кожа.'],
+  cold:['Холодный пресс','Пресс уплотняет волокна без нагрева. Цвет почти не меняется, рисунок читается по тени и блику.'],
+  brass:['Зеркальная латунь','Фрезерованный брусок со скошенными кромками. Рельеф развёрнут зеркально, чтобы на коже надпись читалась слева направо.']
+};
+function switchGroup(key) {
+  const options = all('.settings [data-' + key + ']');
+  for (const button of options) {
+    button.onclick = () => {
+      stage.dataset[key] = button.dataset[key];
+      options.forEach(option => option.setAttribute('aria-pressed', String(button === option)));
+      const leather = one('.leathers [aria-pressed="true"]').textContent;
+      const [label,description] = effects[stage.dataset.mode];
+      one('#material-label').textContent = leather + ' · ' + label;
+      one('#effect').textContent = description;
+    };
+  }
+}
+switchGroup('leather');
+switchGroup('mode');
+
+// При открытии через file:// браузер может проигнорировать download для соседнего файла.
+if (location.protocol === 'file:') {
+  const drawing = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  const contours = one('#stamp').cloneNode(true);
+  contours.removeAttribute('id');
+  contours.setAttribute('fill', '#000000');
+  drawing.setAttribute('viewBox', one('.imprint svg').getAttribute('viewBox'));
+  drawing.setAttribute('width', drawing.viewBox.baseVal.width + 'mm');
+  drawing.setAttribute('height', drawing.viewBox.baseVal.height + 'mm');
+  drawing.append(contours);
+  const xml = new XMLSerializer().serializeToString(drawing);
+  one('#drawing').href = URL.createObjectURL(new Blob([xml], {type: 'image/svg+xml'}));
+}
+
+one('#copy-spec').onclick = () => {
+  const specs = all('#specs div').map(row => row.firstElementChild.textContent + ' — ' + row.lastElementChild.textContent);
+  const order = [
+    'Заказ на фрезеровку клише KÓNAN для тиснения кожи. Файл cliche-v5-nordic.svg, масштаб 1:1, без изменения размеров.',
+    ...specs,
+    one('.passport p').textContent,
+    one('#machining').textContent
+  ].join('\n');
+  copyText(order,'Текст заказа скопирован');
+};
+
+all('.palette button').forEach(button => {
+  const hex = button.querySelector('b').textContent;
+  button.onclick = () => copyText(hex, 'Скопировано ' + hex);
+});
+
+one('#address').textContent = studio.address;
+const phone = studio.phone.replace(/\D/g,'');
+const wa = studio.whatsapp.replace(/\D/g,'');
+const channels = [
+  ['Telegram',studio.telegram && 'https://t.me/' + studio.telegram.replace(/^@/,'')],
+  ['WhatsApp',wa && 'https://wa.me/' + wa],
+  [studio.phone || 'Телефон',phone && 'tel:+' + phone]
+];
+for (const [title,url] of channels) {
+  const channel = document.createElement(url ? 'a' : 'div');
+  const label = document.createElement('span');
+  label.textContent = url ? '↗' : 'Уточняется';
+  if (url) channel.href = url;
+  channel.append(title,label);
+  one('#channels').append(channel);
+}
+one('#contact-info').textContent = channels.some(entry => entry[1])
+  ? 'Время визита согласуйте с мастером заранее.'
+  : 'Контакты ещё не добавлены. В карточке изделия можно скопировать заявку и передать её Сергею лично.';
+</script>
+</body>
+</html>
