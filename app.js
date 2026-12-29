@@ -1,292 +1,307 @@
-// Укажите ник без @ и номер с кодом страны. Пустой whatsapp использует phone.
+// Telegram — имя без @. Телефон — с кодом страны. Пустые поля скрыты.
 const MASTER_CONTACTS = {
-  telegram: '',
   phone: '',
-  whatsapp: ''
+  telegram: '',
+  address: ''
 };
 
-const works = window.KONAN_WORKS;
-const byNumber = new Map(works.map(work => [work.num, work]));
 const $ = selector => document.querySelector(selector);
 const $$ = selector => Array.from(document.querySelectorAll(selector));
-const pad = (n, size=2) => String(n).padStart(size,'0');
 const icon = name => `<svg class="icon" aria-hidden="true"><use href="#${name}"/></svg>`;
-const wrap = (i, length) => (i + length) % length;
+const pad = number => String(number).padStart(2,'0');
+const wrap = (i,n) => (i+n)%n;
 
-function setTheme(light) {
-  document.documentElement.classList.toggle('light', light);
-  $('#theme').setAttribute('aria-checked', light);
-  $('#mode').textContent = light ? 'Светлая шкала' : 'Ночной визир';
-  $('meta[name="theme-color"]').content = light ? '#efece4' : '#0e0f12';
-  try {localStorage.setItem('konan-scale', light ? 'light' : 'dark')} catch {}
+function theme(dark) {
+  document.documentElement.classList.toggle('dark',dark);
+  $('#theme').setAttribute('aria-pressed',dark);
+  $('#theme span').textContent = dark ? 'Вечерний графит' : 'Кремовая эмаль';
+  $('#theme use').setAttribute('href',dark ? '#moon' : '#sun');
+  $('meta[name=theme-color]').content = dark ? '#292623' : '#ede3cc';
 }
-try {if (localStorage.getItem('konan-scale') === 'light') setTheme(true)} catch {}
-$('#theme').onclick = () => setTheme(!document.documentElement.classList.contains('light'));
-function toggleMenu(open) {
-  $('#menu').setAttribute('aria-expanded', open);
-  $('#nav').classList.toggle('open', open);
+$('#theme').onclick = () => theme(!document.documentElement.classList.contains('dark'));
+function menu(open) {
+  $('#nav').classList.toggle('open',open);
+  $('#menu').setAttribute('aria-expanded',open);
 }
-$('#menu').onclick = () => toggleMenu(!$('#nav').classList.contains('open'));
-document.addEventListener('click', e => { if (!e.target.closest('#menu')) toggleMenu(false) });
+$('#menu').onclick = () => menu(!$('#nav').classList.contains('open'));
+document.addEventListener('click',event => {
+  if (!event.target.closest('#menu')) menu(false);
+});
+document.addEventListener('keydown',e => { if (e.key==='Escape') menu(false) });
 
-// Деления лимба и неподвижные риски на стекле
-const dial = $('#dial');
-let ticks = '', degrees = '';
-for (let i=0; i<180; i++) {
-  const angle = 2*i;
-  const major = i%15===0, mid = i%5===0;
-  const color = i%45===0 ? 'var(--red)' : mid ? 'var(--ink)' : 'var(--metal)';
-  ticks += `<path transform="rotate(${angle})" d="M0 -220v-${major?(i%90===45?14:20):mid?15:7}" stroke="${color}" stroke-width="${major?2.2:mid?1.6:1}"/>`;
-  if (major) {
-    const rad = angle*Math.PI/180;
-    degrees += `<text text-anchor="middle" x="${252*Math.sin(rad)}" y="${4-249*Math.cos(rad)}">${pad(angle,3)}°</text>`;
+// Отсчёт длины начинается внизу, поэтому верхняя надпись не попадает на стык пути.
+function cushion(x,y) {
+  const u=x*.78,v=y*.78;
+  return `M0 ${y} C${-u} ${y} ${-x} ${v} ${-x} 0 S${-u} ${-y} 0 ${-y} ${x} ${-v} ${x} 0 ${u} ${y} 0 ${y}Z`;
+}
+function printDial(){
+  const track=$('#track');
+  track.innerHTML = `<path id="letter-line" d="${cushion(203,212)}" fill="none"/>
+    <g stroke="currentColor" stroke-width="2.5" fill="none">
+      <path id="outside" d="${cushion(195,204)}"/>
+      <path id="inside" d="${cushion(183,192)}"/>
+    </g>`;
+  const outer=$('#outside'), inner=$('#inside');
+  const length=outer.getTotalLength();
+  const marks=[];
+  for(let i=0;i<12;i++){
+    const l=length*((i+6)%12)/12;
+    const a=outer.getPointAtLength(l);
+    const b=inner.getPointAtLength(inner.getTotalLength()*((i+6)%12)/12);
+    const theta=Math.atan2(a.y-b.y,a.x-b.x);
+    const x=b.x-19*Math.cos(theta),y=b.y-19*Math.sin(theta);
+    marks.push(`<path d="M${a.x} ${a.y}L${b.x} ${b.y}" stroke="currentColor" stroke-width="3.2"/>
+      <text x="${x}" y="${y+7.5}" class="digit">${pad(5*i)}</text>`);
+  }
+  const words=['ПОРТМОНЕ','ОБУВЬ','РЕМОНТ','СУМКИ','РУЧНОЙ ШОВ','РЮКЗАКИ','КОЖА','АТЕЛЬЕ','ПОШИВ'];
+  const offsets=[15.2,24.75,33.2,41.3,50,58.7,66.8,75.25,84.8];
+  words.forEach((word,i) => marks.push(`<text class="dial-word"><textPath href="#letter-line" startOffset="${offsets[i]}%">${word}</textPath></text>`));
+  track.insertAdjacentHTML('beforeend',marks.join(''));
+}
+printDial();
+function setTime(){
+  const now=new Date();
+  const minutes=now.getMinutes()+now.getSeconds()/60+now.getMilliseconds()/60000;
+  $('#minute').setAttribute('transform',`rotate(${minutes*6})`);
+  $('#hour').setAttribute('transform',`rotate(${(now.getHours()%12+minutes/60)*30})`);
+  $('#watch').setAttribute('aria-label',`Местное время ${pad(now.getHours())}:${pad(now.getMinutes())}`);
+}
+setTime();
+setInterval(setTime,250);
+document.addEventListener('visibilitychange',setTime);
+$$('.rail').forEach(rail=>rail.innerHTML=[0,5,10,15,20].map(n=>`<i>${pad(n)}</i>`).join(''));
+
+// Один и тот же набор фотографий используется в каталоге, на витрине и в просмотрщике.
+const works=window.KONAN_WORKS;
+const byNumber=new Map(works.map(item=>[item.num,item]));
+const showcase=[7,19,6,34,11].map(n=>byNumber.get(n));
+const featured=[8,82,34,65,3,23,7,16,40,57,30,11,86,17,5,53,2,77,54,72,37,75,47,87].map(n=>byNumber.get(n));
+const groups=new Map();
+for(const item of works) {
+  if (!groups.has(item.group_key)) groups.set(item.group_key,[]);
+  groups.get(item.group_key).push(item);
+}
+for(const group of groups.values()) group.sort((a,b)=>b.featured_score-a.featured_score);
+const anglesFor=work=>groups.get(work.group_key);
+const categories={
+  featured:'Избранное',bags:'Сумки и шопперы',rugby:'Сумки-мячи',backpacks:'Рюкзаки и кофры',
+  wallets:'Кошельки и детали',workshop:'За верстаком',all:'Все'
+};
+let category='featured', grouped=true;
+function collection(key) {
+  if (key==='featured') return grouped ? featured : featured.flatMap(anglesFor);
+  const items=key==='all' ? works : works.filter(w=>w.category===key);
+  if (!grouped) return items;
+  const best=new Map();
+  for(const work of items) {
+    if (!best.has(work.group_key) || best.get(work.group_key).featured_score<work.featured_score) best.set(work.group_key,work);
+  }
+  return [...best.values()].sort((a,b)=>b.featured_score-a.featured_score);
+}
+function updateFilters() {
+  $$('#mode button').forEach(btn=>btn.setAttribute('aria-pressed',grouped===(btn.dataset.mode==='group')));
+  for(const button of $$('#filters button')){
+    const key=button.dataset.category;
+    button.setAttribute('aria-pressed',key===category);
+    button.innerHTML = key==='all' ? `Все ${works.length} фото` : `${categories[key]} <i>${pad(collection(key).length)}</i>`;
   }
 }
-dial.innerHTML = `<circle r="267" opacity=".61"/><circle r="218"/><g id="ticks">${ticks}</g>${degrees}`;
-let axis = '<path d="M0 -200v50" stroke="#ef3831" stroke-width="1.6"/>';
-for (let n=0; n<5; n++) {
-  const width=n%2?4:8;
-  axis+=`<path d="M-${width} -${188-n*7}h${2*width}" stroke="#fff" opacity=".83"/>`;
+Object.keys(categories).forEach(key=>{
+  const button=document.createElement('button');
+  button.dataset.category=key;
+  button.onclick=()=>{
+    category=key;
+    if (key==='all') grouped=false;
+    render();
+  };
+  $('#filters').append(button);
+});
+$$('#mode button').forEach(button=>button.onclick=()=>{
+  grouped=button.dataset.mode==='group';
+  render();
+});
+function angleLabel(n) {
+  return n+' '+(n===1?'ракурс':n<=4?'ракурса':'ракурсов');
 }
-$('#reticle').innerHTML = [0,90,180,270].map(angle=>`<g transform="rotate(${angle})">${axis}</g>`).join('');
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-const tickRing = $('#ticks');
-let lastAngle = 0, animating = false;
-function trackScroll(){
-  const target = reduced.matches ? 0 : Math.min(scrollY,950)*.023;
-  lastAngle += (target-lastAngle)*.092;
-  animating = Math.abs(lastAngle-target) > .005;
-  if (!animating) lastAngle=target;
-  tickRing.setAttribute('transform',`rotate(${lastAngle})`);
-  if (animating) requestAnimationFrame(trackScroll);
-}
-window.addEventListener('scroll',()=>{if(!animating)trackScroll()}, {passive:true});
-for (const ruler of $$('.ruler')) {
-  ruler.innerHTML=Array.from({length:21},(_,i)=>`<span>${i*5}</span>`).join('');
-}
-
-// Один жест — один переход. Вертикальная прокрутка остаётся у браузера.
-function swipe(area, move) {
-  let origin;
-  area.addEventListener('touchstart',e=>{
-    origin = e.touches.length===1 ? e.touches[0] : null;
-  }, {passive:true});
-  area.addEventListener('touchend',e=>{
-    if(!origin) return;
-    const dx=e.changedTouches[0].clientX-origin.clientX;
-    const dy=e.changedTouches[0].clientY-origin.clientY;
-    if(Math.abs(dx)>42 && Math.abs(dx)>1.3*Math.abs(dy)){
-      if(e.cancelable) e.preventDefault();
-      move(dx<0?1:-1);
-    }
-    origin=null;
-  }, {passive:false});
-}
-
-const showcase = [
-  [34,'Бордовый рюкзак SCRUPUL'],
-  [82,'Сумка-мяч № 13'],
-  [7,'Оливковая сумка'],
-  [65,'Портмоне с патиной'],
-  [8,'Зелёная сумка'],
-  [23,'Сумка-мяч № 80']
-];
-let slide = 0;
-const positions = $('#positions');
-positions.innerHTML=showcase.map(([num,title],i)=>`<button aria-label="Кадр ${i+1}. ${title}"></button>`).join('');
-function showSlide(i){
-  slide=wrap(i,showcase.length);
-  const [num,title]=showcase[slide], work=byNumber.get(num);
-  const img=$('#lens img');
-  img.src=work.full;
-  img.alt=work.title;
-  $('#lens').setAttribute('aria-label','Открыть фото. '+work.title);
-  $('#caption').innerHTML=`<b>Кадр ${pad(slide+1)}</b><em>/</em>${title}`;
-  $$('#positions button').forEach((btn,j)=>btn.setAttribute('aria-current',slide===j));
-}
-showSlide(0);
-$$('#positions button').forEach((btn,i)=>btn.onclick=()=>showSlide(i));
-$('.frame-controls .prev').onclick=()=>showSlide(slide-1);
-$('.frame-controls .next').onclick=()=>showSlide(slide+1);
-$('#lens').onclick=()=>openViewer(byNumber.get(showcase[slide][0]),false);
-swipe($('#lens'),dir=>showSlide(slide+dir));
-
-// В избранном порядок задан вручную. Для остальных групп обложкой служит лучший кадр.
-const favorites = [82,8,34,65,7,17,3,30,23,40,86,57,16,53,75,2,81,11,76,87,77,47];
-const categories = [
-  ['favorite','Избранное'],['bags','Сумки и шопперы'],['rugby','Сумки-мячи (регби)'],
-  ['backpacks','Рюкзаки и кофры'],['wallets','Кошельки и детали'],['workshop','За верстаком'],['all','Все 89 фото']
-];
-function groupByItem(list) {
-  const map = new Map();
-  for (const work of list) {
-    if (!map.has(work.group_key)) map.set(work.group_key,[]);
-    map.get(work.group_key).push(work);
-  }
-  return map;
-}
-const groups=groupByItem(works);
-const groupOf=work=>groups.get(work.group_key);
-let filter='favorite', grouped=true;
-const catalog=$('#catalog');
-const photosIn=key=>key==='all' ? works : works.filter(w=>w.category===key);
-$('#filters').innerHTML=categories.map(([key,label])=>{
-  const count=key==='favorite'?favorites.length:photosIn(key).length;
-  const countMarkup=key==='all'?'':`<span>${count}</span>`;
-  return `<button data-filter="${key}" title="${count} ${key==='favorite'?'изделия':'фото'}">${key==='favorite'?'<b>★</b>':''}${label}${countMarkup}</button>`;
-}).join('');
-function getCards(){
-  if (filter==='favorite') {
-    const selected=favorites.map(num=>byNumber.get(num));
-    return selected.map(cover=>grouped ? [cover,...groupOf(cover).filter(w=>w!==cover)] : [cover]);
-  }
-  const photos=photosIn(filter);
-  if (!grouped) return photos.map(w=>[w]);
-  return Array.from(groupByItem(photos).values(), list=>list.sort((a,b)=>b.featured_score-a.featured_score));
-}
-function makeCard(list){
+function createCard(list,index){
+  const first=list[index], group=anglesFor(first);
   const card=document.createElement('article');
+  const multiple=grouped && group.length>1;
   card.className='card';
-  const n=list.length;
-  card.innerHTML=`<div class="card-window">
-    <button class="photo"><img loading="lazy" decoding="async" alt=""><span class="corners"></span></button>
-    ${n>1?`<span class="badge">${icon('stack')}${n} ${n<5?'ракурса':'ракурсов'}</span>
-      <div class="angles">
-        <button aria-label="Предыдущий ракурс" class="prev">${icon('arrow')}</button>
-        ${list.map((_,i)=>`<button class="dot" aria-label="Ракурс ${i+1}"></button>`).join('')}
-        <button aria-label="Следующий ракурс" class="next">${icon('arrow')}</button>
-      </div>`:''}
-  </div><div class="card-line"><span class="mono"></span><h3></h3></div>`;
-  const img=card.querySelector('img');
-  const dots=card.querySelectorAll('.dot');
-  let index=0;
-  function showAngle(i){
-    index=wrap(i,n);
-    const work=list[index];
-    img.src=work.thumb;
-    img.alt=work.title;
+  card.innerHTML=`<div class="picture">
+    <button class="open-photo"><img loading="lazy" decoding="async" alt=""></button>
+    ${multiple ? `<span class="count">${icon('stack')}${angleLabel(group.length)}</span>
+      <button class="round prev" aria-label="Предыдущий ракурс">${icon('arrow')}</button>
+      <button class="round next" aria-label="Следующий ракурс">${icon('arrow')}</button>` : ''}
+    </div><div class="card-title"><i>${pad((index+1)*5)}</i><h3></h3></div>`;
+  let current=first;
+  const photo=card.querySelector('img');
+  const open=card.querySelector('.open-photo');
+  function display(work) {
+    current=work;
+    photo.src=work.thumb;
+    photo.alt=work.title;
     card.querySelector('h3').textContent=work.title;
-    card.querySelector('.mono').textContent=pad(work.num,3);
-    dots.forEach((btn,j)=>btn.setAttribute('aria-current',index===j));
+    open.setAttribute('aria-label','Открыть — '+work.title);
   }
-  showAngle(0);
-  card.querySelector('.photo').onclick=()=>openViewer(list[index],n>1,n>1?list:null);
-  if(n>1) {
-    card.querySelector('.next').onclick=()=>showAngle(index+1);
-    card.querySelector('.prev').onclick=()=>showAngle(index-1);
-    dots.forEach((btn,i)=>btn.onclick=()=>showAngle(i));
-    swipe(card.querySelector('.photo'),dir=>showAngle(index+dir));
+  display(first);
+  open.onclick=()=>openViewer(list,index,current);
+  if(multiple){
+    const turn=step=>display(group[wrap(group.indexOf(current)+step,group.length)]);
+    card.querySelector('.prev').onclick=()=>turn(-1);
+    card.querySelector('.next').onclick=()=>turn(1);
   }
   return card;
 }
-function render(){
-  $$('[data-filter]').forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.filter===filter));
-  $$('[data-view]').forEach(btn=>btn.setAttribute('aria-pressed',(btn.dataset.view==='groups')===grouped));
-  catalog.replaceChildren(...getCards().map(makeCard));
+function render() {
+  updateFilters();
+  const list=collection(category);
+  $('#catalog').replaceChildren(...list.map((_,i)=>createCard(list,i)));
+  $('#results').textContent=`Показано ${list.length}`;
 }
-function chooseFilter(key){
-  filter=key;
-  if(key==='all') grouped=false;
-  if(key==='favorite') grouped=true;
-  render();
-}
-$$('[data-filter]').forEach(btn=>btn.onclick=()=>chooseFilter(btn.dataset.filter));
-$$('[data-view]').forEach(btn=>btn.onclick=()=>{
-  grouped=btn.dataset.view==='groups';
-  if (!grouped && filter==='favorite') filter='all';
-  render();
-});
 render();
-$('#bench-link').onclick=()=>{grouped=false;chooseFilter('workshop')};
-$('[data-photo]').onclick=()=>openViewer(byNumber.get(52),false);
+showcase.forEach((work,i)=>{
+  const button=document.createElement('button');
+  button.innerHTML=`<img src="${work.thumb}" alt="${work.title}"><i>${pad(5*(i+1))}</i><span>${icon('diag')}</span>`;
+  button.onclick=()=>openViewer(showcase,i,work);
+  $('.showcase').append(button);
+});
 
-// Лайтбокс. Номер кадра всегда относится к общему архиву.
+// Стрелки листают подборку, миниатюры и клавиши вверх/вниз — ракурсы.
 const viewer=$('#viewer');
-let current, anglesOnly, cardAngles;
-function availableAngles(){
-  return cardAngles?.includes(current) ? cardAngles : groupOf(current);
-}
-function paintViewer(){
-  const angles=availableAngles();
-  const inGroup=angles.indexOf(current)+1;
-  $('#full').src=current.full;
-  $('#full').alt=current.title;
-  $('#frame-title').textContent=current.title;
-  $('#detail').textContent=current.detail;
-  $('#counter').innerHTML=`<b>Кадр ${pad(current.num,3)}</b><em>/</em>${pad(works.length,3)}`;
-  $('[data-sequence="group"]').textContent=`Ракурсы ${inGroup} / ${angles.length}`;
-  $('.view-top .switch').hidden=angles.length===1;
-  $$('[data-sequence]').forEach(btn=>btn.setAttribute('aria-pressed',(btn.dataset.sequence==='group')===anglesOnly));
-}
-function openViewer(work, groupedView, angles){
-  cardAngles=angles;
-  current=work;
-  anglesOnly=groupedView;
-  paintViewer();
+let slides=[], slide=0, activePhoto;
+function openViewer(list,index,photo) {
+  slides=list;
+  slide=index;
+  viewer.classList.toggle('charcoal',document.documentElement.classList.contains('dark'));
+  viewerTheme();
+  showPhoto(photo);
   viewer.showModal();
+  document.body.classList.add('viewing');
+  $('#close-view').focus({preventScroll:true});
 }
-function go(dir){
-  const list=anglesOnly ? availableAngles() : works;
-  current=list[wrap(list.indexOf(current)+dir,list.length)];
-  paintViewer();
+function showPhoto(photo) {
+  activePhoto=photo;
+  $('#photo').src=photo.full;
+  $('#photo').alt=photo.title;
+  $('#photo-title').textContent=photo.title;
+  $('#detail').textContent=photo.detail;
+  $('#position').textContent=slides===showcase ? `Витрина  •  ${pad((slide+1)*5)} / 25` : `${pad(slide+1)} / ${pad(slides.length)}`;
+  const group=anglesFor(photo);
+  $('#angles').hidden=group.length<2;
+  $('#angles').replaceChildren();
+  if(group.length>1) group.forEach((work,index)=>{
+    const btn=document.createElement('button');
+    btn.innerHTML=`<img alt="${work.title}" src="${work.thumb}">`;
+    btn.setAttribute('aria-label','Ракурс '+(index+1));
+    btn.setAttribute('aria-pressed',photo===work);
+    btn.onclick=()=>{
+      if(!grouped && slides!==showcase && slides.includes(work)) slide=slides.indexOf(work);
+      showPhoto(work);
+      $('#angles').children[index].focus({preventScroll:true});
+    };
+    $('#angles').append(btn);
+  });
+  $$('.stage button').forEach(btn=>btn.hidden=slides.length<2);
 }
-$$('[data-sequence]').forEach(btn=>btn.onclick=()=>{
-  anglesOnly=btn.dataset.sequence==='group';
-  paintViewer();
-});
-$('#exit').onclick=()=>viewer.close();
-$('.view-stage .prev').onclick=()=>go(-1);
-$('.view-stage .next').onclick=()=>go(1);
-swipe($('.view-stage'),go);
-document.addEventListener('keydown',e=>{
-  if(e.key==='Escape') toggleMenu(false);
-  if(e.key!=='ArrowRight' && e.key!=='ArrowLeft') return;
-  const dir=e.key==='ArrowRight'?1:-1;
-  if(viewer.open) go(dir);
-  else if(e.target.closest('.instrument')) showSlide(slide+dir);
-});
+function move(step) {
+  slide=wrap(slide+step,slides.length);
+  showPhoto(slides[slide]);
+}
+$('.stage .prev').onclick=()=>move(-1);
+$('.stage .next').onclick=()=>move(1);
+$('#close-view').onclick=()=>viewer.close();
+viewer.onclose=()=>document.body.classList.remove('viewing');
+viewer.onclick=e=>{
+  if (e.target!==viewer) return;
+  const {left,top,right,bottom}=viewer.getBoundingClientRect();
+  if (e.clientX<left || e.clientX>right || e.clientY<top || e.clientY>bottom) viewer.close();
+};
+function viewerTheme(){
+  $('#shade-toggle use').setAttribute('href',viewer.classList.contains('charcoal')?'#sun':'#moon');
+}
+$('#shade-toggle').onclick=()=>{viewer.classList.toggle('charcoal');viewerTheme()};
+viewer.onkeydown=e=>{
+  if (!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)) return;
+  e.preventDefault();
+  if (e.key==='ArrowLeft' || e.key==='ArrowRight') move(e.key==='ArrowLeft'?-1:1);
+  else {
+    const group=anglesFor(activePhoto);
+    if(group.length>1) $('#angles').children[wrap(group.indexOf(activePhoto)+(e.key==='ArrowUp'?-1:1),group.length)].click();
+  }
+};
+let start;
+$('.stage').ontouchstart=e=>{start=e.touches.length===1 ? e.touches[0] : null};
+$('.stage').ontouchend=e=>{
+  if(!start) return;
+  const dx=e.changedTouches[0].clientX-start.clientX;
+  const dy=e.changedTouches[0].clientY-start.clientY;
+  if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)*1.5) move(dx<0?1:-1);
+  start=null;
+};
 
-// Варианты оттиска меняют только предпросмотр. Ссылка ведёт на исходник 1:1.
-const stamps = [
-  ['01-periscope','Лимб перископа','38 × 38','Круговая шкала на 72 деления с перекрестием визира.'],
-  ['02-vernier','Шкала нониуса','44 × 20','Узкая линейка для тиснения на кошельках и ремнях.'],
-  ['03-plate','Приборный шильдик','42 × 26','Восьмиугольный шильдик со стрелкой и дуговой шкалой.']
+const stamps=[
+  ['Кушон Ателье',40,44,'coussin','Двойная дорожка, стрелки и дуга с именем мастера.'],
+  ['Овальная шкала',44,24,'chemin','Вытянутый знак для кошельков, бирок и ремней.'],
+  ['Малый циферблат',36,36,'cadran','Круглая шкала с двенадцатью делениями.']
 ];
-$('#stamp-list').innerHTML=stamps.map(([slug,name,size,detail],i)=>{
-  const url='./cliche/cliche-'+slug+'.svg';
-  return `<article><div class="imprint"><img loading="lazy" src="${url}" alt="${name}"></div>
-  <h3><span class="mono">0${i+1} /</span> ${name}</h3><p>${detail}</p>
-  <div class="file"><span class="mono">${size} мм</span><a class="inline" href="${url}" download>${icon('download')} SVG 1:1</a></div></article>`;
-}).join('');
-if (location.protocol === 'file:') {
-  const offline = document.createElement('script');
-  offline.src = './cliche/offline.js';
-  document.head.append(offline);
-}
-$$('[data-tone]').forEach(btn=>btn.onclick=()=>{
-  $('#stamps').dataset.material=btn.dataset.tone;
-  $$('[data-tone]').forEach(option=>option.setAttribute('aria-pressed',option===btn));
+stamps.forEach(([title,w,h,file,description],index)=>{
+  const n=pad(index+1), url=`./cliche/cliche-${n}-${file}.svg`;
+  $('.stamps').insertAdjacentHTML('beforeend',`
+    <article>
+      <div class="sample" style="--w:${w}mm; --h:${h}mm">
+        <img loading="lazy" src="${url}" alt="Клише «${title}»">
+      </div>
+      <h3><i>${n}</i>${title}</h3>
+      <p>${description}</p>
+      <div><span>${w} × ${h} мм</span><a class="inline" href="${url}" download>Скачать SVG ${icon('download')}</a></div>
+    </article>`);
 });
+const materialNotes={
+  cream:'Красная краска на светлой матовой бирке.',
+  cognac:'Горячее слепое тиснение на коньячной коже.',
+  wine:'Горячее слепое тиснение на тёмно-бордовой коже.',
+  plan:'Размеры заданы в миллиметрах. Печатайте SVG в масштабе 100% без подгонки под страницу.'
+};
+$$('.materials button').forEach(btn=>btn.onclick=()=>{
+  const material=btn.dataset.material;
+  $$('.materials button').forEach(other=>other.setAttribute('aria-pressed',btn===other));
+  $('.stamps').dataset.surface=material;
+  $('#material-note').textContent=materialNotes[material];
+});
+$('.materials button').click();
 
-const number = MASTER_CONTACTS.phone.replace(/\D/g,'');
-const whatsapp = MASTER_CONTACTS.whatsapp.replace(/\D/g,'') || number;
-const handle = MASTER_CONTACTS.telegram.trim().replace(/^@/,'');
-const channels = [
-  ['Telegram',handle && 'https://t.me/'+encodeURIComponent(handle)],
-  ['WhatsApp',whatsapp && 'https://wa.me/'+whatsapp],
-  ['Телефон',number && 'tel:+'+number]
-];
-for (const [name,href] of channels){
-  const button=document.createElement(href?'a':'button');
-  button.className='btn';
-  button.textContent=name;
-  if(href) button.href=href;
-  else button.onclick=()=>$('#feedback').textContent=name+' пока не подключён к сайту.';
-  $('#channels').append(button);
+const {phone,telegram,address}=MASTER_CONTACTS;
+function channel(label,url){
+  const item=document.createElement(url?'a':'span');
+  item.textContent=label;
+  if(url) item.href=url;
+  $('#channels').append(item);
 }
-$('#send').onclick=()=>{
-  const message=encodeURIComponent('Здравствуйте, Сергей! Хочу обсудить заказ. Прикладываю фото или эскиз.');
-  const [telegram,wa]=channels;
-  if (telegram[1]||wa[1]) location.href=(telegram[1]||wa[1])+'?text='+message;
-  else $('#feedback').textContent='Приём фотографий пока недоступен. Контакты мастера ещё не указаны.';
+if(phone) channel(phone,'tel:'+phone.replace(/[^+\d]/g,''));
+if(telegram) channel('Telegram · @'+telegram.replace(/^@/,''),'https://t.me/'+telegram.replace(/^@/,''));
+if(address) channel(address);
+if(!phone && !telegram && !address) channel('Контакты мастерской пока не опубликованы.');
+$$('[data-service]').forEach(link=>link.onclick=()=>{
+  const input=$('#message');
+  if (!input.value || input.value===input.dataset.draft){
+    input.value=link.dataset.service==='Ремонт'?'Сергей, здравствуйте! Хочу обсудить ремонт. ':'Сергей, здравствуйте! Хочу заказать пошив. ';
+    input.dataset.draft=input.value;
+  }
+});
+$('#message').oninput=()=>$('#feedback').textContent='';
+$('#copy').onclick=async()=>{
+  const message=$('#message');
+  if(!message.value.trim()){
+    $('#feedback').textContent='Опишите заказ в поле выше.';
+    message.focus();
+    return;
+  }
+  try{
+    await navigator.clipboard.writeText(message.value);
+    $('#feedback').textContent='Заявка скопирована.';
+  }catch{
+    message.select();
+    $('#feedback').textContent='Текст выделен. Выберите «Копировать».';
+  }
 };

@@ -3,201 +3,235 @@
 <head>
   <meta name="robots" content="noindex, nofollow">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="КОНАН — Кожевенная и ремонтная мастерская Сергея">
-  <meta property="og:description" content="Индивидуальный пошив сумок, рюкзаков и аксессуаров из натуральной кожи. Ремонт обуви и кожгалантереи.">
+  <meta property="og:title" content="Сергей Конан — Кожевенное и ремонтное ателье">
+  <meta property="og:description" content="Индивидуальный пошив сумок, рюкзаков и аксессуаров из натуральной кожи. Бережный ремонт обуви и кожгалантереи.">
 
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0e0f12">
-  <title>КОНАН — кожевенная и ремонтная мастерская Сергея</title>
-  <meta name="description" content="Сергей Конан. Пошив кожаных сумок, рюкзаков, сумок‑мячей и кошельков на заказ. Ремонт обуви и кожгалантереи. 89 фотографий работ.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ede3cc">
+  <title>Сергей Конан — кожевенное и ремонтное ателье</title>
+  <meta name="description" content="Сумки, рюкзаки, портмоне и обувь из натуральной кожи на заказ. Мастерская Сергея Конана. Ремонт обуви и кожгалантереи. Галерея из 89 фотографий.">
   <link rel="icon" href="./mark.svg">
-  <link rel="preload" as="image" href="./assets/full/p34.webp">
   <link rel="stylesheet" href="./style.css">
   <script src="./assets/works.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body id="top">
-<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></symbol>
-  <symbol id="out" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
-  <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
-  <symbol id="stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
-  <symbol id="moon" viewBox="0 0 24 24"><path d="M21 14A9.3 9.3 0 0 1 10 3 9.3 9.3 0 1 0 21 14Z"/></symbol>
-  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 0v4m0 16v4M0 12h4m16 0h4M3.5 3.5l3 3m11 11 3 3m-17 0 3-3m11-11 3-3"/></symbol>
-  <symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <filter id="red-ink" color-interpolation-filters="sRGB">
+    <feFlood flood-color="#ac271e"/>
+    <feComposite in2="SourceAlpha" operator="in"/>
+  </filter>
+  <filter id="emboss" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation=".55" result="soft"/>
+    <feOffset in="soft" dy="1.35" result="lip"/>
+    <feFlood flood-color="#ffdca2" flood-opacity=".56"/>
+    <feComposite in2="lip" operator="in" result="light"/>
+    <feFlood flood-color="#270a04" flood-opacity=".77"/>
+    <feComposite in2="SourceAlpha" operator="in" result="burn"/>
+    <feMerge><feMergeNode in="light"/><feMergeNode in="burn"/></feMerge>
+  </filter>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+  <symbol id="diag" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.25 2.25m11.5 11.5L20 20M4 20l2.25-2.25m11.5-11.5L20 4"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14A9.1 9.1 0 0 1 10 3.1 9 9 0 1 0 20.9 14Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
   <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></symbol>
-  <symbol id="camera" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></symbol>
-  <symbol id="hide" viewBox="0 0 36 36"><path d="M2 6l6-4c5 5 15 5 20 0l6 4c-6 6-6 14 0 19l-4 5c-5-2-9 0-12 4-3-4-7-6-12-4l-4-5C8 20 8 12 2 6Z"/><path stroke-dasharray="2 2.3" d="M8 7c6 3 14 3 20 0-4 8-3 13 1 19-4-1-8 1-11 4-3-3-7-5-11-4 4-6 5-11 1-19Z"/></symbol>
-  <symbol id="needle" viewBox="0 0 36 36"><path d="M3 33 28 4c4-4 7 0 4 4L3 33Zm23-23 4-4"/><path d="M27 9C13-1 4 4 5 11c1 9 26 2 26 13 0 6-9 10-16 6"/></symbol>
-  <symbol id="pictures" viewBox="0 0 36 36"><path d="M7 9h26v21H7zM3 26V5h25M7 26l8-8 6 6 4-4 8 7"/><circle cx="25.5" cy="15" r="2.4"/></symbol>
+  <symbol id="stack" viewBox="0 0 24 24"><rect x="7" y="3" width="14" height="14" rx="3"/><path d="M3 8v10q0 3 3 3h10"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
 </svg>
-<a class="skip" href="#works">Перейти к работам</a>
 <header>
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Конан, в начало"><img src="./mark.svg" alt="" width="50" height="50"><b>КОНАН</b></a>
-    <span class="descriptor">Кожевенная и ремонтная<br>мастерская Сергея</span>
-    <nav id="nav" aria-label="Разделы">
-      <a href="#works">Работы <span>[89]</span></a>
-      <a href="#services">Пошив и ремонт</a>
-      <a href="#workshop">Мастерская</a>
-      <a href="#stamps">Клише</a>
-      <a href="#contact">Контакт</a>
+  <div class="wrap header-row">
+    <a class="brand" href="#top">
+      <img src="./mark.svg" alt="" width="54" height="54">
+      <span>Сергей Конан<small>Кожевенное и ремонтное ателье</small></span>
+    </a>
+    <nav id="nav" aria-label="Разделы ателье">
+      <a href="#works"><i>00</i>Работы</a>
+      <a href="#services"><i>05</i>Услуги</a>
+      <a href="#cliche"><i>10</i>Клише</a>
+      <a href="#contact"><i>15</i>Контакт</a>
     </nav>
-    <button id="theme" role="switch" aria-checked="false" aria-label="Светлая шкала" title="Ночной визир / Светлая шкала">
-      <span class="hardware"><svg class="icon"><use href="#moon"/></svg><i></i><svg class="icon"><use href="#sun"/></svg></span>
-      <span id="mode">Ночной визир</span>
+    <button id="theme" aria-label="Вечерний графит" aria-pressed="false">
+      <svg class="icon"><use href="#sun"/></svg><span>Кремовая эмаль</span>
+      <svg class="icon toggle" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg>
     </button>
-    <button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Меню"><span></span><span></span></button>
   </div>
 </header>
-<main>
-  <div class="hero wrap">
+<main class="wrap">
+  <section class="hero" aria-labelledby="intro">
     <div class="intro">
-      <div class="eyebrow"><span class="serial">Шкала 01</span><b>//</b><span>Натуральная кожа</span><i></i><span>Ручная сборка</span><i></i><span>Ремонт</span></div>
-      <h1>Мастерская<br>Сергея Конана<span>.</span></h1>
-      <p>Индивидуальный пошив кожаных сумок, рюкзаков, авторских сумок‑мячей и кошельков. Аккуратный ремонт обуви и кожгалантереи — молнии, набойки, прошивка и реставрация.</p>
+      <div class="eyebrow"><b>00<span></span>55</b><em></em>Кожевенное ателье и ремонт</div>
+      <h1 id="intro">Сергей Конан</h1>
+      <p>Индивидуальный пошив сумок, рюкзаков, авторских сумок-мячей и портмоне из натуральной кожи.</p>
+      <p>Бережный ремонт обуви и кожгалантереи — молнии, набойки, прошивка и реставрация.</p>
       <div class="actions">
-        <a class="btn primary" href="#works"><svg class="icon"><use href="#grid"/></svg><span>Смотреть работы <span class="count">(89 фото)</span></span></a>
-        <a class="btn" href="#contact"><span>Заказать пошив <span class="count">или ремонт</span></span><svg class="icon"><use href="#out"/></svg></a>
+        <a class="btn main" href="#works">Смотреть работы (89)<svg class="icon down"><use href="#arrow"/></svg></a>
+        <a class="btn outline" href="#contact">Заказать пошив или ремонт<svg class="icon"><use href="#diag"/></svg></a>
       </div>
     </div>
-    <div class="instrument" role="region" aria-label="Лучшие работы" aria-roledescription="карусель">
-      <div class="scope">
-        <span class="cross tl"></span><span class="cross tr"></span><span class="cross bl"></span><span class="cross br"></span>
-        <svg id="dial" viewBox="-265 -265 530 530" aria-hidden="true"></svg>
-        <div class="pointer"></div>
-        <button id="lens" aria-label="Открыть фотографию">
-          <img src="./assets/full/p34.webp" alt="Бордовый рюкзак" fetchpriority="high">
-          <svg viewBox="-200 -200 400 400" aria-hidden="true">
-            <g id="reticle"></g>
-          </svg>
-        </button>
-      </div>
-      <div class="frame-controls">
-        <button class="square prev" aria-label="Предыдущая работа"><svg class="icon"><use href="#arrow"/></svg></button>
-        <div><span id="caption" aria-live="polite"></span><div id="positions"></div></div>
-        <button class="square next" aria-label="Следующая работа"><svg class="icon"><use href="#arrow"/></svg></button>
-      </div>
+    <div class="clock">
+      <svg id="watch" viewBox="-285 -282 570 564" role="img" aria-label="Часы мастерской" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="steel" x1="0" y1="0" x2=".73" y2="1">
+            <stop stop-color="#80776c"/><stop offset=".08" stop-color="#f5f4ee"/><stop offset=".18" stop-color="#fff"/>
+            <stop offset=".32" stop-color="#b4afa4"/><stop offset=".51" stop-color="#f4f3f0"/><stop offset=".65" stop-color="#a8a398"/>
+            <stop offset=".83" stop-color="#fffcf2"/><stop offset=".91" stop-color="#c9c1b0"/><stop offset="1" stop-color="#81796e"/>
+          </linearGradient>
+          <linearGradient id="edge" x1=".2" y1="0" x2=".86" y2="1">
+            <stop stop-color="#fcfaf6"/><stop offset=".15" stop-color="#b5ad9c"/><stop offset=".36" stop-color="#686357"/>
+            <stop offset=".46" stop-color="#f6f4ec"/><stop offset=".64" stop-color="#b8b1a3"/><stop offset=".86" stop-color="#5b5348"/><stop offset="1" stop-color="#c9c1b0"/>
+          </linearGradient>
+          <linearGradient id="bevel" x1=".18" y1="0" x2=".78" y2="1">
+            <stop stop-color="#776e63"/><stop offset=".25" stop-color="#d8d4cc"/><stop offset=".48" stop-color="#938978"/>
+            <stop offset=".7" stop-color="#fffdf5"/><stop offset=".93" stop-color="#faf7ed"/><stop offset="1" stop-color="#c3bcae"/>
+          </linearGradient>
+          <linearGradient id="dial" x2=".68" y2="1">
+            <stop stop-color="var(--face-a)"/><stop offset=".56" stop-color="var(--face-b)"/><stop offset="1" stop-color="var(--face-c)"/>
+          </linearGradient>
+          <linearGradient id="knob" x2="0" y2="1">
+            <stop stop-color="#736b61"/><stop offset=".15" stop-color="#d6d0c3"/><stop offset=".28" stop-color="#fbf8ef"/>
+            <stop offset=".65" stop-color="#b0aa9e"/><stop offset=".88" stop-color="#746d5f"/><stop offset="1" stop-color="#ccc5b9"/>
+          </linearGradient>
+          <pattern id="knurl" width="20" height="4" patternUnits="userSpaceOnUse">
+            <path d="M0 0H20" stroke="#231609" stroke-opacity=".58" stroke-width="1.8"/><path d="M0 1.3H20" stroke="#fff" stroke-opacity=".63"/>
+          </pattern>
+          <radialGradient id="pin" cx=".32" cy=".21" r=".8">
+            <stop stop-color="#ed8073"/><stop offset=".21" stop-color="#b82f29"/><stop offset=".62" stop-color="#981912"/><stop offset=".92" stop-color="#6f0b09"/><stop offset="1" stop-color="#b73930"/>
+          </radialGradient>
+          <linearGradient id="needle">
+            <stop stop-color="#68100c"/><stop offset=".37" stop-color="#c44338"/><stop offset=".67" stop-color="#9c2019"/><stop offset="1" stop-color="#7d110e"/>
+          </linearGradient>
+          <filter id="shade" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="7"/></filter>
+          <path id="shell" d="M0-265C195-265 249-205 249 0S195 265 0 265-249 205-249 0-195-265 0-265Z"/>
+          <clipPath id="rim"><use href="#shell"/></clipPath>
+          <clipPath id="enamel"><use href="#shell" transform="scale(.928 .932)"/></clipPath>
+          <path id="signature" d="M-60 14A62 62 0 1 1 60 14"/>
+        </defs>
+        <g id="crown">
+          <rect x="241" y="-23" width="23" height="46" rx="4" fill="url(#knob)"/>
+          <rect x="255" y="-32" width="22" height="64" rx="6" fill="url(#knob)" stroke="#9a9083"/>
+          <rect x="256" y="-32" width="19" height="64" rx="5" fill="url(#knurl)"/>
+        </g>
+        <use href="#shell" y="3" fill="url(#edge)" stroke="#81796e"/>
+        <use href="#shell" fill="url(#edge)" stroke="url(#bevel)" stroke-width="1.4"/>
+        <use href="#shell" transform="scale(.99)" fill="url(#steel)" stroke="#fff" stroke-opacity=".65" stroke-width="1.5"/>
+        <use href="#shell" transform="scale(.949 .952)" fill="url(#bevel)" stroke="url(#edge)" stroke-width="2.6"/>
+        <use href="#shell" transform="scale(.928 .932)" fill="url(#dial)" stroke="url(#bevel)" stroke-width="2"/>
+        <g clip-path="url(#enamel)">
+          <use href="#shell" transform="translate(2 6) scale(.95)" fill="none" stroke="#40220a" stroke-opacity=".39" stroke-width="14" filter="url(#shade)"/>
+        </g>
+        <image href="./assets/grain.png" x="-260" y="-270" width="540" height="540" clip-path="url(#rim)" style="mix-blend-mode:overlay" opacity=".31"/>
+        <g id="printing" fill="currentColor" text-anchor="middle">
+          <g id="track"></g>
+          <text class="signature"><textPath href="#signature" startOffset="50%">СЕРГЕЙ • КОНАН</textPath></text>
+          <text class="atelier" y="224">КОЖЕВЕННОЕ АТЕЛЬЕ</text>
+        </g>
+        <g class="hands">
+          <path id="hour" d="M-3.6 2 -2.2-105Q0-110 2.2-105L3.6 2Z" fill="url(#needle)"/>
+          <path id="minute" d="M-2.5 3 -1.7-150Q0-154 1.7-150L2.5 3Z" fill="url(#needle)"/>
+          <circle r="15" fill="url(#pin)" stroke="#791813"/>
+          <circle r="4.8" fill="url(#edge)" stroke="#721c16"/>
+          <circle r="3.1" fill="url(#steel)"/>
+        </g>
+      </svg>
     </div>
-    <ul class="facts">
-      <li><svg><use href="#pictures"/></svg><span>89 реальных кадров<br>в архиве</span></li>
-      <li><svg><use href="#hide"/></svg><span>Натуральная кожа<br>и латунь</span></li>
-      <li><svg><use href="#needle"/></svg><span>Индивидуальный<br>крой и ремонт</span></li>
-    </ul>
-  </div>
-
-  <section id="works" class="wrap">
-    <div class="ruler" aria-hidden="true"></div>
-    <div class="section-head">
-      <h2><small>02</small>Каталог и архив работ</h2>
-      <div class="switch" aria-label="Группировка фотографий" role="group">
-        <button data-view="groups" aria-pressed="true" title="По изделиям с ракурсами"><svg class="icon"><use href="#stack"/></svg>По изделиям</button>
-        <button data-view="frames" aria-pressed="false" title="Все кадры подряд"><svg class="icon"><use href="#grid"/></svg>Все кадры</button>
-      </div>
-    </div>
-    <div id="filters" role="group" aria-label="Категории"></div>
-    <div id="catalog" aria-live="polite"></div>
   </section>
+  <div class="showcase" aria-label="Витрина работ" role="group"></div>
 
-  <section id="services" class="wrap">
-    <div class="ruler" aria-hidden="true"></div>
-    <h2><small>03</small>Два направления мастерской</h2>
+  <section id="works" class="section">
+    <div class="rail" aria-hidden="true"></div>
+    <div class="section-head">
+      <h2><i>00</i>Работы мастера</h2>
+      <div id="mode" class="switch" role="group" aria-label="Вид каталога">
+        <button data-mode="group" aria-pressed="true"><svg class="icon"><use href="#stack"/></svg>По изделиям</button>
+        <button data-mode="frames" aria-pressed="false"><svg class="icon"><use href="#grid"/></svg>Все кадры</button>
+      </div>
+    </div>
+    <div id="filters" role="group" aria-label="Категории работ"></div>
+    <p id="results" class="sr" role="status"></p>
+    <div id="catalog"></div>
+  </section>
+  <section id="services" class="section">
+    <div class="rail" aria-hidden="true"></div>
+    <h2><i>05</i>Два дела мастерской</h2>
     <div class="services">
-      <article>
-        <div class="panel-top"><span class="serial">01 //</span><h3>Пошив из кожи</h3><svg><use href="#needle"/></svg></div>
+      <article class="framed">
+        <svg class="craft" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 21h44l4 35H6ZM21 26V14a11 11 0 0 1 22 0v12M17 26h8m14 0h8M9 48h46" /><path d="M11 52h42" stroke-dasharray="2 4"/></svg>
+        <h3>Пошив из натуральной кожи</h3>
         <ul>
-          <li>Сумки, шопперы, карго-сумки и рюкзаки</li>
-          <li>Авторские сумки-мячи с аппликацией</li>
-          <li>Кошельки, портмоне и ремни</li>
+          <li>Сумки, шопперы, рюкзаки и кофры</li>
+          <li>Авторские сумки-мячи</li>
+          <li>Портмоне, кошельки и ремни</li>
           <li>Обувь по индивидуальным меркам</li>
         </ul>
-        <a class="inline" href="#contact">Обсудить пошив <svg class="icon"><use href="#out"/></svg></a>
+        <a href="#contact" data-service="Пошив" class="inline">Обсудить пошив<svg class="icon"><use href="#diag"/></svg></a>
       </article>
-      <article>
-        <div class="panel-top"><span class="serial">02 //</span><h3>Ремонт на совесть</h3><svg><use href="#hide"/></svg></div>
+      <article class="framed">
+        <svg class="craft" viewBox="0 0 64 64" aria-hidden="true"><path d="M5 43V13h21c3 14 8 20 25 22q9 1 9 11v4H38l-16-4v5H5ZM5 40h14l19 5h22M23 22l7-3m-4 9 7-4m-2 9 6-6"/><path d="M9 16v21" stroke-dasharray="2 4"/></svg>
+        <h3>Ремонт обуви и сумок</h3>
         <ul>
-          <li>Ремонт сапог и ботинок</li>
-          <li>Замена молний и бегунков в обуви и сумках</li>
-          <li>Набойки, профилактика и прошивка</li>
-          <li>Уход за кожей и реставрация фурнитуры</li>
+          <li>Замена молний, бегунков и ручек</li>
+          <li>Набойки и профилактика подошвы</li>
+          <li>Прошивка сапог и восстановление швов</li>
+          <li>Ремонт и реставрация фурнитуры</li>
         </ul>
-        <a class="inline" href="#contact">Оценить ремонт <svg class="icon"><use href="#out"/></svg></a>
+        <a href="#contact" data-service="Ремонт" class="inline">Обсудить ремонт<svg class="icon"><use href="#diag"/></svg></a>
       </article>
     </div>
   </section>
-
-  <section id="workshop" class="wrap">
-    <div class="ruler" aria-hidden="true"></div>
-    <h2><small>04</small>В мастерской</h2>
-    <div class="workbench">
-      <button class="photo" data-photo="52"><img loading="lazy" src="assets/full/p52.webp" alt="Раскрой кожаных клиньев для сумки-мяча"><span class="corners"></span></button>
-      <div>
-        <h3>От эскиза до готовой вещи</h3>
-        <ol class="steps">
-          <li>Обсуждаем задачу или осматриваем пару</li>
-          <li>Выбираем кожу, нити и фурнитуру</li>
-          <li>Вручную собираем изделие или делаем ремонт</li>
-          <li>Проверяем швы и отдаём готовую вещь</li>
-        </ol>
-        <a class="inline" href="#works" id="bench-link">Все кадры за верстаком <svg class="icon"><use href="#arrow"/></svg></a>
-      </div>
+  <section id="cliche" class="section">
+    <div class="rail" aria-hidden="true"></div>
+    <h2><i>10</i>Латунное клише мастера</h2>
+    <p>Серия «Циферблат-Кушон». Три макета для фрезеровки из латуни ЛС59-1.</p>
+    <div class="materials" role="group" aria-label="Примерка клише">
+      <button data-material="cream" aria-pressed="true">Кремовая бирка</button>
+      <button data-material="cognac" aria-pressed="false">Коньячная кожа</button>
+      <button data-material="wine" aria-pressed="false">Бордовая кожа</button>
+      <button data-material="plan" aria-pressed="false">Ч/Б чертёж ЧПУ 1:1</button>
     </div>
+    <p id="material-note" role="status"></p>
+    <div class="stamps" data-surface="cream"></div>
   </section>
-
-  <section id="stamps" class="wrap" data-material="cognac">
-    <div class="ruler" aria-hidden="true"></div>
-    <div class="section-head">
-      <h2><small>05</small>Личное клише мастера</h2>
-      <span class="mono">Оптическая серия &nbsp; // &nbsp; Латунь ЛС59-1</span>
-    </div>
-    <div id="materials" aria-label="Вид оттиска" role="group">
-      <button data-tone="black" aria-pressed="false">Чёрная кожа</button>
-      <button data-tone="wine" aria-pressed="false">Бордовая кожа</button>
-      <button data-tone="cognac" aria-pressed="true">Коньячная кожа</button>
-      <button data-tone="drawing" aria-pressed="false">Ч/Б чертёж ЧПУ</button>
-    </div>
-    <div id="stamp-list"></div>
-  </section>
-
-  <section id="contact" class="wrap">
-    <div class="ruler" aria-hidden="true"></div>
-    <h2><small>06</small>Связь с мастером</h2>
+  <section id="contact" class="section">
+    <div class="rail" aria-hidden="true"></div>
+    <h2><i>15</i>Связь с мастером</h2>
     <div class="contact-panel">
       <div>
         <h3>Сергей Конан</h3>
-        <p>Для оценки ремонта покажите обувь целиком и повреждённое место крупным планом. Для пошива сумки приложите эскиз и укажите размеры.</p>
-      </div>
-      <div class="contact-actions">
+        <p>Для пошива укажите размеры и приложите эскиз или фото образца. Для оценки ремонта покажите вещь целиком и повреждённое место крупным планом.</p>
         <div id="channels"></div>
-        <button class="btn primary" id="send"><svg class="icon"><use href="#camera"/></svg>Прислать фото обуви на оценку ремонта или эскиз сумки</button>
-        <p role="status" id="feedback"></p>
+      </div>
+      <div class="request">
+        <label for="message">Текст заявки</label>
+        <textarea id="message" rows="4" placeholder="Сергей, здравствуйте! Хочу заказать…"></textarea>
+        <button class="btn main" id="copy">Скопировать заявку<svg class="icon"><use href="#stack"/></svg></button>
+        <span id="feedback" role="status"></span>
       </div>
     </div>
   </section>
 </main>
-<footer>
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="./mark.svg" alt="" width="34" height="34"><b>КОНАН</b></a>
-    <a href="./drafts/index.html">Архив первых эскизов брендбука</a>
-    <a class="mono inline" href="#top">Наверх <svg class="icon"><use href="#arrow"/></svg></a>
-  </div>
+<footer class="wrap">
+  <a href="#top"><img src="./mark.svg" alt="" width="40" height="40">Сергей Конан</a>
+  <a href="./drafts/index.html">Архив первых эскизов</a>
+  <a href="#top">Наверх<svg class="icon up"><use href="#arrow"/></svg></a>
 </footer>
-<dialog id="viewer" aria-labelledby="frame-title">
-  <div class="view-top">
-    <span class="mono" id="counter"></span>
-    <div class="switch" role="group" aria-label="Листать фотографии">
-      <button data-sequence="group">Ракурсы</button><button data-sequence="all">Все 89 фото</button>
-    </div>
-    <button class="square" aria-label="Закрыть" id="exit" autofocus><svg class="icon"><use href="#close"/></svg></button>
+<dialog id="viewer" aria-labelledby="photo-title">
+  <div class="viewer-bar">
+    <span id="position"></span>
+    <button class="round" id="shade-toggle" aria-label="Сменить фон"><svg class="icon"><use href="#moon"/></svg></button>
+    <button class="round" id="close-view" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button>
   </div>
-  <div class="view-stage">
-    <span class="corners"></span>
-    <button class="square prev" aria-label="Предыдущий кадр"><svg class="icon"><use href="#arrow"/></svg></button>
-    <img id="full" alt="">
-    <button class="square next" aria-label="Следующий кадр"><svg class="icon"><use href="#arrow"/></svg></button>
+  <div class="stage">
+    <button class="round prev" aria-label="Предыдущая работа"><svg class="icon"><use href="#arrow"/></svg></button>
+    <img id="photo" alt="">
+    <button class="round next" aria-label="Следующая работа"><svg class="icon"><use href="#arrow"/></svg></button>
   </div>
-  <div class="view-info" aria-live="polite"><h3 id="frame-title"></h3><p id="detail"></p></div>
+  <div class="caption" aria-live="polite">
+    <h3 id="photo-title"></h3><p id="detail"></p>
+  </div>
+  <div id="angles" role="group" aria-label="Ракурсы изделия"></div>
 </dialog>
 </body>
 </html>
